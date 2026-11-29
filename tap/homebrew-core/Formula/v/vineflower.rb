@@ -9,8 +9,10 @@ class Vineflower < Formula
   depends_on "gradle@8" => :build
   depends_on "openjdk"
 
+  allow_network_access! :build
+
   bottle do
-    sha256 cellar: :any, x86_64_windows: "b995b3d0ded4ec88a6ce616acb043d0482848a2e8dfe27d95c4192f42a36ca3c"
+    sha256 cellar: :any, x86_64_windows: "824e14e600f9080b4101331bc7182193922def1d4e497326a4fee92640e39081"
   end
 
   def install

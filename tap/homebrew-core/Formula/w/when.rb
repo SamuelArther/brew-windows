@@ -6,8 +6,10 @@ class When < Formula
   license "GPL-2.0-only"
   head "https://bitbucket.org/ben-crowell/when.git", branch: "master"
 
+  deny_network_access!
+
   bottle do
-    sha256 cellar: :any, x86_64_windows: "7cdc123dbd229150d3374a3db9ca6328db84fbc1ea94e32a4008203171a00475"
+    sha256 cellar: :any, x86_64_windows: "fde5a7761898ab5bbe3071d647b766cdee8b6ff4fccf92d68ac815ec9519ac63"
   end
 
   def install

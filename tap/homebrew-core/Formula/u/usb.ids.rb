@@ -1,8 +1,8 @@
 class UsbIds < Formula
   desc "Repository of vendor, device, subsystem and device class IDs used in USB devices"
   homepage "http://www.linux-usb.org/usb-ids.html"
-  url "https://deb.debian.org/debian/pool/main/u/usb.ids/usb.ids_2026.06.26.orig.tar.xz"
-  sha256 "bbd6b4c8d9fff1e2602551b6a73b8ca0475d1aed93a1807d680d02556c49f8e3"
+  url "https://deb.debian.org/debian/pool/main/u/usb.ids/usb.ids_2026.11.25.orig.tar.xz"
+  sha256 "0d23319eec09c457a80786dd2f0728113238fbd08682a9e722dd48ce13a02bcd"
   license any_of: ["GPL-2.0-or-later", "BSD-3-Clause"]
   compatibility_version 1
 
@@ -12,9 +12,10 @@ class UsbIds < Formula
   end
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/usb.ids-2026.06.26"
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "28700ff995b1acdf3236ad6093636f8e0309cdf8137cd11d519c464d45a319b4"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "e1049b4ef99f0007fe41511669b602f152385dc46e70b5179ced96af3197860e"
   end
+
+  deny_network_access!
 
   def install
     (share/"misc").install "usb.ids"

@@ -6,10 +6,12 @@ class Whistle < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "c724d5b5e0903c89d41516355bcc40131d35505b29d15ba0c0e88633fb945840"
+    sha256 cellar: :any, x86_64_windows: "00108f19b06f4feaabb56a71fe59dfdb622201c833d4eb918b1dd857f044a6f5"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

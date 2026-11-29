@@ -9,7 +9,7 @@ class Virtualenvwrapper < Formula
   revision 5
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "b58753322186cb22b5645dfd0d581cfaf4390cc2ddb73bff5092555eaa83bee6"
+    sha256 cellar: :any, x86_64_windows: "30811ed0ed010cbb0ad6b7d88cc60d988d5a06d95816fa404335a95d08336fb2"
   end
 
   depends_on "python@3.15"
@@ -53,6 +53,8 @@ class Virtualenvwrapper < Formula
     url "https://files.pythonhosted.org/packages/85/76/49120db3bb8de4073ac199a08dc7f11255af8968e1e14038aee95043fafa/virtualenv-clone-0.5.7.tar.gz"
     sha256 "418ee935c36152f8f153c79824bb93eaf6f0f7984bae31d3f48f350b9183501a"
   end
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

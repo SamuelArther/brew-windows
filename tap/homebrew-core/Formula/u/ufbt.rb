@@ -8,7 +8,7 @@ class Ufbt < Formula
   license "GPL-3.0-or-later"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "14338b44fabb0559b1407f8455365951ee8248617325a29efcfed8b5fb36450f"
+    sha256 cellar: :any, x86_64_windows: "d61b5789e807872d152900313f2c78dee7d9288e2f521f0f5223951d02a8d159"
   end
 
   depends_on "python@3.15"
@@ -22,6 +22,8 @@ class Ufbt < Formula
     url "https://files.pythonhosted.org/packages/24/19/b74ea9590378a35014acf72f221e84c5980aa7531d1852ef961764e7d3a6/oslex-2.0.0.tar.gz"
     sha256 "30d9f4a7201bdce3ab7d9cfc0f9ee9e18c423b2b1d1668141b0dd3594b368ffe"
   end
+
+  allow_network_access! [:build, :test]
 
   def install
     virtualenv_install_with_resources

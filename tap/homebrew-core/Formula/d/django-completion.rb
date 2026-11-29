@@ -12,8 +12,10 @@ class DjangoCompletion < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "fda10554f591436e0249ccb8b73e6707a6909153137464e4c50f983eeffb7b6c"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "028b4aad6b2fd5b29479b9bb11403b8706309831926f3708007d52ba71728ebe"
   end
+
+  deny_network_access!
 
   def install
     bash_completion.install "extras/django_bash_completion" => "django"

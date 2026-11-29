@@ -6,10 +6,12 @@ class Wuchale < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "bccd46f9a6e84568da82b0ff386e308ffcc3d44178f340b78ca2525ffb261830"
+    sha256 cellar: :any, x86_64_windows: "eb9213272cf646781d4f4a366756542e746a236a016fc4b2b77925ee83a5672d"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

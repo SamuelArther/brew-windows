@@ -1,12 +1,12 @@
 class Libjuice < Formula
   desc "UDP Interactive Connectivity Establishment (ICE) library"
   homepage "https://github.com/paullouisageneau/libjuice"
-  url "https://github.com/paullouisageneau/libjuice/archive/refs/tags/v1.7.5.tar.gz"
-  sha256 "a0cdc9069613d4dfdc54f829ad11ebd23fedf345bc43727fbcd2f5439f2425bd"
+  url "https://github.com/paullouisageneau/libjuice/archive/refs/tags/v1.7.6.tar.gz"
+  sha256 "eeff67ebd5c163e219d93dc1957ec0c60bf9d9e3df5fcf4e7560fdd71d4db062"
   license "MPL-2.0"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "f416a9b56d3293a9bf3db2de39cf33bfd3bc549ba1e9aa9a9609d72aca1f1dfd"
+    sha256 cellar: :any, x86_64_windows: "b360e425add38892010495d9a882bf56feea5bcaf6e02ec3a6b0b2bf2e2ad8d3"
   end
 
   depends_on "cmake" => :build

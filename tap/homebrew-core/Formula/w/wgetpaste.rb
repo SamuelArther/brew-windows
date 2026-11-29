@@ -6,10 +6,12 @@ class Wgetpaste < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "edb6abbb6a7a995a30df43c2acbc70773cb754712e1fe3ddfe05d27464c9eb42"
+    sha256 cellar: :any, x86_64_windows: "c18decb6720711b0d446d826256e0797628e9490f705d186bff3ee35627ff46d"
   end
 
   depends_on "wget"
+
+  deny_network_access!
 
   def install
     bin.install "wgetpaste"

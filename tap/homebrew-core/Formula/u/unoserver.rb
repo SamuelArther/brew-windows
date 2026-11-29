@@ -8,13 +8,17 @@ class Unoserver < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "1fd4e42f6671759cbf3894890451c5cd789b925fe7741c2198cca2f04a821ff8"
+    sha256 cellar: :any, x86_64_windows: "d99cf9b453e5e8526c23ffa5ce8ee9295f385a2b4d8ca6e7fbd59ccd4bf4b232"
   end
 
+  depends_on "python-setuptools" => :build
   depends_on "python@3.15"
 
+  deny_network_access!
+
   def install
-    virtualenv_install_with_resources
+    venv = virtualenv_create(libexec, python3)
+    venv.pip_install_and_link(buildpath, build_isolation: false)
   end
 
   test do

@@ -12,9 +12,10 @@ class Disktype < Formula
   end
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/disktype-9"
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "ea05d2533443131b5d5cba948b2bc6eeed8a73a6fa1ff75e7d073df39b321694"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "0f7d4e8fce97de7ecb0ef655382cea7e51925ccc714eb34bc0f2f39c64f78093"
   end
+
+  deny_network_access!
 
   def install
     system "make"

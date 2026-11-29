@@ -6,10 +6,12 @@ class WikibaseCli < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "23410169566ce49ef105b9aeb7cd4acded3f1e95f701a6d5a30c4eec2e03ab56"
+    sha256 cellar: :any, x86_64_windows: "5b4a86d4ac3f8c8bd5359a33717e1119d1b6f36491344b7135893b53ac159e9d"
   end
 
   depends_on "node"
+
+  allow_network_access! [:build, :test]
 
   def install
     system "npm", "install", *std_npm_args

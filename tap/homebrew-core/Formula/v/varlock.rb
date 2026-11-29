@@ -6,10 +6,12 @@ class Varlock < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "8f870fd45a0f58e5a8dbb33def1df61f33dff392d3f334d0ef9cd36256192b1b"
+    sha256 cellar: :any, x86_64_windows: "49966900d5c806cbd4e76e101a58bba09cefd4c02a9df6bb22d01802d3e7d1de"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

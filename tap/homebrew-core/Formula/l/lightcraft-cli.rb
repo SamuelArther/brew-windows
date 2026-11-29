@@ -1,13 +1,18 @@
 class LightcraftCli < Formula
   desc "Headless LightCraft CLI and MCP server to develop and export photos"
   homepage "https://getartcraft.com/apps/lightcraft"
-  url "https://github.com/storytold/lightcraft/archive/refs/tags/v0.21.1.tar.gz"
-  sha256 "d635ea3de98b299686511b5663f6bd978353e0f491dcdbfe4b6f34267366e5e1"
+  url "https://github.com/storytold/lightcraft/archive/refs/tags/v0.22.0.tar.gz"
+  sha256 "4ae4a80baf282625d076e82cc72b279f1ea78073e030ee9f497dd95f89144c06"
   license any_of: ["MIT", "Apache-2.0"]
   head "https://github.com/storytold/lightcraft.git", branch: "main"
 
+  livecheck do
+    url :stable
+    regex(/^v?(\d+(?:\.\d+)+)$/i)
+  end
+
   bottle do
-    sha256 cellar: :any, x86_64_windows: "3e71a20aa953d7451e2a02088a6da9507c99a674140b6a01e917cd5ec76b4be2"
+    sha256 cellar: :any, x86_64_windows: "215578b0327babf18b6bfbc821ff88d3fad6d5419b9d4f271f978249d46de4a8"
   end
 
   depends_on "rust" => :build

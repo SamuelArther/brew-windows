@@ -9,11 +9,12 @@ class Distribution < Formula
   head "https://github.com/time-less-ness/distribution.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/distribution-1.3"
-    sha256 cellar: :any, x86_64_windows: "95d90a48bd705b646ac3986872b2aa9d4728ecf1595a58243828190557ad5a27"
+    sha256 cellar: :any, x86_64_windows: "5a5b9953ca7fb89f96bc54bbfab9e362c3a245c205bb13a59aef7c2d7a7846fd"
   end
 
   uses_from_macos "python"
+
+  deny_network_access!
 
   def install
     rewrite_shebang detected_python_shebang(use_python_from_path: true), "distribution.py"

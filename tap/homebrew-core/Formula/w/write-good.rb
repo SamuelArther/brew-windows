@@ -6,10 +6,12 @@ class WriteGood < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "6b6b52e6641fa4cbd21207278aa03c6867d60f8603682dac4be24ea85ce5469a"
+    sha256 cellar: :any, x86_64_windows: "cbc356a1ee0fe780a054f1668b2a16901ddf8e9206d17bad9a86cd5565fafa44"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

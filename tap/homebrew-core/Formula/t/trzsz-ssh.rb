@@ -1,12 +1,12 @@
 class TrzszSsh < Formula
   desc "Highly OpenSSH-compatible client with extended features"
   homepage "https://trzsz.github.io/tssh"
-  url "https://github.com/trzsz/trzsz-ssh/archive/refs/tags/v0.1.27.tar.gz"
-  sha256 "8655411ebe865b8d91463bc9ab336c14f8ff3eecf4889c3b2547e26559796b6f"
+  url "https://github.com/trzsz/trzsz-ssh/archive/refs/tags/v0.1.28.tar.gz"
+  sha256 "c81cbc3ddfce59efe3ffceacdc201bcf15fd465a8f1be94c8c2a64d60f1c3d3c"
   license "MIT"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "e45f4b49d63af055733f1383a17c96e49287e2b25dafd6548ebbbeb9c576a8eb"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "ec975e5512deefe4ea4897ae51548884dcd901f586fd1715be2d3f639fbc0605"
   end
 
   depends_on "go" => :build

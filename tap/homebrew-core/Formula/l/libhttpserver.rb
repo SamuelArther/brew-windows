@@ -6,7 +6,7 @@ class Libhttpserver < Formula
   license "LGPL-2.1-or-later"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "b44e3a7ddf0e3a46efcc43ccddcd48dff49adacaec69f84759d27ece110bce1c"
+    sha256 cellar: :any, x86_64_windows: "e077b217168fb58e48fb20da47771ab8268ab49132ebfa974c53e5dbb84d5224"
   end
 
   head do
@@ -43,12 +43,9 @@ class Libhttpserver < Formula
     system ENV.cxx, "hello_world.cpp",
       "-std=c++20", "-o", "hello_world", "-L#{lib}", "-lhttpserver", "-lcurl"
 
-    pid = spawn "./hello_world"
-
-    assert_match "Hello, World!",
-                 shell_output("curl --silent --show-error --retry 5 --retry-connrefused http://127.0.0.1:#{port}/hello")
-  ensure
-    Process.kill "TERM", pid
-    Process.wait pid
+    with_test_process("./hello_world") do
+      output = shell_output("curl --silent --show-error --retry 5 --retry-connrefused http://127.0.0.1:#{port}/hello")
+      assert_match "Hello, World!", output
+    end
   end
 end

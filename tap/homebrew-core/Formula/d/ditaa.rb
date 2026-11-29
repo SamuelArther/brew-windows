@@ -7,10 +7,12 @@ class Ditaa < Formula
   revision 1
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "49f8a15f341f7285dc12c44fe973269ca48c27b3865ae2a7e8c2677f8ef13894"
+    sha256 cellar: :any, x86_64_windows: "7e18738cbbc652c69a305b4ba057fc4e3235c500a41eee63303b94da83d1cd69"
   end
 
   depends_on "openjdk"
+
+  deny_network_access!
 
   def install
     libexec.install "ditaa-#{version}-standalone.jar"

@@ -7,11 +7,12 @@ class Willgit < Formula
   head "https://github.com/DanielVartanov/willgit.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/willgit-1.0.0"
-    sha256 cellar: :any, x86_64_windows: "d093deddbd8141431f9be795b2b19b99ad666d48e79650644fceee299e29ef1a"
+    sha256 cellar: :any, x86_64_windows: "b06ea00895fd958e178c309ca11f5608a52a36fc5f317737275d427dad76e23e"
   end
 
   uses_from_macos "ruby"
+
+  deny_network_access!
 
   def install
     prefix.install "bin"

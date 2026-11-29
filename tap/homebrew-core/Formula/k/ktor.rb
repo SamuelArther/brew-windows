@@ -7,15 +7,23 @@ class Ktor < Formula
   head "https://github.com/ktorio/ktor-cli.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "407cd90af3f4730b8b7dd47967aac3796a3e8c790d377bd70307ff2fcd5cafc1"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "3403a2b082426b7dc8f2aec0aa42f9c770f57dd0073025944b17327f18e4451d"
   end
 
   depends_on "go" => :build
 
+  allow_network_access! :test
+
+  def fetch
+    system "go", "mod", "download"
+  end
+
   def install
     ldflags = "-X main.Version=#{version}"
     system "go", "build", *std_go_args(ldflags:), "./cmd/ktor"
-    generate_completions_from_executable(bin/"ktor", "completions")
+
+    # TODO: https://github.com/ktorio/ktor-cli/issues/50
+    # generate_completions_from_executable(bin/"ktor", "completions")
   end
 
   test do

@@ -1,13 +1,18 @@
 class DesigncraftCli < Formula
   desc "Headless DesignCraft CLI and MCP server to script, export and validate layouts"
   homepage "https://getartcraft.com/apps/designcraft"
-  url "https://github.com/storytold/designcraft/archive/refs/tags/v0.21.1.tar.gz"
-  sha256 "e106fde2015783c69ad420ea9a3e5a1e33fa10d7261430a3515ed3a4021ccdac"
+  url "https://github.com/storytold/designcraft/archive/refs/tags/v0.22.0.tar.gz"
+  sha256 "3898b5d7c6dfcedbf49a314514992aa04f294f5ad6fd8eeead8f66b0ca7e7db8"
   license any_of: ["MIT", "Apache-2.0"]
   head "https://github.com/storytold/designcraft.git", branch: "main"
 
+  livecheck do
+    url :stable
+    regex(/^v?(\d+(?:\.\d+)+)$/i)
+  end
+
   bottle do
-    sha256 cellar: :any, x86_64_windows: "dc4380368a2df2a9c8877ea14dec8cce6f4e48f86c29f064751ce68f4ebe4e78"
+    sha256 cellar: :any, x86_64_windows: "4d9b4f687fc67808080218d9200a7228eedb65c8692fbc864bd62ccb7510d0d3"
   end
 
   depends_on "rust" => :build

@@ -6,10 +6,12 @@ class Webpod < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "934bf78f7cb658678885d68c457b2f5d7cd7ca08b97e1b3ade5e8db569e8cf11"
+    sha256 cellar: :any, x86_64_windows: "ef0b69b4ee23bda5dc83ad23f8bd7cf48d63f6792170aa8f0c551e314109fc30"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

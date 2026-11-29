@@ -6,10 +6,12 @@ class Ungit < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "3a9c27e6769218cece8d27e6bb2c4381ce25aa591360823c5122ef55f8d44327"
+    sha256 cellar: :any, x86_64_windows: "2f8e011793c5a8537b44ad36ffba83bf2d3434a32e24b8d6601c0bb86d01f16e"
   end
 
   depends_on "node"
+
+  allow_network_access! [:build, :test]
 
   def install
     system "npm", "install", *std_npm_args

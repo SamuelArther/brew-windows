@@ -11,10 +11,12 @@ class DitaOt < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "17aac7129f9c8f40559fa3d9981fe6ed40aa5538384645ddd31b9b71feb658bf"
+    sha256 cellar: :any, x86_64_windows: "aa123143c21df59ee3111917170e9e0926ee407be32acf98d9c46d103ec4fef2"
   end
 
   depends_on "openjdk"
+
+  deny_network_access!
 
   def install
     rm(Dir["bin/*.bat", "config/env.bat", "startcmd.*"])

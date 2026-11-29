@@ -1,0 +1,487 @@
+[
+  {
+    "name": "asc",
+    "status": "ok",
+    "seconds": 176
+  },
+  {
+    "name": "babel",
+    "status": "ok",
+    "seconds": 30
+  },
+  {
+    "name": "cargo-binstall",
+    "status": "build",
+    "seconds": 132
+  },
+  {
+    "name": "cargo-expand",
+    "status": "ok",
+    "seconds": 150
+  },
+  {
+    "name": "chroma",
+    "status": "ok",
+    "seconds": 12
+  },
+  {
+    "name": "commitlint",
+    "status": "ok",
+    "seconds": 46
+  },
+  {
+    "name": "cspell",
+    "status": "ok",
+    "seconds": 36
+  },
+  {
+    "name": "cubejs-cli",
+    "status": "ok",
+    "seconds": 243
+  },
+  {
+    "name": "czg",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "deepline",
+    "status": "ok",
+    "seconds": 79
+  },
+  {
+    "name": "designcraft-cli",
+    "status": "ok",
+    "seconds": 825
+  },
+  {
+    "name": "detekt",
+    "status": "ok",
+    "seconds": 15
+  },
+  {
+    "name": "dezoomify-cli",
+    "status": "ok",
+    "seconds": 386
+  },
+  {
+    "name": "disktype",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "distribution",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "dita-ot",
+    "status": "ok",
+    "seconds": 43
+  },
+  {
+    "name": "ditaa",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "django-completion",
+    "status": "ok",
+    "seconds": 15
+  },
+  {
+    "name": "eg-examples",
+    "status": "ok",
+    "seconds": 27
+  },
+  {
+    "name": "eslint",
+    "status": "ok",
+    "seconds": 32
+  },
+  {
+    "name": "fallow",
+    "status": "ok",
+    "seconds": 1603
+  },
+  {
+    "name": "filmcraft-cli",
+    "status": "ok",
+    "seconds": 629
+  },
+  {
+    "name": "game-music-emu",
+    "status": "ok",
+    "seconds": 19
+  },
+  {
+    "name": "ghostunnel",
+    "status": "build",
+    "seconds": 39
+  },
+  {
+    "name": "go-parquet-tools",
+    "status": "ok",
+    "seconds": 93
+  },
+  {
+    "name": "gogcli",
+    "status": "ok",
+    "seconds": 39
+  },
+  {
+    "name": "gollama",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "gomi",
+    "status": "ok",
+    "seconds": 21
+  },
+  {
+    "name": "grails",
+    "status": "test",
+    "seconds": 161
+  },
+  {
+    "name": "hf-mcp-server",
+    "status": "test",
+    "seconds": 103
+  },
+  {
+    "name": "http-server",
+    "status": "test",
+    "seconds": 22
+  },
+  {
+    "name": "immudb",
+    "status": "test",
+    "seconds": 157
+  },
+  {
+    "name": "iproute2mac",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "ipsw",
+    "status": "ok",
+    "seconds": 216
+  },
+  {
+    "name": "jetty",
+    "status": "test",
+    "seconds": 14
+  },
+  {
+    "name": "kamal-proxy",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "keploy",
+    "status": "build",
+    "seconds": 10
+  },
+  {
+    "name": "ktop",
+    "status": "test",
+    "seconds": 77
+  },
+  {
+    "name": "ktor",
+    "status": "ok",
+    "seconds": 24
+  },
+  {
+    "name": "ku",
+    "status": "ok",
+    "seconds": 44
+  },
+  {
+    "name": "kubelogin",
+    "status": "ok",
+    "seconds": 37
+  },
+  {
+    "name": "labctl",
+    "status": "ok",
+    "seconds": 16
+  },
+  {
+    "name": "leaps",
+    "status": "ok",
+    "seconds": 40
+  },
+  {
+    "name": "lego",
+    "status": "ok",
+    "seconds": 155
+  },
+  {
+    "name": "libhttpserver",
+    "status": "ok",
+    "seconds": 196
+  },
+  {
+    "name": "libjuice",
+    "status": "ok",
+    "seconds": 10
+  },
+  {
+    "name": "lightcraft-cli",
+    "status": "ok",
+    "seconds": 1440
+  },
+  {
+    "name": "livekit",
+    "status": "test",
+    "seconds": 153
+  },
+  {
+    "name": "logcli",
+    "status": "test",
+    "seconds": 409
+  },
+  {
+    "name": "loki",
+    "status": "test",
+    "seconds": 4
+  },
+  {
+    "name": "mcp-remote",
+    "status": "ok",
+    "seconds": 27
+  },
+  {
+    "name": "mongoose",
+    "status": "test",
+    "seconds": 15
+  },
+  {
+    "name": "n8n-mcp",
+    "status": "ok",
+    "seconds": 90
+  },
+  {
+    "name": "nats-server",
+    "status": "test",
+    "seconds": 22
+  },
+  {
+    "name": "nats-streaming-server",
+    "status": "test",
+    "seconds": 23
+  },
+  {
+    "name": "node-red",
+    "status": "test",
+    "seconds": 92
+  },
+  {
+    "name": "nsq",
+    "status": "test",
+    "seconds": 60
+  },
+  {
+    "name": "photocraft-cli",
+    "status": "ok",
+    "seconds": 1271
+  },
+  {
+    "name": "pi-coding-agent",
+    "status": "ok",
+    "seconds": 176
+  },
+  {
+    "name": "pmtiles",
+    "status": "test",
+    "seconds": 100
+  },
+  {
+    "name": "quint",
+    "status": "ok",
+    "seconds": 56
+  },
+  {
+    "name": "rapidfuzz-cpp",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "rollup",
+    "status": "ok",
+    "seconds": 21
+  },
+  {
+    "name": "rqlite",
+    "status": "ok",
+    "seconds": 210
+  },
+  {
+    "name": "sanity",
+    "status": "ok",
+    "seconds": 483
+  },
+  {
+    "name": "serve",
+    "status": "test",
+    "seconds": 8
+  },
+  {
+    "name": "skillshare",
+    "status": "ok",
+    "seconds": 49
+  },
+  {
+    "name": "smenu",
+    "status": "ok",
+    "seconds": 48
+  },
+  {
+    "name": "snakeviz",
+    "status": "test",
+    "seconds": 36
+  },
+  {
+    "name": "terraform-lsp",
+    "status": "test",
+    "seconds": 90
+  },
+  {
+    "name": "tile38",
+    "status": "test",
+    "seconds": 138
+  },
+  {
+    "name": "tox",
+    "status": "ok",
+    "seconds": 154
+  },
+  {
+    "name": "trzsz-ssh",
+    "status": "ok",
+    "seconds": 26
+  },
+  {
+    "name": "ufbt",
+    "status": "ok",
+    "seconds": 101
+  },
+  {
+    "name": "ungit",
+    "status": "ok",
+    "seconds": 128
+  },
+  {
+    "name": "unoserver",
+    "status": "ok",
+    "seconds": 28
+  },
+  {
+    "name": "usb.ids",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "uvw",
+    "status": "test",
+    "seconds": 49
+  },
+  {
+    "name": "varlock",
+    "status": "ok",
+    "seconds": 24
+  },
+  {
+    "name": "vineflower",
+    "status": "ok",
+    "seconds": 136
+  },
+  {
+    "name": "virtualenvwrapper",
+    "status": "ok",
+    "seconds": 83
+  },
+  {
+    "name": "vite",
+    "status": "ok",
+    "seconds": 13
+  },
+  {
+    "name": "vnu",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "wartremover",
+    "status": "ok",
+    "seconds": 81
+  },
+  {
+    "name": "webfont",
+    "status": "ok",
+    "seconds": 79
+  },
+  {
+    "name": "webpod",
+    "status": "ok",
+    "seconds": 28
+  },
+  {
+    "name": "wgetpaste",
+    "status": "ok",
+    "seconds": 31
+  },
+  {
+    "name": "when",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "whistle",
+    "status": "ok",
+    "seconds": 31
+  },
+  {
+    "name": "wikibase-cli",
+    "status": "ok",
+    "seconds": 25
+  },
+  {
+    "name": "willgit",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "winetricks",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "wordcraft-cli",
+    "status": "ok",
+    "seconds": 607
+  },
+  {
+    "name": "write-good",
+    "status": "ok",
+    "seconds": 12
+  },
+  {
+    "name": "wtfutil",
+    "status": "ok",
+    "seconds": 116
+  },
+  {
+    "name": "wuchale",
+    "status": "ok",
+    "seconds": 8
+  },
+  {
+    "name": "zot",
+    "status": "ok",
+    "seconds": 26
+  }
+]

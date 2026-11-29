@@ -6,10 +6,12 @@ class Webfont < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "df9665b6b1689232ec709d0ca3799887d05be6fd07b364d24f158e1eea81b769"
+    sha256 cellar: :any, x86_64_windows: "d986a3a0c26fb830f5002ebcbe3fbd7159219047a313709d323a9bb96b41653f"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

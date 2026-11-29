@@ -12,11 +12,13 @@ class Wartremover < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "c87b2dbbec79d523659ecb60ddc13eb30f14feac888e25be60b18abd8547d3a8"
+    sha256 cellar: :any, x86_64_windows: "36927350debaa6f43f9ba99cde475702d4ac6720f3556e1e6fe1a490d6ce31c4"
   end
 
   depends_on "sbt" => :build
   depends_on "openjdk"
+
+  allow_network_access! :build
 
   def install
     system "sbt", "--server", "assembly"

@@ -11,10 +11,12 @@ class Detekt < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "f38e77e3e9e40e3157c7ababb8b34c5a9141da46a19d7650bd30f422bec43b19"
+    sha256 cellar: :any, x86_64_windows: "2032a291e3075ea27e8ae012119b03174dcf7ad0e34f66e7e48a623c2ada40bb"
   end
 
   depends_on "openjdk@21"
+
+  deny_network_access!
 
   def install
     libexec.install "detekt-cli-#{version}-all.jar"

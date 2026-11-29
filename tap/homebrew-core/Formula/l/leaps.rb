@@ -10,7 +10,7 @@ class Leaps < Formula
   disable! date: "2027-01-17", because: :unmaintained
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "f22b9f64bb47b59d52f3648ae570c23671235c5fa893339d9d248fcede5428f7"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "d0f7aebb7d4c0e446462f9afd48dd14978cecb6fa02af10317ae6129b021c545"
   end
 
   depends_on "go" => :build
@@ -28,18 +28,12 @@ class Leaps < Formula
   test do
     port = ":#{free_port}"
 
-    # Start the server in a fork
-    leaps_pid = fork do
-      exec bin/"leaps", "-address", port
+    with_test_process(bin/"leaps", "-address", port, signal: "HUP") do
+      # Give the server some time to start serving
+      sleep(1)
+
+      # Check that the server is responding correctly
+      assert_match "You are alone", shell_output("curl -o- http://localhost#{port}")
     end
-
-    # Give the server some time to start serving
-    sleep(1)
-
-    # Check that the server is responding correctly
-    assert_match "You are alone", shell_output("curl -o- http://localhost#{port}")
-  ensure
-    # Stop the server gracefully
-    Process.kill("HUP", leaps_pid)
   end
 end
