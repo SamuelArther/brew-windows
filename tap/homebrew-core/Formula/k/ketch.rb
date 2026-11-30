@@ -1,13 +1,13 @@
 class Ketch < Formula
   desc "Web search and scraping for agents"
   homepage "https://github.com/1broseidon/ketch"
-  url "https://github.com/1broseidon/ketch/archive/refs/tags/v0.21.1.tar.gz"
-  sha256 "026b5022403fb34860074cc3951ee4566f7edaa94d63be58f72e844a6cf74a98"
+  url "https://github.com/1broseidon/ketch/archive/refs/tags/v0.22.0.tar.gz"
+  sha256 "08d46290aa03d44804d1f8793b5867f779776f68b6bc5011a7ef8a967e0b55e6"
   license "MIT"
   head "https://github.com/1broseidon/ketch.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "255ac3e1a15a3ac42be2e3ae95961f7faac05a5ec297e7b2a38f6c1eabac7f7f"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "111e12be88ae2640004284843fff40f5b78b1e3c1e5734cf110c16b4a41ffd69"
   end
 
   depends_on "go" => :build

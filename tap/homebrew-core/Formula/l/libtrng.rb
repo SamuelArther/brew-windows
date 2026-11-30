@@ -1,8 +1,8 @@
 class Libtrng < Formula
   desc "Tina's Random Number Generator Library"
   homepage "https://www.numbercrunch.de/trng/"
-  url "https://github.com/rabauke/trng4/archive/refs/tags/v4.28.tar.gz"
-  sha256 "50432094f8a4b079bcf1c4a9075691c34f4ed5be54835d7ea1a38ccb00ebc89e"
+  url "https://github.com/rabauke/trng4/archive/refs/tags/v4.29.tar.gz"
+  sha256 "ded3d63df471214592fde6df65d864b87b544d7bf169d603fd58b0965ca519c3"
   license "BSD-3-Clause"
   head "https://github.com/rabauke/trng4.git", branch: "master"
 
@@ -12,11 +12,12 @@ class Libtrng < Formula
   end
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/libtrng-4.28"
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "9c812fc863f8390fd98c7088a7cc2901342b493016135c9726b5d9d9e8fde08e"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "eec6f09cec6e84c1c5e15acd0711da344f9f09ef94da7757c52c4f6a203c1235"
   end
 
   depends_on "cmake" => :build
+
+  deny_network_access!
 
   def install
     args = %w[
@@ -40,7 +41,7 @@ class Libtrng < Formula
         return 0;
       }
     CPP
-    system ENV.cxx, "-std=c++11", "test.cpp", "-o", "test", "-I#{include}", "-L#{lib}", "-ltrng4"
+    system ENV.cxx, "test.cpp", "-o", "test", "-I#{include}", "-L#{lib}", "-ltrng4"
     system "./test"
   end
 end

@@ -1,13 +1,18 @@
 class VectorcraftCli < Formula
   desc "Headless VectorCraft CLI and MCP server to convert, inspect and script artwork"
   homepage "https://getartcraft.com/apps/vectorcraft"
-  url "https://github.com/storytold/vectorcraft/archive/refs/tags/v0.24.1.tar.gz"
-  sha256 "529bbf6a3ee7349fef75c4d04a5db2dca78b6116d2fa42cf1caa5d95677f1292"
+  url "https://github.com/storytold/vectorcraft/archive/refs/tags/v0.25.0.tar.gz"
+  sha256 "5fd6226991b259eaae72700d528099ea89ed6639415e23199dd773b23ac98427"
   license any_of: ["MIT", "Apache-2.0"]
   head "https://github.com/storytold/vectorcraft.git", branch: "main"
 
+  livecheck do
+    url :stable
+    regex(/^v?(\d+(?:\.\d+)+)$/i)
+  end
+
   bottle do
-    sha256 cellar: :any, x86_64_windows: "361c828830d8dba49cfb743fd61f8881ec3cd9e428fa8168fdc6bfa5b0671461"
+    sha256 cellar: :any, x86_64_windows: "17e44de0a3484c882e62fff65a0ce85f3e075f9efe1855d14691dad4b9beebfe"
   end
 
   depends_on "rust" => :build

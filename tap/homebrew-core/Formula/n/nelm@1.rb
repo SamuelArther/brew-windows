@@ -2,8 +2,8 @@ class NelmAT1 < Formula
   desc "Kubernetes deployment tool that manages and deploys Helm Charts"
   homepage "https://github.com/werf/nelm"
   # Check stable version at https://github.com/werf/nelm/blob/main/trdl_channels.yaml
-  url "https://github.com/werf/nelm/archive/refs/tags/v1.30.4.tar.gz"
-  sha256 "23d7af4dbd8e0a1f39e6e377008bc9f7f0a014c9351a1d0139ddbbaded22e752"
+  url "https://github.com/werf/nelm/archive/refs/tags/v1.32.0.tar.gz"
+  sha256 "f13e23044c31fe82bf438fdee8c183e9adf3726032c3b64af896aa274b3da22f"
   license "Apache-2.0"
 
   # Track the stable channel of official Nelm binaries. This accounts for the
@@ -15,7 +15,7 @@ class NelmAT1 < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "45f637825c6c29a5ed06a246d739a8f2f658e91ab120e8c232be23b2e31af796"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "3180516d11ac3cb710097256b7e1b50d823c79469c76c8b003ae7f4b517e961e"
   end
 
   keg_only :versioned_formula

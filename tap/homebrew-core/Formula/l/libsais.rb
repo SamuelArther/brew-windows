@@ -1,13 +1,13 @@
 class Libsais < Formula
   desc "Fast linear time suffix array, lcp array and bwt construction"
   homepage "https://github.com/IlyaGrebnov/libsais"
-  url "https://github.com/IlyaGrebnov/libsais/archive/refs/tags/v2.12.2.tar.gz"
-  sha256 "9a3ab90beb94ef4d9cf633f39f3d45fe355401dcffcda067a4e330895afc20d7"
+  url "https://github.com/IlyaGrebnov/libsais/archive/refs/tags/v2.12.3.tar.gz"
+  sha256 "ebb0c2ef810290642fa16dbea1824608cb42b46447bdadb24a6b252ee7153b2a"
   license "Apache-2.0"
   head "https://github.com/IlyaGrebnov/libsais.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "ac390864065683da6373e61d1713fd08a23bfcc35836e2e85585eac54313506b"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "6c27c7a991543cea066eb4c54a3361c9d2df349e2305ca228ffcd3957c6bae74"
   end
 
   depends_on "cmake" => :build

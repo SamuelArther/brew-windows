@@ -6,10 +6,12 @@ class Vtsls < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "5f3c806a8bde7ab829b16b00cd36ae30068ad32a4f627adf6f386f124d80d2a7"
+    sha256 cellar: :any, x86_64_windows: "65d5bd58c8d6f060e543ba4762033f1e6d422f18418ccc7d4aeb69b2d04be314"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

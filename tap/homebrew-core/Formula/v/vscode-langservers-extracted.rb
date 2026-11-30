@@ -6,10 +6,12 @@ class VscodeLangserversExtracted < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "b306cd925dbe74767f29679113242a2e43d67d1e34f99bc4a178b37f1d5bab1d"
+    sha256 cellar: :any, x86_64_windows: "4b00391c085c07c67ddb97286a58bd024eef0e6541ea43a57c272b2a7678c2e4"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

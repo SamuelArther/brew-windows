@@ -1,13 +1,13 @@
 class Karmadactl < Formula
   desc "CLI for Karmada control plane"
   homepage "https://karmada.io/"
-  url "https://github.com/karmada-io/karmada/archive/refs/tags/v1.19.1.tar.gz"
-  sha256 "262c26a7b6c41986b0875c501aa5a3775cfc6c4bc8bfdda3fd0c2ba48c29851f"
+  url "https://github.com/karmada-io/karmada/archive/refs/tags/v1.19.2.tar.gz"
+  sha256 "047d6190b5a610e797e4e89555e2278c0e449fa2e960db61336fe839bd74e296"
   license "Apache-2.0"
   head "https://github.com/karmada-io/karmada.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "82fdb6bb3c9330518d74fcd1142ce9b18745b6faec710f2765a1f4e03e4c8db8"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "4c9f85a7bc4bd2a08a0611be34133abb36e47090f97d50a839dde9d1e5a41391"
   end
 
   depends_on "go" => :build

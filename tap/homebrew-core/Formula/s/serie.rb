@@ -1,13 +1,13 @@
 class Serie < Formula
   desc "Rich git commit graph in your terminal"
   homepage "https://lusingander.github.io/serie/"
-  url "https://github.com/lusingander/serie/archive/refs/tags/v0.11.0.tar.gz"
-  sha256 "ca6c8ae0799917ef19febc23f08f2495e05a69748536e51bfce67b0236644af9"
+  url "https://github.com/lusingander/serie/archive/refs/tags/v0.11.1.tar.gz"
+  sha256 "70f469e3c4264c88294a94516cadbc7dfe644de4eec76263965904da7d6b4b8e"
   license "MIT"
   head "https://github.com/lusingander/serie.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "bde0ac83e22a2e14d3feed7089ee9bd00d5a36b3b3c23698a5f90536e0dd9e59"
+    sha256 cellar: :any, x86_64_windows: "0ffde5e5eb9750c009ceccb373b88d6cd0e3ca4f5245fd64df733d6fea99930e"
   end
 
   depends_on "rust" => :build

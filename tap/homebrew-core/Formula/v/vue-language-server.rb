@@ -6,10 +6,12 @@ class VueLanguageServer < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "ebf298fefaffa6af1f93938fd29dce8e0f5119484cc05cf797a0bef1853324c0"
+    sha256 cellar: :any, x86_64_windows: "94d32e82df78144329fd87250f64f938fcf5b165cfb628b1cc37fc4396d37688"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args
