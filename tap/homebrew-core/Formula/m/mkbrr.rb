@@ -1,13 +1,13 @@
 class Mkbrr < Formula
   desc "Is a tool to create, modify and inspect torrent files. Fast"
   homepage "https://mkbrr.com/introduction"
-  url "https://github.com/autobrr/mkbrr/archive/refs/tags/v1.27.0.tar.gz"
-  sha256 "a9056b74dfe805890a7b629c9aa642297909ee5d8829bbae2594d957ef6c72f1"
+  url "https://github.com/autobrr/mkbrr/archive/refs/tags/v1.30.0.tar.gz"
+  sha256 "da0749fb88753bd65750f9ddbca6d3894c191b8fba7526833cf81b17f04c08f8"
   license "GPL-2.0-or-later"
   head "https://github.com/autobrr/mkbrr.git", branch: "develop"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "7febbf5add466257b500f59979088378b8683cb2d4633a1ba1c49424920eccaa"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "4453922bedcf84059a3b2ed5194cc418919d6ac53a268c24a91429f42bb14bff"
   end
 
   depends_on "go" => :build

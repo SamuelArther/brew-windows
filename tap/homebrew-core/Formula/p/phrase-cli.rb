@@ -1,8 +1,8 @@
 class PhraseCli < Formula
   desc "Tool to interact with the Phrase API"
   homepage "https://phrase.com/"
-  url "https://github.com/phrase/phrase-cli/archive/refs/tags/2.77.0.tar.gz"
-  sha256 "2fad4e8165bcff721afc473b63ec97ee2e68240b08fda6867cc2e39c122a5685"
+  url "https://github.com/phrase/phrase-cli/archive/refs/tags/2.78.1.tar.gz"
+  sha256 "5b9ef726be3aa50d8eb67695761ad49207b9e810962876f3df92dc848aad1aec"
   license "MIT"
 
   livecheck do
@@ -11,7 +11,7 @@ class PhraseCli < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "c6b79c6c3fec583c210e520ad02121d4b0f346bd92ed2599585a3a93e850c3f1"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "6b77d1c26f9df1983b3ed899d6455e7c749d38f948232cd99e8e7a484ebf4226"
   end
 
   no_autobump! because: :bumped_by_upstream

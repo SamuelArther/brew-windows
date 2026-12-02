@@ -1,13 +1,13 @@
 class Pyrefly < Formula
   desc "Fast type checker and IDE for Python"
   homepage "https://pyrefly.org/"
-  url "https://github.com/facebook/pyrefly/archive/refs/tags/1.5.0.tar.gz"
-  sha256 "87b240e0224a3050f03ff708efbd528ef52419078e2838eb41b63a897ea734e6"
+  url "https://github.com/pyrefly-org/pyrefly/archive/refs/tags/1.5.1.tar.gz"
+  sha256 "26e9d1c340d792437c41798d56a61b1e4426b3f3deed0393492fb06fb21bdeda"
   license "MIT"
-  head "https://github.com/facebook/pyrefly.git", branch: "main"
+  head "https://github.com/pyrefly-org/pyrefly.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "35d06a14fa105c0ba32355d4a8ffec94e1a6b99f0dd2e441e636774ea323aa46"
+    sha256 cellar: :any, x86_64_windows: "48786d0c38e07984f2744738c46b739c0a8607165b6ba1ec859d79000ebc4898"
   end
 
   depends_on "rust" => :build

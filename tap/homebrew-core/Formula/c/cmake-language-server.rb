@@ -9,7 +9,7 @@ class CmakeLanguageServer < Formula
   head "https://github.com/regen100/cmake-language-server.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "43080e7e6602b83ce3336a5a24c7004c4713d62c466eaf64efed630fe18828e1"
+    sha256 cellar: :any, x86_64_windows: "22a8d206761dda404acf5d526cb7039cd6b4494917537758d9e79caf20061802"
   end
 
   depends_on "python@3.15"
@@ -33,6 +33,8 @@ class CmakeLanguageServer < Formula
     url "https://files.pythonhosted.org/packages/86/b9/41d173dad9eaa9db9c785a85671fc3d68961f08d67706dc2e79011e10b5c/pygls-1.3.1.tar.gz"
     sha256 "140edceefa0da0e9b3c533547c892a42a7d2fd9217ae848c330c53d266a55018"
   end
+
+  allow_network_access! :build
 
   def install
     # Unpin python for 3.14: https://github.com/regen100/cmake-language-server/pull/104

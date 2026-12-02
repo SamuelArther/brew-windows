@@ -1,13 +1,13 @@
 class Packslip < Formula
   desc "Signed release manifest for vendor binaries"
   homepage "https://packslip.dev"
-  url "https://github.com/jdx/packslip/archive/refs/tags/v1.11.5.tar.gz"
-  sha256 "30a7f3a55badc50a48e53632cd6d07fe3225d080668833dd20e4b593c5f5a845"
+  url "https://github.com/jdx/packslip/archive/refs/tags/v1.11.6.tar.gz"
+  sha256 "f5a2b688f35b9e94266598f2f6fb993f3fdda1de148ec515c71b87a74d41d49b"
   license "MIT"
   head "https://github.com/jdx/packslip.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "8a887574f6cc46b93bd55c89f888db2d28e6411031b0a9c169f8a0a72bc30e94"
+    sha256 cellar: :any, x86_64_windows: "c12f5c0a282f5877354b63ba20dcb2748263a622cc5f81b5a6e2efecc56227ea"
   end
 
   depends_on "rust" => :build

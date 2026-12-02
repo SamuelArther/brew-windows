@@ -1,13 +1,13 @@
 class Octl < Formula
   desc "Modern CLI for Outscale"
   homepage "https://github.com/outscale/octl"
-  url "https://github.com/outscale/octl/archive/refs/tags/v0.0.36.tar.gz"
-  sha256 "48227f33d83c02f9b688eb965e8c7d8c1718a89545d7b3a1ee4968112357e718"
+  url "https://github.com/outscale/octl/archive/refs/tags/v0.0.37.tar.gz"
+  sha256 "c39fcf1ac4fa825f5c05d56a3252f3aea221d25d62c8461a33cf59d30e2601b3"
   license "BSD-3-Clause"
   head "https://github.com/outscale/octl.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "492e6da6082f03bbb538cd5b0f39bcbe56c06fc87f332b52845fb7f6bac07795"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "72f3c30de57d13a5b894fea1ac07f3fe70066ffb8adaf6548dc501db353f261b"
   end
 
   depends_on "go" => :build

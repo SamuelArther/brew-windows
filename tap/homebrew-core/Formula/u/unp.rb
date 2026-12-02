@@ -4,6 +4,7 @@ class Unp < Formula
   url "https://deb.debian.org/debian/pool/main/u/unp/unp_2.0.tar.xz"
   sha256 "651764eeed41331e699ead891334e3d9512048f6891d55db7761412323622970"
   license "GPL-2.0-only"
+  revision 1
 
   livecheck do
     url "https://deb.debian.org/debian/pool/main/u/unp/"
@@ -11,10 +12,12 @@ class Unp < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "4d61ff7d0c68522572db61645cd62899a572a64d7e358ed1cfb4080769d0ac59"
+    sha256 cellar: :any, x86_64_windows: "b72a7e475dd8ba4a42a0db20576eb70e325d867b983f8b6f4e4543458bca0bdd"
   end
 
-  depends_on "p7zip"
+  depends_on "sevenzip"
+
+  deny_network_access!
 
   def install
     bin.install %w[unp ucat]

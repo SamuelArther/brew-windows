@@ -1,0 +1,422 @@
+[
+  {
+    "name": "addons-linter",
+    "status": "ok",
+    "seconds": 71
+  },
+  {
+    "name": "antigen",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "appwrite",
+    "status": "ok",
+    "seconds": 92
+  },
+  {
+    "name": "arcane-cli",
+    "status": "build",
+    "seconds": 8
+  },
+  {
+    "name": "asc",
+    "status": "ok",
+    "seconds": 135
+  },
+  {
+    "name": "azion",
+    "status": "ok",
+    "seconds": 111
+  },
+  {
+    "name": "calm-cli",
+    "status": "ok",
+    "seconds": 128
+  },
+  {
+    "name": "cargo-expand",
+    "status": "ok",
+    "seconds": 278
+  },
+  {
+    "name": "cargo-public-api",
+    "status": "test",
+    "seconds": 177
+  },
+  {
+    "name": "cfv",
+    "status": "ok",
+    "seconds": 31
+  },
+  {
+    "name": "chainloop-cli",
+    "status": "build",
+    "seconds": 8
+  },
+  {
+    "name": "chardet",
+    "status": "ok",
+    "seconds": 64
+  },
+  {
+    "name": "cmake-language-server",
+    "status": "ok",
+    "seconds": 81
+  },
+  {
+    "name": "cmake-lint",
+    "status": "ok",
+    "seconds": 22
+  },
+  {
+    "name": "coconut",
+    "status": "ok",
+    "seconds": 169
+  },
+  {
+    "name": "crowdin",
+    "status": "ok",
+    "seconds": 59
+  },
+  {
+    "name": "d2",
+    "status": "build",
+    "seconds": 50
+  },
+  {
+    "name": "deepline",
+    "status": "ok",
+    "seconds": 89
+  },
+  {
+    "name": "dezoomify-cli",
+    "status": "ok",
+    "seconds": 677
+  },
+  {
+    "name": "diffle",
+    "status": "test",
+    "seconds": 787
+  },
+  {
+    "name": "dolt",
+    "status": "build",
+    "seconds": 10
+  },
+  {
+    "name": "e2b",
+    "status": "ok",
+    "seconds": 62
+  },
+  {
+    "name": "epinio",
+    "status": "ok",
+    "seconds": 200
+  },
+  {
+    "name": "exploitdb",
+    "status": "ok",
+    "seconds": 145
+  },
+  {
+    "name": "fabric-ai",
+    "status": "ok",
+    "seconds": 141
+  },
+  {
+    "name": "fallow",
+    "status": "ok",
+    "seconds": 1982
+  },
+  {
+    "name": "faudio",
+    "status": "ok",
+    "seconds": 18
+  },
+  {
+    "name": "fern-api",
+    "status": "ok",
+    "seconds": 31
+  },
+  {
+    "name": "forgejo-runner",
+    "status": "ok",
+    "seconds": 36
+  },
+  {
+    "name": "git-graph",
+    "status": "test",
+    "seconds": 114
+  },
+  {
+    "name": "git-pkgs-proxy",
+    "status": "build",
+    "seconds": 40
+  },
+  {
+    "name": "go-task",
+    "status": "ok",
+    "seconds": 120
+  },
+  {
+    "name": "goenv",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "gomi",
+    "status": "ok",
+    "seconds": 23
+  },
+  {
+    "name": "gosu",
+    "status": "ok",
+    "seconds": 272
+  },
+  {
+    "name": "groovysdk",
+    "status": "ok",
+    "seconds": 64
+  },
+  {
+    "name": "httpx2",
+    "status": "ok",
+    "seconds": 103
+  },
+  {
+    "name": "immudb",
+    "status": "test",
+    "seconds": 127
+  },
+  {
+    "name": "infracost",
+    "status": "ok",
+    "seconds": 32
+  },
+  {
+    "name": "ipsw",
+    "status": "ok",
+    "seconds": 189
+  },
+  {
+    "name": "jbang",
+    "status": "test",
+    "seconds": 4
+  },
+  {
+    "name": "keploy",
+    "status": "build",
+    "seconds": 10
+  },
+  {
+    "name": "kn",
+    "status": "ok",
+    "seconds": 145
+  },
+  {
+    "name": "kosli-cli",
+    "status": "build",
+    "seconds": 4
+  },
+  {
+    "name": "lfk",
+    "status": "build",
+    "seconds": 6
+  },
+  {
+    "name": "marked",
+    "status": "ok",
+    "seconds": 28
+  },
+  {
+    "name": "marmite",
+    "status": "ok",
+    "seconds": 583
+  },
+  {
+    "name": "massdriver",
+    "status": "test",
+    "seconds": 116
+  },
+  {
+    "name": "mkbrr",
+    "status": "ok",
+    "seconds": 21
+  },
+  {
+    "name": "mmctl",
+    "status": "ok",
+    "seconds": 233
+  },
+  {
+    "name": "mockserver",
+    "status": "ok",
+    "seconds": 16
+  },
+  {
+    "name": "newrelic-cli",
+    "status": "build",
+    "seconds": 33
+  },
+  {
+    "name": "nuxi",
+    "status": "ok",
+    "seconds": 134
+  },
+  {
+    "name": "obscura",
+    "status": "ok",
+    "seconds": 499
+  },
+  {
+    "name": "octl",
+    "status": "ok",
+    "seconds": 109
+  },
+  {
+    "name": "open-code-review",
+    "status": "ok",
+    "seconds": 60
+  },
+  {
+    "name": "oxfmt",
+    "status": "ok",
+    "seconds": 11
+  },
+  {
+    "name": "packslip",
+    "status": "ok",
+    "seconds": 246
+  },
+  {
+    "name": "pdfcraft-cli",
+    "status": "ok",
+    "seconds": 1078
+  },
+  {
+    "name": "phrase-cli",
+    "status": "ok",
+    "seconds": 13
+  },
+  {
+    "name": "plumesign",
+    "status": "build",
+    "seconds": 507
+  },
+  {
+    "name": "pscale",
+    "status": "ok",
+    "seconds": 125
+  },
+  {
+    "name": "pyrefly",
+    "status": "ok",
+    "seconds": 1164
+  },
+  {
+    "name": "rancher-cli",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "redocly-cli",
+    "status": "ok",
+    "seconds": 23
+  },
+  {
+    "name": "render",
+    "status": "build",
+    "seconds": 4
+  },
+  {
+    "name": "roadrunner",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "rollup",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "rulesync",
+    "status": "ok",
+    "seconds": 83
+  },
+  {
+    "name": "rustfs-cli",
+    "status": "ok",
+    "seconds": 764
+  },
+  {
+    "name": "ryelang",
+    "status": "ok",
+    "seconds": 91
+  },
+  {
+    "name": "sanity",
+    "status": "ok",
+    "seconds": 395
+  },
+  {
+    "name": "sbomasm",
+    "status": "ok",
+    "seconds": 22
+  },
+  {
+    "name": "sqlite-utils",
+    "status": "ok",
+    "seconds": 106
+  },
+  {
+    "name": "stripe-cli",
+    "status": "build",
+    "seconds": 4
+  },
+  {
+    "name": "tgrep",
+    "status": "ok",
+    "seconds": 206
+  },
+  {
+    "name": "trimmomatic",
+    "status": "build",
+    "seconds": 34
+  },
+  {
+    "name": "trinity",
+    "status": "build",
+    "seconds": 30
+  },
+  {
+    "name": "unp",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "vectorcraft-cli",
+    "status": "ok",
+    "seconds": 1980
+  },
+  {
+    "name": "webdav",
+    "status": "test",
+    "seconds": 61
+  },
+  {
+    "name": "winetricks",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "wp-cli-completion",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "zot",
+    "status": "ok",
+    "seconds": 40
+  }
+]

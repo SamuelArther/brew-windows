@@ -1,8 +1,8 @@
 class ForgejoRunner < Formula
   desc "Official Actions runner for Forgejo instances"
   homepage "https://code.forgejo.org/forgejo/runner"
-  url "https://code.forgejo.org/forgejo/runner/archive/v13.2.2.tar.gz"
-  sha256 "81af58eeba53154c7d69f1ecf4501d7d04cf61b3d4fe31373f5e74fd7ea2a927"
+  url "https://code.forgejo.org/forgejo/runner/archive/v13.3.0.tar.gz"
+  sha256 "d3ffdb586c8ea16cf2c18e68cdee9cf66dbc31a2a08e651987ab64df17b48170"
   license "GPL-3.0-or-later"
 
   livecheck do
@@ -13,7 +13,7 @@ class ForgejoRunner < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "7272e6602887d88d2db2673ae56e571e79b3022dfa44ca6dae7c467c3bf045c7"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "bb23506b62c8abd8b9ee21f48a02c099651ba40e93f4bf9af48f57a9be58ccd7"
   end
 
   depends_on "go" => :build

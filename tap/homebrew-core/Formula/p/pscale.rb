@@ -1,13 +1,13 @@
 class Pscale < Formula
   desc "CLI for PlanetScale Database"
   homepage "https://www.planetscale.com/"
-  url "https://github.com/planetscale/cli/archive/refs/tags/v0.356.0.tar.gz"
-  sha256 "dd3ce1f471099ef68247549d212383cc120f9758d939b0ed85337161b3718db5"
+  url "https://github.com/planetscale/cli/archive/refs/tags/v0.358.0.tar.gz"
+  sha256 "96ef4bb59d6c028e4398b4278bee9b9ce33ff9a8637ea911af1a15b336139908"
   license "Apache-2.0"
   head "https://github.com/planetscale/cli.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "7b79f8f8882c1da7d986a3fda005fda571aa7746299dcee091c266f7255e99f3"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "34cef223d178dd22d657e6a9a4f4a254efff7a0840b34caf28a4f71abf402440"
   end
 
   depends_on "go" => :build

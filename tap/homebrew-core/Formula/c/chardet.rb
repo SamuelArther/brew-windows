@@ -8,10 +8,12 @@ class Chardet < Formula
   license "0BSD"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "1a9c94caa645d50453241e6bb15beb15a626fe01239f8bc570dd6344b365269c"
+    sha256 cellar: :any, x86_64_windows: "a2d31a34676fcc1754ccaf9ca23f5022da9a1d3827a58e91be979f9b0c7e055e"
   end
 
   depends_on "python@3.15"
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

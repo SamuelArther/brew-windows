@@ -1,13 +1,13 @@
 class Sbomasm < Formula
   desc "Tool to assemble and edit SBOMs"
   homepage "https://github.com/interlynk-io/sbomasm"
-  url "https://github.com/interlynk-io/sbomasm/archive/refs/tags/v2.1.2.tar.gz"
-  sha256 "1d23e648621b6094bcdcbcb0a5443dca403a1fa78f402ae372406b2e9547d7b3"
+  url "https://github.com/interlynk-io/sbomasm/archive/refs/tags/v2.1.3.tar.gz"
+  sha256 "6df917962603e1de33ab83e56f9c22391cd519693bfa8b09040ffd7faa999e78"
   license "Apache-2.0"
   head "https://github.com/interlynk-io/sbomasm.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "f2f50d46a08840074a67807401210ba55d17edaf0f4392339b321f79e166961b"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "7971e5394ce84e934bb9033551bdc3475f8ac2127e4fc6452a8c37bb5474a07a"
   end
 
   depends_on "go" => :build
@@ -19,9 +19,10 @@ class Sbomasm < Formula
   end
 
   def install
+    commit = build.head? ? Utils.git_head : tap.user
     ldflags = %W[
       -X sigs.k8s.io/release-utils/version.gitVersion=#{version}
-      -X sigs.k8s.io/release-utils/version.gitCommit=#{build.head? ? Utils.git_head : tap.user}
+      -X sigs.k8s.io/release-utils/version.gitCommit=#{commit}
       -X sigs.k8s.io/release-utils/version.gitTreeState=clean
       -X sigs.k8s.io/release-utils/version.buildDate=#{time.iso8601}
     ]

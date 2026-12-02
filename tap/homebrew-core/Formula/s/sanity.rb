@@ -1,12 +1,12 @@
 class Sanity < Formula
   desc "Command-line interface for Sanity"
   homepage "https://www.sanity.io/"
-  url "https://registry.npmjs.org/@sanity/cli/-/cli-8.36.0.tgz"
-  sha256 "0837c3a5c77849b027d1fa6484ab7942e159534ff39390e7ad8037f8c75eb399"
+  url "https://registry.npmjs.org/@sanity/cli/-/cli-8.37.0.tgz"
+  sha256 "23a23a8b1147f24e686d7d0b7ea19b58a67dd170023e8bc2533fae0d6c446994"
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "ea220dc23fac25d94b46772d133b0d01354fcdfb5fa8d5b76cda830d39a1e532"
+    sha256 cellar: :any, x86_64_windows: "6fb117b62233df1f7184e76b2e544dc251cf76a19cff104f7f3658ca4484cac0"
   end
 
   depends_on "node"

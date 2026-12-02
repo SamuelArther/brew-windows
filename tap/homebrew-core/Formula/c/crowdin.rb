@@ -1,8 +1,8 @@
 class Crowdin < Formula
   desc "Command-line tool that allows to manage your resources with crowdin.com"
   homepage "https://support.crowdin.com/cli-tool/"
-  url "https://github.com/crowdin/crowdin-cli/archive/refs/tags/5.6.0.tar.gz"
-  sha256 "7092ca11e203904ee37a976c09ec99e31c09524ad0aa767d04433344d6f1306a"
+  url "https://github.com/crowdin/crowdin-cli/archive/refs/tags/5.6.1.tar.gz"
+  sha256 "e8e7ee50c9fb739996d837c0e3c9a84e25708e29ddcc63615dcf8eb94b724335"
   license "MIT"
 
   livecheck do
@@ -11,7 +11,7 @@ class Crowdin < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "b4689aab05e6c5e0e8abb5a27f24a98a3c39a168cd2b09e4713dd1703a9028f0"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "86a3d9f0fff8162acf438e879e8c1de6ea92d30323dbb38d8ae0708d78d78cfc"
   end
 
   depends_on "bun" => :build

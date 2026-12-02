@@ -12,11 +12,11 @@ class Winetricks < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "f68b37bb46627b359540c20d93aa843bd223faeab1f6751b3a735061261147c7"
+    sha256 cellar: :any, x86_64_windows: "99db7dc60d716de399300a5177cd042a073894568720330b8fd677f860140cfb"
   end
 
   depends_on "cabextract"
-  depends_on "p7zip"
+  depends_on "sevenzip"
 
   uses_from_macos "unzip"
 
