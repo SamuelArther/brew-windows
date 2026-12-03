@@ -1,8 +1,8 @@
 class PdfcraftCli < Formula
   desc "Headless PdfCraft CLI and MCP server to create, edit, inspect and fill PDFs"
   homepage "https://getartcraft.com/apps/pdfcraft"
-  url "https://github.com/storytold/pdfcraft/archive/refs/tags/v0.23.1.tar.gz"
-  sha256 "34e3c696760da5945b96a1397bf3b920546deff10880ee33e09efd465620017a"
+  url "https://github.com/storytold/pdfcraft/archive/refs/tags/v0.23.2.tar.gz"
+  sha256 "d2ddfe2f5329de2fe09cb729a03de80aa3765b89b81c132903b9851c72407541"
   license any_of: ["MIT", "Apache-2.0"]
   head "https://github.com/storytold/pdfcraft.git", branch: "main"
 
@@ -12,7 +12,7 @@ class PdfcraftCli < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "94fac6adee8113d690f463bb3b804fd12b526112a7925575ebd876e9b117b184"
+    sha256 cellar: :any, x86_64_windows: "6b257187c8f61231d782a6d4ed7d756ac86aa5601d60f8012740273405b4eac4"
   end
 
   depends_on "rust" => :build

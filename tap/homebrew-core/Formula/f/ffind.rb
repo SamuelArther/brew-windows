@@ -8,14 +8,14 @@ class Ffind < Formula
   license "GPL-3.0-only"
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/ffind-1.0.1"
-    sha256 cellar: :any, x86_64_windows: "ae228af42750eddb9fd555a4f8026e3aca0f69d75d7734d808fd6928708a919a"
+    sha256 cellar: :any, x86_64_windows: "03d4c0db14bb5cdaeaf7a6721dfca16af9ee1f8092e5e8795caba65d86a265e6"
   end
 
   uses_from_macos "python"
 
-  conflicts_with "sleuthkit",
-    because: "both install a `ffind` executable"
+  conflicts_with "sleuthkit", because: "both install a `ffind` executable"
+
+  deny_network_access!
 
   def install
     rewrite_shebang detected_python_shebang(use_python_from_path: true), "ffind"

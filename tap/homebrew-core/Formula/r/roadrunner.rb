@@ -1,8 +1,8 @@
 class Roadrunner < Formula
   desc "High-performance PHP application server, load-balancer and process manager"
   homepage "https://docs.roadrunner.dev/docs"
-  url "https://github.com/roadrunner-server/roadrunner/archive/refs/tags/v3.0.0.tar.gz"
-  sha256 "bf687e6ae9b544ef51db550a7d7588b4f35fa6e04de768c5e115d36f974030a5"
+  url "https://github.com/roadrunner-server/roadrunner/archive/refs/tags/v3.3.1.tar.gz"
+  sha256 "1931574ff51df646706d21cef68a7eebfe5d84534437663c53afcaf149f815ba"
   license "MIT"
   version_scheme 1
   head "https://github.com/roadrunner-server/roadrunner.git", branch: "master"
@@ -13,7 +13,7 @@ class Roadrunner < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "5116b828ba3fb3904ad3777e1cda116d304acd8b966b3e314ec8fdb55ad8b781"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "cba451564a916c45550246a5c3c4fac34c9716ec3bb4c5d62e5601b82a050782"
   end
 
   depends_on "go" => :build

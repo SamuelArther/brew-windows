@@ -6,13 +6,14 @@ class Filtlong < Formula
   license "GPL-3.0-or-later"
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/filtlong-0.3.1"
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "802aa4bc0615c7f82fe96c9df44f33e0da2d6eb0b648c4656a83ed57fcf1bb2d"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "c5589d0fbfe02c9ed7ac494817e890832f980034017716fce394e9de33e850cc"
   end
 
   on_linux do
     depends_on "zlib-ng-compat"
   end
+
+  deny_network_access!
 
   def install
     system "make"

@@ -1,8 +1,8 @@
 class PvMigrate < Formula
   desc "CLI tool to migrate or backup/restore Kubernetes persistent volumes"
   homepage "https://github.com/utkuozdemir/pv-migrate"
-  url "https://github.com/utkuozdemir/pv-migrate/archive/refs/tags/v3.6.2.tar.gz"
-  sha256 "42c82639f48d5d58dd34ed5b7b07072b651a9b090b5955b99afd00153afa069f"
+  url "https://github.com/utkuozdemir/pv-migrate/archive/refs/tags/v3.8.1.tar.gz"
+  sha256 "6a024e404fcb7cae732a685a701ff81bf8d781d360d1494a038ad63961896f79"
   license "Apache-2.0"
   head "https://github.com/utkuozdemir/pv-migrate.git", branch: "main"
 
@@ -12,7 +12,7 @@ class PvMigrate < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "a7167944759a5c0def4f22dddced7815aa1ae30d224b259a6519d1a8b21f4103"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "4d52494f0f7574d27b0a88e7c0fde8092a70b60155613eff6f2074a9076d4339"
   end
 
   depends_on "go" => :build

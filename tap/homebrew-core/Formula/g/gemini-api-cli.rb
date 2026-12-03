@@ -1,13 +1,13 @@
 class GeminiApiCli < Formula
   desc "CLI for Gemini models, media generation, and managed agents"
   homepage "https://github.com/google-gemini/gemini-api-cli"
-  url "https://github.com/google-gemini/gemini-api-cli/archive/refs/tags/v0.5.0.tar.gz"
-  sha256 "3da223c307b0ca9d5e1d788fb3d195f6a024f9dd5001f1c18529972e4d18a7cc"
+  url "https://github.com/google-gemini/gemini-api-cli/archive/refs/tags/v0.5.1.tar.gz"
+  sha256 "5c0d3eb63df6c6c1c13c10a2dd2f4dba4a0dfa7a2c38dc96722410ce9f157193"
   license "Apache-2.0"
   head "https://github.com/google-gemini/gemini-api-cli.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "f0759b6dca8e0a825d39abe700c7b31f8c695efee9e7eeed57697eec02496c34"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "64bbfe8b9676155bb9b7bdaa4db037a69f1ccaf0591b332a325130084704d1f8"
   end
 
   depends_on "go" => :build

@@ -1,0 +1,402 @@
+[
+  {
+    "name": "abseil",
+    "status": "build",
+    "seconds": 31
+  },
+  {
+    "name": "appwrite",
+    "status": "ok",
+    "seconds": 78
+  },
+  {
+    "name": "asak",
+    "status": "ok",
+    "seconds": 195
+  },
+  {
+    "name": "asc",
+    "status": "ok",
+    "seconds": 128
+  },
+  {
+    "name": "azure-dev",
+    "status": "ok",
+    "seconds": 121
+  },
+  {
+    "name": "berglas",
+    "status": "ok",
+    "seconds": 44
+  },
+  {
+    "name": "bitwuzla",
+    "status": "ok",
+    "seconds": 145
+  },
+  {
+    "name": "ca-certificates",
+    "status": "build",
+    "seconds": 2
+  },
+  {
+    "name": "chainloop-cli",
+    "status": "build",
+    "seconds": 8
+  },
+  {
+    "name": "cimg",
+    "status": "ok",
+    "seconds": 25
+  },
+  {
+    "name": "clang-format",
+    "status": "ok",
+    "seconds": 1367
+  },
+  {
+    "name": "coconut",
+    "status": "ok",
+    "seconds": 158
+  },
+  {
+    "name": "context7-mcp",
+    "status": "ok",
+    "seconds": 90
+  },
+  {
+    "name": "cryptography",
+    "status": "build",
+    "seconds": 4
+  },
+  {
+    "name": "cx",
+    "status": "ok",
+    "seconds": 387
+  },
+  {
+    "name": "deepline",
+    "status": "ok",
+    "seconds": 78
+  },
+  {
+    "name": "dezoomify-cli",
+    "status": "ok",
+    "seconds": 722
+  },
+  {
+    "name": "django-completion",
+    "status": "ok",
+    "seconds": 17
+  },
+  {
+    "name": "docker-agent",
+    "status": "build",
+    "seconds": 55
+  },
+  {
+    "name": "docutils",
+    "status": "ok",
+    "seconds": 25
+  },
+  {
+    "name": "dolt",
+    "status": "build",
+    "seconds": 9
+  },
+  {
+    "name": "ethereum",
+    "status": "ok",
+    "seconds": 355
+  },
+  {
+    "name": "evil-helix",
+    "status": "ok",
+    "seconds": 708
+  },
+  {
+    "name": "exploitdb",
+    "status": "ok",
+    "seconds": 187
+  },
+  {
+    "name": "fabric-ai",
+    "status": "ok",
+    "seconds": 160
+  },
+  {
+    "name": "faker",
+    "status": "ok",
+    "seconds": 46
+  },
+  {
+    "name": "fast_float",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "fern-api",
+    "status": "ok",
+    "seconds": 32
+  },
+  {
+    "name": "fernflower",
+    "status": "ok",
+    "seconds": 12
+  },
+  {
+    "name": "fex",
+    "status": "ok",
+    "seconds": 10
+  },
+  {
+    "name": "ffind",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "filtlong",
+    "status": "ok",
+    "seconds": 19
+  },
+  {
+    "name": "gemini-api-cli",
+    "status": "ok",
+    "seconds": 66
+  },
+  {
+    "name": "gitlab-runner",
+    "status": "ok",
+    "seconds": 220
+  },
+  {
+    "name": "goose-lang",
+    "status": "ok",
+    "seconds": 156
+  },
+  {
+    "name": "hf-mcp-server",
+    "status": "test",
+    "seconds": 131
+  },
+  {
+    "name": "httpx",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "infisical",
+    "status": "ok",
+    "seconds": 167
+  },
+  {
+    "name": "istioctl",
+    "status": "ok",
+    "seconds": 203
+  },
+  {
+    "name": "jello",
+    "status": "ok",
+    "seconds": 69
+  },
+  {
+    "name": "jfrog-cli",
+    "status": "build",
+    "seconds": 5
+  },
+  {
+    "name": "kafkactl",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "kargo",
+    "status": "ok",
+    "seconds": 118
+  },
+  {
+    "name": "katana",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "keploy",
+    "status": "build",
+    "seconds": 10
+  },
+  {
+    "name": "kube-bench",
+    "status": "build",
+    "seconds": 55
+  },
+  {
+    "name": "mac",
+    "status": "ok",
+    "seconds": 33
+  },
+  {
+    "name": "massdriver",
+    "status": "test",
+    "seconds": 99
+  },
+  {
+    "name": "mcp-grafana",
+    "status": "ok",
+    "seconds": 142
+  },
+  {
+    "name": "mediamtx",
+    "status": "ok",
+    "seconds": 94
+  },
+  {
+    "name": "mitos",
+    "status": "ok",
+    "seconds": 1188
+  },
+  {
+    "name": "newrelic-cli",
+    "status": "build",
+    "seconds": 26
+  },
+  {
+    "name": "open-code-review",
+    "status": "ok",
+    "seconds": 73
+  },
+  {
+    "name": "openssl@4",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "pdfcraft-cli",
+    "status": "ok",
+    "seconds": 1623
+  },
+  {
+    "name": "pscale",
+    "status": "ok",
+    "seconds": 65
+  },
+  {
+    "name": "pv-migrate",
+    "status": "ok",
+    "seconds": 104
+  },
+  {
+    "name": "pyrefly",
+    "status": "ok",
+    "seconds": 1104
+  },
+  {
+    "name": "pyscn",
+    "status": "ok",
+    "seconds": 35
+  },
+  {
+    "name": "resterm",
+    "status": "ok",
+    "seconds": 120
+  },
+  {
+    "name": "roadrunner",
+    "status": "ok",
+    "seconds": 158
+  },
+  {
+    "name": "robot-framework-robocop",
+    "status": "ok",
+    "seconds": 159
+  },
+  {
+    "name": "rollup",
+    "status": "ok",
+    "seconds": 17
+  },
+  {
+    "name": "rulesync",
+    "status": "ok",
+    "seconds": 78
+  },
+  {
+    "name": "sanity",
+    "status": "ok",
+    "seconds": 404
+  },
+  {
+    "name": "secp256k1",
+    "status": "ok",
+    "seconds": 26
+  },
+  {
+    "name": "sf",
+    "status": "ok",
+    "seconds": 776
+  },
+  {
+    "name": "skills",
+    "status": "ok",
+    "seconds": 13
+  },
+  {
+    "name": "skillshare",
+    "status": "ok",
+    "seconds": 96
+  },
+  {
+    "name": "tele",
+    "status": "ok",
+    "seconds": 103
+  },
+  {
+    "name": "tfstate-lookup",
+    "status": "ok",
+    "seconds": 96
+  },
+  {
+    "name": "tgrep",
+    "status": "ok",
+    "seconds": 316
+  },
+  {
+    "name": "tox",
+    "status": "ok",
+    "seconds": 141
+  },
+  {
+    "name": "tweakcc",
+    "status": "ok",
+    "seconds": 44
+  },
+  {
+    "name": "unciv",
+    "status": "build",
+    "seconds": 8
+  },
+  {
+    "name": "vals",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "vite",
+    "status": "ok",
+    "seconds": 27
+  },
+  {
+    "name": "worm-scraper",
+    "status": "ok",
+    "seconds": 43
+  },
+  {
+    "name": "yamlresume",
+    "status": "ok",
+    "seconds": 76
+  },
+  {
+    "name": "zot",
+    "status": "ok",
+    "seconds": 97
+  }
+]

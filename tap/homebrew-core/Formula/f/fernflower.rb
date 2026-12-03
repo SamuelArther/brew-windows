@@ -12,10 +12,12 @@ class Fernflower < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "f09f6dd133a0ef1e490e4c4514d6673ae28ea0c8956dfd01c19305f4b4b6f7a8"
+    sha256 cellar: :any, x86_64_windows: "07589d1a26ef723f6bafe4ffb74c3d8f55c4162ca5d886f70382270fc67a712a"
   end
 
   depends_on "openjdk"
+
+  deny_network_access!
 
   def install
     libexec.install "java-decompiler-engine-#{version}.jar"

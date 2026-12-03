@@ -7,27 +7,33 @@ class Secp256k1 < Formula
   compatibility_version 1
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "5c64a83266ddd0811e075b0e49b46130ad3fcaebf4d6bdd1e1a3539880a05946"
+    sha256 cellar: :any, x86_64_windows: "de3a0bc6a51284ab097a943d0afc779bd70f8237d5600713651df2321fd538ee"
   end
 
-  depends_on "autoconf" => :build
-  depends_on "automake" => :build
-  depends_on "libtool" => :build
+  depends_on "cmake" => :build
 
   deny_network_access!
 
   def install
-    system "./autogen.sh"
     args = %w[
-      --disable-silent-rules
-      --enable-module-recovery
-      --enable-module-ecdh
-      --enable-module-schnorrsig
-      --enable-module-extrakeys
+      -DSECP256K1_BUILD_BENCHMARK=OFF
+      -DSECP256K1_BUILD_EXHAUSTIVE_TESTS=OFF
+      -DSECP256K1_BUILD_TESTS=OFF
+      -DSECP256K1_ENABLE_MODULE_ECDH=ON
+      -DSECP256K1_ENABLE_MODULE_ELLSWIFT=ON
+      -DSECP256K1_ENABLE_MODULE_EXTRAKEYS=ON
+      -DSECP256K1_ENABLE_MODULE_MUSIG=ON
+      -DSECP256K1_ENABLE_MODULE_RECOVERY=ON
+      -DSECP256K1_ENABLE_MODULE_SCHNORRSIG=ON
+      -DSECP256K1_ENABLE_MODULE_SILENTPAYMENTS=ON
     ]
-    system "./configure", *args, *std_configure_args
-    system "make"
-    system "make", "install"
+    system "cmake", "-S", ".", "-B", "build", "-DBUILD_SHARED_LIBS=ON", *args, *std_cmake_args
+    system "cmake", "--build", "build"
+    system "cmake", "--install", "build"
+
+    system "cmake", "-S", ".", "-B", "build-static", "-DBUILD_SHARED_LIBS=OFF", *args, *std_cmake_args
+    system "cmake", "--build", "build-static"
+    lib.install "build-static/lib/libsecp256k1.a"
   end
 
   test do

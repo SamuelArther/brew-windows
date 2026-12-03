@@ -7,10 +7,12 @@ class WormScraper < Formula
   head "https://github.com/domenic/worm-scraper.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "cf24d38c5d534a37472ddd1fa209feafcfd7fd52b3e42d4444057e60a93cb6ca"
+    sha256 cellar: :any, x86_64_windows: "07005fe535633f9c5c4055c8cbc89964c84cf62cdaf295e87e90bca17f094223"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args
@@ -20,7 +22,7 @@ class WormScraper < Formula
     os = OS.kernel_name.downcase
     arch = Hardware::CPU.intel? ? "x64" : Hardware::CPU.arch.to_s
     node_modules = libexec/"lib/node_modules/worm-scraper/node_modules"
-    node_modules.glob("{bare-fs,bare-path,bare-url}/prebuilds/*")
+    node_modules.glob("bare-{buffer,fs,path,url}/prebuilds/*")
                 .each { |dir| rm_r(dir) if dir.basename.to_s != "#{os}-#{arch}" }
   end
 

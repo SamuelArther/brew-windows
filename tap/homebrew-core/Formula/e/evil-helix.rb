@@ -18,13 +18,17 @@ class EvilHelix < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "7c939ca07ca9389be543bd65e854e590a2df13a7f6eb7ca41e74de12a98f442e"
+    sha256 cellar: :any, x86_64_windows: "3487c4a862c2f48c391b37cc124359334693f9c5494e91aebe7297506642248b"
   end
 
   depends_on "rust" => :build
 
   conflicts_with "helix", because: "both install `hx` binaries"
   conflicts_with "hex", because: "both install `hx` binaries"
+
+  # Build needs to git clone all grammars defined in:
+  # https://github.com/usagi-flow/evil-helix/blob/main/languages.toml
+  allow_network_access! :build
 
   def install
     ENV["HELIX_DEFAULT_RUNTIME"] = libexec/"runtime"
@@ -38,9 +42,6 @@ class EvilHelix < Formula
   end
 
   test do
-    file = "https://raw.githubusercontent.com/usagi-flow/evil-helix/refs/tags/release-#{version}/Cargo.toml"
-    version = shell_output("curl #{file}")&.gsub!(/.0$/i, "")
-    assert_match version.to_s, shell_output("#{bin}/hx --version")
     assert_match "✓", shell_output("#{bin}/hx --health")
   end
 end

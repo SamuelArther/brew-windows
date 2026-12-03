@@ -1,13 +1,13 @@
 class Tgrep < Formula
   desc "Trigram-indexed grep for fast regex search in large codebases"
   homepage "https://github.com/microsoft/tgrep"
-  url "https://github.com/microsoft/tgrep/archive/refs/tags/v1.2.10.tar.gz"
-  sha256 "eb804daba1d59438b72ca8ce566d9d2cb60484c4e07cf7181533461baa25a5bc"
+  url "https://github.com/microsoft/tgrep/archive/refs/tags/v1.3.0.tar.gz"
+  sha256 "bc38c0e8166055e5f3285eac1ae0bc433ebf6e4c55e612fc026c43ea27f44458"
   license "MIT"
   head "https://github.com/microsoft/tgrep.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "de11564674d3ee208be3d2fd2aa869affe2a9de2db6c3ae7e633f8b3929ce8c5"
+    sha256 cellar: :any, x86_64_windows: "881eef87596508ede836d1ed3730a7151252cf5df83e78d17f6eb3683e635ca4"
   end
 
   depends_on "rust" => :build

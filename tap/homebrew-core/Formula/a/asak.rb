@@ -1,13 +1,13 @@
 class Asak < Formula
   desc "Cross-platform audio recording/playback CLI tool with TUI"
   homepage "https://github.com/chaosprint/asak"
-  url "https://github.com/chaosprint/asak/archive/refs/tags/v0.4.0.tar.gz"
-  sha256 "d4df734e87b63cf20f7fa34e15853afa640620043871497d54f78a6818680dd6"
+  url "https://github.com/chaosprint/asak/archive/refs/tags/v0.5.0.tar.gz"
+  sha256 "6ae0b4fa884186c8de58d78e65d37c3d946611211ea768342b912c382baf6f24"
   license "MIT"
   head "https://github.com/chaosprint/asak.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "20c5fe3d03488699b857d1b5969daaaef555b93d41db2dd938a27aede847fbb8"
+    sha256 cellar: :any, x86_64_windows: "6a31cc2d5a79bfba1daaf73d1ece32d6e8c98143eeda677fdaf7e73fa5d79985"
   end
 
   depends_on "pkgconf" => :build

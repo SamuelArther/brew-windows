@@ -1,8 +1,8 @@
 class Bitwuzla < Formula
   desc "SMT solver for bit-vectors, floating-points, arrays and uninterpreted functions"
   homepage "https://bitwuzla.github.io"
-  url "https://github.com/bitwuzla/bitwuzla/archive/refs/tags/0.11.0.tar.gz"
-  sha256 "97d916f5d5fbc79a39ad3d3f95b4871de0fb20d001045289a414826873821d41"
+  url "https://github.com/bitwuzla/bitwuzla/archive/refs/tags/0.11.1.tar.gz"
+  sha256 "592d0b33ac73f817df6a394b00d3483a2d3424f86527dc0caed5b7f5c23578fb"
   license "MIT"
   compatibility_version 2
 
@@ -12,7 +12,7 @@ class Bitwuzla < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "2429ddbe5ab1a20bb7e049f6eec49bf888bb2b2d61db6f2ed9915af9b8ca612e"
+    sha256 cellar: :any, x86_64_windows: "736c30afdfc51a9225d8185852c38680f20d5d9e86960fd3e11de6d418d8c94b"
   end
 
   depends_on "meson" => :build

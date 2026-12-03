@@ -1,13 +1,13 @@
 class McpGrafana < Formula
   desc "MCP server for Grafana"
   homepage "https://github.com/grafana/mcp-grafana"
-  url "https://github.com/grafana/mcp-grafana/archive/refs/tags/v2.4.0.tar.gz"
-  sha256 "265b3541b97ec173c35bff992cab040aa4d1225279cb96dbb608dbc8182f6844"
+  url "https://github.com/grafana/mcp-grafana/archive/refs/tags/v2.5.0.tar.gz"
+  sha256 "57a4fe92910a64c321ddf98d50f43b8c1aa8cd8b267c088eb7d353b06df37ce8"
   license "Apache-2.0"
   head "https://github.com/grafana/mcp-grafana.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "8f91d6849a2ad398900a6c34b713a8cea83f1576758481b232eade22d56fe977"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "84eecdea6fd508617a1c2cbba14d373bf2be4806d58126ec7cf975e0c86c5f53"
   end
 
   depends_on "go" => :build
