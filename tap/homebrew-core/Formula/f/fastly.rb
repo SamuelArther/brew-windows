@@ -1,13 +1,13 @@
 class Fastly < Formula
   desc "Build, deploy and configure Fastly services"
   homepage "https://www.fastly.com/documentation/reference/cli/"
-  url "https://github.com/fastly/cli/archive/refs/tags/v17.2.0.tar.gz"
-  sha256 "9814c0990a68142fbf2e50007eecdd17be368d0dee2b636ca060311a0af6067e"
+  url "https://github.com/fastly/cli/archive/refs/tags/v17.3.0.tar.gz"
+  sha256 "334975c317cbc0f5a847fbc43df8b662eb79014c13a9970c01a78877bb811a3f"
   license "Apache-2.0"
   head "https://github.com/fastly/cli.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "c20b2bbe5edd1c669ba1e9bf29c0f15aff7512d6c1bd2fc1dece560bb15a8144"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "a940e5d6fce7813cadf8f4e3eb10faa4ec149c8483572620e032e5de9e2290d4"
   end
 
   depends_on "go" => :build

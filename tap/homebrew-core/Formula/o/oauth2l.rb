@@ -6,8 +6,13 @@ class Oauth2l < Formula
   license "Apache-2.0"
   head "https://github.com/google/oauth2l.git", branch: "master"
 
+  livecheck do
+    url :stable
+    regex(/^v?(\d+(?:\.\d+)+)$/i)
+  end
+
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "f40455db46f685252ba4d1dd79377f84dc23fb801c8c4a3aa3624e859a7bdbc1"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "3c03e3ab8e26c9b957d437790d809698f4fb1f6b218a2c7715086832ce4631ec"
   end
 
   depends_on "go" => :build

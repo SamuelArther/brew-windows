@@ -1,12 +1,12 @@
 class SystemdLsp < Formula
   desc "Language server for systemd unit files"
   homepage "https://github.com/JFryy/systemd-lsp"
-  url "https://github.com/JFryy/systemd-lsp/archive/refs/tags/v2026.11.02.tar.gz"
-  sha256 "2f8e31311e2c8b93a6e02d7be2b81691ffc02066fdf1a6d41529e7b53a4e80aa"
+  url "https://github.com/JFryy/systemd-lsp/archive/refs/tags/v2026.12.03.tar.gz"
+  sha256 "cc2177a721e1a08818ed4adb416c48b850ef0b3ad6c7f6ac2405013a9ece3803"
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "2d53f156e9d33f245e40c73c251845601d0f781f182d62c806d5a65250da646d"
+    sha256 cellar: :any, x86_64_windows: "5b559021e37bdd19e10feac36cb446f9030077c8a8701542c3789e9eaa363249"
   end
 
   depends_on "rust" => :build

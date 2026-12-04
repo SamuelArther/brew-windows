@@ -1,13 +1,13 @@
 class Llhttp < Formula
   desc "Port of http_parser to llparse"
   homepage "https://llhttp.org/"
-  url "https://github.com/nodejs/llhttp/archive/refs/tags/release/v9.4.4.tar.gz"
-  sha256 "5600adb1498f82a9c719b8eb19310021737388e0d92362a6d47be532710d3c96"
+  url "https://github.com/nodejs/llhttp/archive/refs/tags/release/v9.5.0.tar.gz"
+  sha256 "956d68fbe263eecd774aadc4e8880fdb380526f712745ab4ee1402d251a3b362"
   license "MIT"
-  compatibility_version 2
+  compatibility_version 3
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "4ef6cabf9786441a756b97ec1c06f4dd12361d59d7d80160138a7b925b454c83"
+    sha256 cellar: :any, x86_64_windows: "1c47727093c276a6b0fdddcde7ccf45cf3b3ce1f32c132cb3c950e9a456cb6d2"
   end
 
   depends_on "cmake" => :build

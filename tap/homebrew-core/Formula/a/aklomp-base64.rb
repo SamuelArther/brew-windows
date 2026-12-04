@@ -1,13 +1,13 @@
 class AklompBase64 < Formula
   desc "Fast Base64 stream encoder/decoder in C99, with SIMD acceleration"
   homepage "https://github.com/aklomp/base64"
-  url "https://github.com/aklomp/base64/archive/refs/tags/v0.5.3.tar.gz"
-  sha256 "74f83a5396660dfe5a09f0339982c03c44ef018e459a8bfcde8b31ca7444aa42"
+  url "https://github.com/aklomp/base64/archive/refs/tags/v0.6.0.tar.gz"
+  sha256 "2e84a02a0119c0c5baf0cd73e4b35ee5cd8878dca57309442ef21b0a8349660a"
   license "BSD-2-Clause"
   compatibility_version 1
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "927059c4df1bd69757194bc89ac3bc4422e8fef2cde3a6483bda2f783963df58"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "39a015f779ace79a9828dd0cdf50944f80035b9b4e661769f77863c3cdb855b2"
   end
 
   depends_on "cmake" => :build

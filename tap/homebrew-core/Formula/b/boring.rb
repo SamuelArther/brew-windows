@@ -1,15 +1,15 @@
 class Boring < Formula
   desc "Simple command-line SSH tunnel manager that just works"
   homepage "https://alebeck.github.io/boring/"
-  url "https://github.com/alebeck/boring/archive/refs/tags/v0.18.1.tar.gz"
-  sha256 "a847e3fbd99eaf82c5a3386c51021a6b93c0b74eb9f51ebbfac8e2bca9547a16"
+  url "https://github.com/alebeck/boring/archive/refs/tags/v0.18.3.tar.gz"
+  sha256 "3312fd5730bf31d9cf2bd38d9ebb8d0136f20f96d02a42e5bb0eb28512be4b1f"
   license "MIT"
   head "https://github.com/alebeck/boring.git", branch: "main"
 
   no_autobump! because: :bumped_by_upstream
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "363082253654e074209cbf3642e820e96f6cfd41cd15b7dbf58232cf4c110c7f"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "a61301c1244cc789626a9a31d5c08d36a7b5bb0ac2f2f122f8ff92322877d24b"
   end
 
   depends_on "go" => :build

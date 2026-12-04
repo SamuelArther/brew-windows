@@ -1,17 +1,17 @@
 class CalmCli < Formula
   desc "CLI allows you to interact with the Common Architecture Language Model (CALM)"
   homepage "https://github.com/finos/architecture-as-code/tree/main/cli"
-  url "https://registry.npmjs.org/@finos/calm-cli/-/calm-cli-1.74.3.tgz"
-  sha256 "e5041f6fdebb89f634d574dcfde3a8510adab0e34b3f036cafc09e48f3adbd6a"
+  url "https://registry.npmjs.org/@finos/calm-cli/-/calm-cli-1.74.4.tgz"
+  sha256 "59c9e94965675cb716db20f964519f0feac751db64534714822efd8f14a78488"
   license "Apache-2.0"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "9a4f32cd1927598f7b1ea1cf49b6f166eaef37de1ecbea8b352be334b8a5e1ec"
+    sha256 cellar: :any, x86_64_windows: "9dc00f342d5bb2ef623fbf0b10bb021c9a00d64f8cac82d3eb5fc935079a3335"
   end
 
   depends_on "node"
 
-  resource "testdata", :test do
+  resource "homebrew-testdata", :test do
     url "https://raw.githubusercontent.com/finos/architecture-as-code/717350bec736a7f931c7c09df6b0b0b56e51612f/calm/getting-started/conference-signup.pattern.json"
     sha256 "26bb2979bb3e8a3a8eea2dfe0bd19aaa374770be61ee42c509c773c2fcc6c063"
   end
@@ -24,7 +24,7 @@ class CalmCli < Formula
   end
 
   test do
-    testpath.install resource("testdata")
+    testpath.install resource("homebrew-testdata")
     system bin/"calm", "generate",
                        "--pattern", "./conference-signup.pattern.json",
                        "--output", "./conference-signup.arch.json"
