@@ -1,13 +1,13 @@
 class Yo < Formula
   desc "CLI tool for running Yeoman generators"
   homepage "https://yeoman.io"
-  url "https://registry.npmjs.org/yo/-/yo-7.0.1.tgz"
-  sha256 "466f653547a99ae4cf0de84beac13b8a882804f56718d81df3a2327343bbf7f4"
+  url "https://registry.npmjs.org/yo/-/yo-8.0.0.tgz"
+  sha256 "528386eb7b2a49536ad74b9c96cabf69a58641d36c61c018de5e96f93b47a298"
   license "BSD-2-Clause"
   head "https://github.com/yeoman/yo.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "9d3c8d60a3d48ad397372f175ef88d81f65d8aa7e12a2b65014f22dcf0051047"
+    sha256 cellar: :any, x86_64_windows: "d1ef5463b6423852e66f2bd831eb6e4dddd262e99365bbc2adc0ddd4d96deb91"
   end
 
   depends_on "node"

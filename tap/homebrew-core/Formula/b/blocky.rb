@@ -1,13 +1,18 @@
 class Blocky < Formula
   desc "Fast and lightweight DNS proxy as ad-blocker for local network"
   homepage "https://0xerr0r.github.io/blocky/"
-  url "https://github.com/0xerr0r/blocky/archive/refs/tags/v0.36.0.tar.gz"
-  sha256 "98b613b88c2b960b091ebfa7c3622a325e47528da6c636d313efdf183a8bd254"
+  url "https://github.com/0xerr0r/blocky/archive/refs/tags/v0.38.0.tar.gz"
+  sha256 "0cfe92a06572bdd8cdd0c13e513b026ea0ca697768b7ed2ba9b0628359813f14"
   license "Apache-2.0"
   head "https://github.com/0xerr0r/blocky.git", branch: "main"
 
+  livecheck do
+    url :stable
+    regex(/^v?(\d+(?:\.\d+)+)$/i)
+  end
+
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "ee6d4e9764c966b6dbebf17304e0337fb0793456bac9d335b8e4db65df9d723c"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "c0c796f2ac178fca0d2fd71a4918bd4b02d10b951e9f3bc37af68af63bf003f0"
   end
 
   depends_on "go" => :build

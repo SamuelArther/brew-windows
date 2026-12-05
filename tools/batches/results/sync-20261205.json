@@ -1,0 +1,307 @@
+[
+  {
+    "name": "abseil",
+    "status": "build",
+    "seconds": 29
+  },
+  {
+    "name": "asc",
+    "status": "ok",
+    "seconds": 156
+  },
+  {
+    "name": "aws-iam-authenticator",
+    "status": "ok",
+    "seconds": 105
+  },
+  {
+    "name": "blocky",
+    "status": "ok",
+    "seconds": 68
+  },
+  {
+    "name": "cimg",
+    "status": "ok",
+    "seconds": 29
+  },
+  {
+    "name": "context7-mcp",
+    "status": "ok",
+    "seconds": 85
+  },
+  {
+    "name": "cryptography",
+    "status": "build",
+    "seconds": 4
+  },
+  {
+    "name": "dblab",
+    "status": "ok",
+    "seconds": 36
+  },
+  {
+    "name": "deepline",
+    "status": "ok",
+    "seconds": 73
+  },
+  {
+    "name": "docker-agent",
+    "status": "ok",
+    "seconds": 194
+  },
+  {
+    "name": "dolt",
+    "status": "ok",
+    "seconds": 192
+  },
+  {
+    "name": "eas-cli",
+    "status": "ok",
+    "seconds": 216
+  },
+  {
+    "name": "eye-d3",
+    "status": "ok",
+    "seconds": 42
+  },
+  {
+    "name": "fabric-ai",
+    "status": "ok",
+    "seconds": 106
+  },
+  {
+    "name": "fern-api",
+    "status": "ok",
+    "seconds": 21
+  },
+  {
+    "name": "firebase-cli",
+    "status": "ok",
+    "seconds": 346
+  },
+  {
+    "name": "forcecli",
+    "status": "ok",
+    "seconds": 109
+  },
+  {
+    "name": "gemini-api-cli",
+    "status": "ok",
+    "seconds": 20
+  },
+  {
+    "name": "gitea-runner",
+    "status": "ok",
+    "seconds": 30
+  },
+  {
+    "name": "gitsign",
+    "status": "ok",
+    "seconds": 190
+  },
+  {
+    "name": "go-parquet-tools",
+    "status": "ok",
+    "seconds": 100
+  },
+  {
+    "name": "gomi",
+    "status": "ok",
+    "seconds": 23
+  },
+  {
+    "name": "graphql-inspector",
+    "status": "ok",
+    "seconds": 83
+  },
+  {
+    "name": "greenmask",
+    "status": "ok",
+    "seconds": 44
+  },
+  {
+    "name": "httpx2",
+    "status": "ok",
+    "seconds": 140
+  },
+  {
+    "name": "infisical",
+    "status": "ok",
+    "seconds": 180
+  },
+  {
+    "name": "kafkactl-gcp-plugin",
+    "status": "build",
+    "seconds": 4
+  },
+  {
+    "name": "kamal-proxy",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "keploy",
+    "status": "build",
+    "seconds": 12
+  },
+  {
+    "name": "kics",
+    "status": "ok",
+    "seconds": 300
+  },
+  {
+    "name": "kuna",
+    "status": "test",
+    "seconds": 611
+  },
+  {
+    "name": "lazycut",
+    "status": "ok",
+    "seconds": 383
+  },
+  {
+    "name": "lefthook",
+    "status": "build",
+    "seconds": 54
+  },
+  {
+    "name": "lego",
+    "status": "ok",
+    "seconds": 242
+  },
+  {
+    "name": "linecast",
+    "status": "ok",
+    "seconds": 93
+  },
+  {
+    "name": "mcp-remote",
+    "status": "ok",
+    "seconds": 29
+  },
+  {
+    "name": "memcache-top",
+    "status": "test",
+    "seconds": 4
+  },
+  {
+    "name": "moco",
+    "status": "test",
+    "seconds": 10
+  },
+  {
+    "name": "n8n-mcp",
+    "status": "ok",
+    "seconds": 105
+  },
+  {
+    "name": "nx",
+    "status": "ok",
+    "seconds": 136
+  },
+  {
+    "name": "pi-coding-agent",
+    "status": "ok",
+    "seconds": 210
+  },
+  {
+    "name": "pscale",
+    "status": "build",
+    "seconds": 4
+  },
+  {
+    "name": "pydantic-ai-pax",
+    "status": "build",
+    "seconds": 27
+  },
+  {
+    "name": "quick-lint-js",
+    "status": "ok",
+    "seconds": 117
+  },
+  {
+    "name": "rulesync",
+    "status": "ok",
+    "seconds": 91
+  },
+  {
+    "name": "ryelang",
+    "status": "build",
+    "seconds": 6
+  },
+  {
+    "name": "sanity",
+    "status": "ok",
+    "seconds": 459
+  },
+  {
+    "name": "scalingo",
+    "status": "build",
+    "seconds": 8
+  },
+  {
+    "name": "sccache",
+    "status": "ok",
+    "seconds": 719
+  },
+  {
+    "name": "shadcn",
+    "status": "ok",
+    "seconds": 382
+  },
+  {
+    "name": "skills",
+    "status": "ok",
+    "seconds": 16
+  },
+  {
+    "name": "slackdump",
+    "status": "ok",
+    "seconds": 132
+  },
+  {
+    "name": "snyk-cli",
+    "status": "ok",
+    "seconds": 186
+  },
+  {
+    "name": "stripe-cli",
+    "status": "build",
+    "seconds": 4
+  },
+  {
+    "name": "swc",
+    "status": "ok",
+    "seconds": 628
+  },
+  {
+    "name": "ta-lib",
+    "status": "ok",
+    "seconds": 782
+  },
+  {
+    "name": "tidemail",
+    "status": "ok",
+    "seconds": 46
+  },
+  {
+    "name": "weaviate",
+    "status": "ok",
+    "seconds": 255
+  },
+  {
+    "name": "wordcraft-cli",
+    "status": "build",
+    "seconds": 65
+  },
+  {
+    "name": "yamlresume",
+    "status": "ok",
+    "seconds": 77
+  },
+  {
+    "name": "yo",
+    "status": "ok",
+    "seconds": 118
+  }
+]

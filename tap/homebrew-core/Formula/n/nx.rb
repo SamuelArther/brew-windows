@@ -1,13 +1,13 @@
 class Nx < Formula
   desc "Smart, Fast and Extensible Build System"
   homepage "https://nx.dev"
-  url "https://registry.npmjs.org/nx/-/nx-24.0.6.tgz"
-  sha256 "2889e2c94ceb71aec7e39a0a2657a54feae55c1572867c200a8ba8540314023a"
+  url "https://registry.npmjs.org/nx/-/nx-24.1.1.tgz"
+  sha256 "7167f90e881990a4cf0ffe898e29937d43b1f0e0b69af0d2455f35a89aab2a40"
   license "MIT"
   version_scheme 1
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "1bf8afa14a78cf7f44400e9a99616d009a6fd1f8f0cdc16e5b1a633fa3db76cf"
+    sha256 cellar: :any, x86_64_windows: "2a0176e6a10d3911ddf41a0855180898c3316010da2da585230f96f409c197d7"
   end
 
   depends_on "node"

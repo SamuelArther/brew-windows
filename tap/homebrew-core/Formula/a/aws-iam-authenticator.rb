@@ -1,8 +1,8 @@
 class AwsIamAuthenticator < Formula
   desc "Use AWS IAM credentials to authenticate to Kubernetes"
   homepage "https://github.com/kubernetes-sigs/aws-iam-authenticator"
-  url "https://github.com/kubernetes-sigs/aws-iam-authenticator/archive/refs/tags/v0.7.22.tar.gz"
-  sha256 "c4636a1307df9d6f1b1656eb1204308bad1fa5b1f438e8f97a4534225b0b9b84"
+  url "https://github.com/kubernetes-sigs/aws-iam-authenticator/archive/refs/tags/v0.7.25.tar.gz"
+  sha256 "13d9efbf2ec0662127805cb0a1b1ec8fae0df8895e8c173277bc0a559fd518d1"
   license "Apache-2.0"
   head "https://github.com/kubernetes-sigs/aws-iam-authenticator.git", branch: "master"
 
@@ -16,7 +16,7 @@ class AwsIamAuthenticator < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "0b2531679887c4b0f10baea8aa6c069e5da49b0526803dd92890bc0082716135"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "f3d6388cd9448ba29d167c1d0d7a1d75605352a518900083ba52256fd0f55427"
   end
 
   depends_on "go" => :build

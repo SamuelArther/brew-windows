@@ -1,12 +1,12 @@
 class TaLib < Formula
   desc "Tools for market analysis"
   homepage "https://ta-lib.org/"
-  url "https://github.com/ta-lib/ta-lib/releases/download/v0.8.3/ta-lib-0.8.3-src.tar.gz"
-  sha256 "28b1179b178a0db15f3dad0d846ef77f18eb06db5dfc5b5a8ca153a9ea5d84e6"
+  url "https://github.com/ta-lib/ta-lib/releases/download/v0.8.4/ta-lib-0.8.4-src.tar.gz"
+  sha256 "e8f8f5a61e6b0981d2314485d5151660735828ba461fbd7ebced1d1312edcae3"
   license "BSD-3-Clause"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "4fa570c0f0b8dae587e674eb9d704c2ab561005b8fdfec0310f0edc848c81d34"
+    sha256 cellar: :any, x86_64_windows: "e816ee6bbacfc87ed221633d2db7ebd2fba26ac8dff40d61fab821f3939965e2"
   end
 
   on_macos do
@@ -14,6 +14,8 @@ class TaLib < Formula
     depends_on "automake" => :build
     depends_on "libtool" => :build
   end
+
+  deny_network_access!
 
   def install
     ENV.deparallelize

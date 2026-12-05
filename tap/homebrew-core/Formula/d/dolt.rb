@@ -1,10 +1,11 @@
 class Dolt < Formula
   desc "Git for Data"
   homepage "https://www.dolthub.com"
-  url "https://github.com/dolthub/dolt/archive/refs/tags/v2.5.1.tar.gz"
-  sha256 "c9c750d80fa02043203e2f339885382fa298fedf7e2d76eaf5a3383b58d6dafa"
+  url "https://github.com/dolthub/dolt/archive/refs/tags/v2.8.0.tar.gz"
+  sha256 "733cbb1cc7cdad8ea539524b0978a354ecf5743d43d93b362c7ea79a48d9d5dd"
   license "Apache-2.0"
   version_scheme 1
+  compatibility_version 1
   head "https://github.com/dolthub/dolt.git", branch: "main"
 
   livecheck do
@@ -13,11 +14,11 @@ class Dolt < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "8d59573f11028c21a131a7c3a4d4bb50a03ed7baaa2990c51a74379b5bbdf69e"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "d97276057c1f8723038ec6a6cd2de512dae045490b90626f400db847081d5120"
   end
 
   depends_on "go" => :build
-  depends_on "icu4c@78"
+  depends_on "icu4c@79"
 
   deny_network_access!
 

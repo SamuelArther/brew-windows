@@ -1,8 +1,8 @@
 class Kics < Formula
   desc "Detect vulnerabilities, compliance issues, and misconfigurations"
   homepage "https://kics.io/"
-  url "https://github.com/Checkmarx/kics/archive/refs/tags/v2.2.2.tar.gz"
-  sha256 "1dc51a0c5041118e52610945a358be6cd5d8c676b615cec733d68cf4d821e26b"
+  url "https://github.com/Checkmarx/kics/archive/refs/tags/v2.2.3.tar.gz"
+  sha256 "66ad68355d3fe9f7bb71e142dda7b33756be224341a16690647ea3d944609302"
   license "Apache-2.0"
   head "https://github.com/Checkmarx/kics.git", branch: "master"
 
@@ -12,7 +12,7 @@ class Kics < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "989641ba8989134c198c741cd9e5616b69822473022f9cde7e1d06de158be7e6"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "7b8c89318bd939c7106c530ad358acf120591d192541bae961916359ed3340dd"
   end
 
   depends_on "go" => :build
