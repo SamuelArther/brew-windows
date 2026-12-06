@@ -6,10 +6,12 @@ class Cspell < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "1bc8144f34aa4f3642c4655f6c88fdbb68aecf9f26fa47543cc6a68b763dee15"
+    sha256 cellar: :any, x86_64_windows: "cc6b4428cc2c6d07ed8095c713a8d833561addf71211b2d184ad5b0e3c3e2673"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

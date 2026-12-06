@@ -1,8 +1,8 @@
 class PhotocraftCli < Formula
   desc "Headless PhotoCraft engine to convert, inspect and batch-edit images"
   homepage "https://getartcraft.com/apps/photocraft"
-  url "https://github.com/storytold/photocraft/archive/refs/tags/v0.23.1.tar.gz"
-  sha256 "66786e5b1e88bff0a1f04ab5073be50faa7e65b3cdebcbd679e1837ff52a82c6"
+  url "https://github.com/storytold/photocraft/archive/refs/tags/v0.24.1.tar.gz"
+  sha256 "025da6a95a42e464fbe6807ed94c6d3787a738d1e44f46176bd8b5e3542295c8"
   license any_of: ["MIT", "Apache-2.0"]
   head "https://github.com/storytold/photocraft.git", branch: "main"
 
@@ -12,7 +12,7 @@ class PhotocraftCli < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "f8cdf109f3494447043afc15bef3329651101fc6fb6afe30b22f6166e5427863"
+    sha256 cellar: :any, x86_64_windows: "1012036e90ccc03b3dca8b41730db942a96d6c08c2c05f04e6dd0d0e34ae1a38"
   end
 
   depends_on "rust" => :build

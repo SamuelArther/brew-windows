@@ -6,10 +6,12 @@ class Cqlkit < Formula
   license "Apache-2.0"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "002644ea60f85d44dbf8e0800f3da72610b694893db07a7d41fb88cc3c55bc3d"
+    sha256 cellar: :any, x86_64_windows: "90b0a79a62a5ff900d7850904c73b2c41e0e17bb5e3e2ea1a261c8e8e3176d8e"
   end
 
   depends_on "openjdk"
+
+  deny_network_access!
 
   def install
     libexec.install %w[bin lib]

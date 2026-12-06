@@ -11,9 +11,10 @@ class Cppp < Formula
   end
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/cppp-2.9"
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "c18b58c59de4457f8063687c166b22639fa91bb190fb0d1aeee8ced13200d36c"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "84fad367d559799053fb118b390e4f6aed26b6769fb5717af66025f66eb1f7eb"
   end
+
+  deny_network_access!
 
   def install
     system "make"

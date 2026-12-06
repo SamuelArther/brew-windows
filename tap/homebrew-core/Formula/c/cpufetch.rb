@@ -10,9 +10,10 @@ class Cpufetch < Formula
   # https://github.com/Dr-Noob/cpufetch/issues/375
   patch :DATA
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/cpufetch-1.07"
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "2e1400ccf8ec42dfb7a459d6b48435e020ea5857c7b04faff200c02cda661018"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "76405691376bfb8fc437524f0150dfba7f50e22270e278934a6c60965a4a265e"
   end
 
   def install

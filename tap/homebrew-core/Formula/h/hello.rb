@@ -8,8 +8,7 @@ class Hello < Formula
   deny_network_access!
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/hello-2.12.3"
-    sha256 cellar: :any, x86_64_windows: "ffeb7343cd2cf63302341b563f44dbdb05cfa10b4948495553b86cee47941a8a"
+    sha256 cellar: :any, x86_64_windows: "215f38033111b4eb4fe33dc23619969ccc08fec2c5971e687638e047a5464d7a"
   end
 
   def install

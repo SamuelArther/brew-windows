@@ -8,13 +8,17 @@ class Cpplint < Formula
   license "Apache-2.0"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "d5ffae810f83084632a62d8cf464b760b9b48a6ef2d7184769049d37f8be93af"
+    sha256 cellar: :any, x86_64_windows: "2a1e4ea10c830839e51340a63cd60b0dc4955498753defb5ebedfa00eb82e04a"
   end
 
+  depends_on "python-setuptools" => :build
   depends_on "python@3.15"
 
+  deny_network_access!
+
   def install
-    virtualenv_install_with_resources
+    venv = virtualenv_create(libexec, python3)
+    venv.pip_install_and_link(buildpath, build_isolation: false)
 
     # install test data
     pkgshare.install "samples"

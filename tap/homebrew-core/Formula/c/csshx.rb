@@ -8,9 +8,10 @@ class Csshx < Formula
   license any_of: ["Artistic-1.0-Perl", "GPL-1.0-or-later"]
   head "https://github.com/brockgr/csshx.git", branch: "master"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/csshx-0.74"
-    sha256 cellar: :any, x86_64_windows: "8edb3a7c4c28bdbfd7b3a1c12ac26015890b42f2dcd8be6aaf88d417eba8dd20"
+    sha256 cellar: :any, x86_64_windows: "e7239db374c9b2e421ac96aa48e3e8e07fc99b1e04044e092c9f4c5f0117a337"
   end
 
   def install

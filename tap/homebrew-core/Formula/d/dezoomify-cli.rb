@@ -1,13 +1,13 @@
 class DezoomifyCli < Formula
   desc "Download zoomable images from museum websites, image galleries, and map viewers"
   homepage "https://dezoomify.ophir.dev"
-  url "https://github.com/dezoomify/dezoomify/archive/refs/tags/26.12.3.tar.gz"
-  sha256 "8f63bdd188932e252793497e99b564e80c7ca3a52d1c8c21cef570692416c17c"
+  url "https://github.com/dezoomify/dezoomify/archive/refs/tags/26.12.6.tar.gz"
+  sha256 "9442e584fccd94318f8193c9c60cc3c17e4e33f80097fd20efed061a3b16718d"
   license "GPL-3.0-or-later"
   head "https://github.com/dezoomify/dezoomify.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "362dc3d47a7cd5812292cafbe8a810c5d80266d88ebe3c9c31805d92e1b88716"
+    sha256 cellar: :any, x86_64_windows: "c17b9d90d2b08f478f39dfe3483ab78874dd2a189e6e9aab2b243eeade4b7983"
   end
 
   depends_on "node" => :build

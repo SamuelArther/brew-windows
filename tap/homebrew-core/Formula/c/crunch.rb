@@ -5,9 +5,10 @@ class Crunch < Formula
   sha256 "6a8f6c3c7410cc1930e6854d1dadc6691bfef138760509b33722ff2de133fe55"
   license "GPL-2.0-only"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/crunch-3.6"
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "dce401fd1651d08708cd825e40af13bf3a377a2c82934438b33d4d08b2d1707d"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "6b77d5be5e5c68358e844d25019ade779202cb289d02307bd73247607dd274bd"
   end
 
   def install

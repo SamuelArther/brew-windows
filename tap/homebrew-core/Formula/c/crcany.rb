@@ -6,9 +6,10 @@ class Crcany < Formula
   license "Zlib"
   head "https://github.com/madler/crcany.git", branch: "master"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/crcany-2.1"
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "d94818495ca0fe84524af46ddc6287348415103c8ba6488b18862c0e1c44a630"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "d4590b8465aefd3386cb50ba7986dd320f399e05ee7f0eac579a90efafddef18"
   end
 
   def install

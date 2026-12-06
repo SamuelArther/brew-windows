@@ -1,8 +1,8 @@
 class Rustledger < Formula
   desc "Fast, pure Rust implementation of Beancount double-entry accounting"
   homepage "https://rustledger.github.io"
-  url "https://github.com/rustledger/rustledger/archive/refs/tags/v0.24.0.tar.gz"
-  sha256 "0624377cf985722ae367747d586931e746a4c7c09bb962474cf73320d6e5d1ff"
+  url "https://github.com/rustledger/rustledger/archive/refs/tags/v0.25.0.tar.gz"
+  sha256 "b6c0de19c9a3963a1811dab5668d50e69b35dd1828041dc050f93bc17e25f962"
   license "GPL-3.0-only"
   head "https://github.com/rustledger/rustledger.git", branch: "main"
 
@@ -12,7 +12,7 @@ class Rustledger < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "2792e6ec325d95bb902b38f587d49e947a59c5537d4a766a1f42500c90ce289f"
+    sha256 cellar: :any, x86_64_windows: "03b3bd83272ba58c2a0dd812103c48d54c82c406df36920962fce4f32b6ed53e"
   end
 
   depends_on "rust" => :build
@@ -51,7 +51,7 @@ class Rustledger < Formula
 
     system bin/"rledger", "check", testpath/"test.beancount"
 
-    output = shell_output("#{bin}/rledger query #{testpath/"test.beancount"} \"SELECT account, sum(position)\"")
+    output = shell_output("#{bin}/rledger query #{testpath}/test.beancount \"SELECT account, sum(position)\"")
     assert_match "Assets:Bank:Checking", output
   end
 end

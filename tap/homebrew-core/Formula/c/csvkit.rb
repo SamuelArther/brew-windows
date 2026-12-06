@@ -8,7 +8,7 @@ class Csvkit < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "a38d2d460cb483e4793e93d19475e70feb1c5fc4458d90dc75bb29650beb3410"
+    sha256 cellar: :any, x86_64_windows: "090729c77465066f0e9b7d121a0a849e97020faa2fb8737072448b2e23884098"
   end
 
   depends_on "python@3.15"
@@ -102,6 +102,8 @@ class Csvkit < Formula
     url "https://files.pythonhosted.org/packages/07/5a/377161c2d3538d1990d7af382c79f3b2372e880b65de21b01b1a2b78691e/xlrd-2.0.2.tar.gz"
     sha256 "08b5e25de58f21ce71dc7db3b3b8106c1fa776f3024c54e45b45b374e89234c9"
   end
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources
