@@ -8,7 +8,7 @@ class DnscryptWrapper < Formula
   head "https://github.com/Cofyc/dnscrypt-wrapper.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "0651046f531b5f5d17df45d801d56bfddc0569a26907c125ae3febf53737ea61"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "38ca1995c933760d0c3324f9380879cdebdf63b17e21932ca1968b35cfc962d1"
   end
 
   depends_on "autoconf" => :build

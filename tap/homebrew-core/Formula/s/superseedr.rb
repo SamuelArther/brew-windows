@@ -1,13 +1,13 @@
 class Superseedr < Formula
   desc "BitTorrent Client in your Terminal"
   homepage "https://github.com/Jagalite/superseedr"
-  url "https://github.com/Jagalite/superseedr/archive/refs/tags/v1.0.17.tar.gz"
-  sha256 "f3d0f61aa910631d03f3cc649a8f7f80a5d838618902d5cd3e2bd577b330922e"
+  url "https://github.com/Jagalite/superseedr/archive/refs/tags/v1.0.18.tar.gz"
+  sha256 "688bb9ffe87b3cfcd7f5a6769ac4d2d175cff8c3011f4d36e50d9b48b89092a7"
   license "GPL-3.0-or-later"
   head "https://github.com/Jagalite/superseedr.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "d0ef2e5a9ebf7eb663ca1ebc49ee702ef82665b3a9d63d644ac0260781128851"
+    sha256 cellar: :any, x86_64_windows: "647604700c72d42d4f98ffa1948d2b380819ae0c74c7730b66193c4cf172b839"
   end
 
   depends_on "pkgconf" => :build

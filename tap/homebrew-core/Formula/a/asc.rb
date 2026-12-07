@@ -1,13 +1,13 @@
 class Asc < Formula
   desc "Fast, lightweight CLI for App Store Connect"
   homepage "https://asccli.sh"
-  url "https://github.com/rorkai/App-Store-Connect-CLI/archive/refs/tags/7.14.0.tar.gz"
-  sha256 "15e4f7c59cf99a43a330288f48aaf20ec4b42af6e8cf1724b113eb5e82402a19"
+  url "https://github.com/rorkai/App-Store-Connect-CLI/archive/refs/tags/7.15.0.tar.gz"
+  sha256 "5e7f3a91da1935936308908af2436bcff103170ca507a5943bb73d1d51e36b38"
   license "MIT"
   head "https://github.com/rorkai/App-Store-Connect-CLI.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "7a27624ee1843c8f64fb7e7d799834b14554e9d73d9fac7226a910b7e6b9cc50"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "9ae798b472d83d6fa7599f104709e8b9beec4800806669a5e11b1fb1a96b0325"
   end
 
   depends_on "go" => :build

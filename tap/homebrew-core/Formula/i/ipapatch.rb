@@ -1,13 +1,13 @@
 class Ipapatch < Formula
   desc "CLI tool to patch iOS IPA files and their plugins"
   homepage "https://github.com/asdfzxcvbn/ipapatch"
-  url "https://github.com/asdfzxcvbn/ipapatch/archive/refs/tags/v2.1.3.tar.gz"
-  sha256 "e7593e9d7cb77cdebce80f76129050cae984a9a41c4bfa12b0b5eec8dafa6f3a"
+  url "https://github.com/asdfzxcvbn/ipapatch/archive/refs/tags/v2.1.4.tar.gz"
+  sha256 "027ff6ebfdb14db7f7a3dc62eef01b15265ad9655c1f41bd1f9c027a166434b4"
   license "MIT"
   head "https://github.com/asdfzxcvbn/ipapatch.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "7a23b156d3c340a5c1a68931e0e6ac20e09c6dd117ddaaf3c75ffed863b780d2"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "21d551df7afc2cc8281f385c3f175c8957b2870c65290801420821a401bd5b58"
   end
 
   depends_on "go" => :build

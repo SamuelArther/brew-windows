@@ -1,13 +1,13 @@
 class KubernetesMcpServer < Formula
   desc "MCP server for Kubernetes"
   homepage "https://github.com/containers/kubernetes-mcp-server"
-  url "https://github.com/containers/kubernetes-mcp-server/archive/refs/tags/v0.1.3.tar.gz"
-  sha256 "536d097878e8cf27e26cdca1355431b6c7e91a18b18c5dc416e205a435e14346"
+  url "https://github.com/containers/kubernetes-mcp-server/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "13b71a7fc5fb0c7f5037b72187a19cbc83a53eb511e12ab1b4d962b48c57da36"
   license "Apache-2.0"
   head "https://github.com/containers/kubernetes-mcp-server.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "35dcc6a43ce3cf5378188989676992d406c6ecf272a81adb61f53bf1aa1d5c22"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "15617b3b70a833e2c756c84dfa8cd7bed8e576d019eddf59cffd2e1500cc1201"
   end
 
   depends_on "go" => :build

@@ -11,7 +11,7 @@ class Vorbisgain < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "b148230b69db9e35d5be3ed7eccdb1d1a5dd0a16f2400be289ecab407fcc28f4"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "25de7851b9763676c343a30a54485cc95863f3c3b8150d2425d60ae84966ede8"
   end
 
   depends_on "libogg"

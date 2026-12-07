@@ -1,8 +1,8 @@
 class FilmcraftCli < Formula
   desc "Headless FilmCraft CLI and MCP server to edit, render and export video projects"
   homepage "https://getartcraft.com/apps/filmcraft"
-  url "https://github.com/storytold/filmcraft/archive/refs/tags/v0.21.0.tar.gz"
-  sha256 "50a3fc695259b3e2d301a239dcdee72d010826ef8f9b650a69fa0c3fade97faa"
+  url "https://github.com/storytold/filmcraft/archive/refs/tags/v0.21.1.tar.gz"
+  sha256 "508a630e70b96e7d187146eab0dce41887bd81262193b9bf2aba070f1e504101"
   license any_of: ["MIT", "Apache-2.0"]
   head "https://github.com/storytold/filmcraft.git", branch: "main"
 
@@ -12,7 +12,7 @@ class FilmcraftCli < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "5e6153edc7c5db2b96e05fd3e24f960d5aa6c6425ad5bcb2847ddc87fc665315"
+    sha256 cellar: :any, x86_64_windows: "c89eeaffa4ecceb0a7ea7c64e8ec27672a95dae3f2a179b89ab8cb0c13b12e17"
   end
 
   depends_on "rust" => :build

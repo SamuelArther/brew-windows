@@ -1,13 +1,13 @@
 class Gf < Formula
   desc "App development framework of Golang"
   homepage "https://goframe.org"
-  url "https://github.com/gogf/gf/archive/refs/tags/v2.10.6.tar.gz"
-  sha256 "d3617fd80f4a697702b4a0136201d39e45f1ab7872f5f57b4b6e893896b078fb"
+  url "https://github.com/gogf/gf/archive/refs/tags/v2.10.7.tar.gz"
+  sha256 "8be2a944762b0ed682a6dff94d73d54e7d618a7770accd4dbfa573caf3a9eee6"
   license "MIT"
   head "https://github.com/gogf/gf.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "0614e81a6fccf0e7adb386d9d4ef5c25edfa8fb71e19c20ba08ad7a19fa0dea7"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "6e62dfbfb06e80f03f5ec8bdcac6ede829e298f394864adb378fa55d793b5ee4"
   end
 
   depends_on "go" => [:build, :test]

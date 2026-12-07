@@ -1,13 +1,13 @@
 class Descope < Formula
   desc "Command-line utility for performing common tasks on Descope projects"
   homepage "https://www.descope.com"
-  url "https://github.com/descope/descopecli/archive/refs/tags/v0.8.17.tar.gz"
-  sha256 "e278edf374cd286ad0b644834bb3f9aa8c8b21fa5a47ed40622ab9fe7fff22cf"
+  url "https://github.com/descope/descopecli/archive/refs/tags/v0.9.0.tar.gz"
+  sha256 "639297309521c669cac1b8f34d5cf50fadcbc44acb97a5aea9d5fdeb3beb89ee"
   license "MIT"
   head "https://github.com/descope/descopecli.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "26fa088e48f64eb165b0ca5cbc01b94848aefa3a7f55990c17c1acc09e770d2b"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "b1f5d1e9b6d72dab7befd58b2c860f5f78736c1cc5d09a713495566688a6cd49"
   end
 
   depends_on "go" => :build

@@ -6,17 +6,21 @@ class Credo < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "0e3da19655ac8306e6c55e5498b65ca659dc43547f2f44a5e4199a8d157768cc"
+    sha256 cellar: :any, x86_64_windows: "e969b3eebd2292120faa8dde39106270050e4495365dac10187f0b3721fed8e0"
   end
 
   depends_on "elixir"
 
+  deny_network_access!
+
+  def fetch
+    system "mix", "deps.get", "--only", "prod"
+  end
+
   def install
     ENV["MIX_ENV"] = "prod"
-    ENV["MIX_HOME"] = buildpath/".mix"
-    ENV["HEX_HOME"] = buildpath/".hex"
+    ENV["MIX_OS_CONCURRENCY_LOCK"] = "0"
 
-    system "mix", "deps.get", "--only", "prod"
     system "mix", "compile"
     system "mix", "escript.build"
 

@@ -1,12 +1,12 @@
 class Appwrite < Formula
   desc "Command-line tool for Appwrite"
   homepage "https://appwrite.io"
-  url "https://github.com/appwrite/sdk-for-cli/archive/refs/tags/28.19.0.tar.gz"
-  sha256 "c97cb8ed6e6b8572b19ed7a0dc201ae1702307d87b9914805149e5fec4724633"
+  url "https://github.com/appwrite/sdk-for-cli/archive/refs/tags/29.0.0.tar.gz"
+  sha256 "5709acaea86e292886be18704564ef83573e151ffb2ed64cd7d5cc4d0b10cc38"
   license "BSD-3-Clause"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "b440f344e5ec6eadb04140cc8875b61721be6ab1d8a7611e2cd02f658a9ced56"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "15b3b28c4e8ff36fb16d726841c80748f97222a46eb6597de855dc814868fc98"
   end
 
   depends_on "go" => :build

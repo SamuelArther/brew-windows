@@ -2,8 +2,8 @@ class HelmAT3 < Formula
   desc "Kubernetes package manager"
   homepage "https://helm.sh/"
   url "https://github.com/helm/helm.git",
-      tag:      "v3.22.1",
-      revision: "d6c1a0e4027caa6abc7892e7ea9f0cda7447baa3"
+      tag:      "v3.22.2",
+      revision: "408a02119ceab973b89c93f17bd2b00400dc9ae5"
   license "Apache-2.0"
   compatibility_version 1
 
@@ -13,7 +13,7 @@ class HelmAT3 < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "646bff4cf05bc1a0f999547b08620935296ab0a370682de5b0b553243830f38f"
+    sha256 cellar: :any, x86_64_windows: "431c6442a7ca8938f5ccc6c15a98c36efb9b75da2f98bba666c3dd4e4e17462b"
   end
 
   keg_only :versioned_formula

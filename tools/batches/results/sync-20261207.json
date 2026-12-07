@@ -1,0 +1,332 @@
+[
+  {
+    "name": "algernon",
+    "status": "build",
+    "seconds": 52
+  },
+  {
+    "name": "appwrite",
+    "status": "ok",
+    "seconds": 54
+  },
+  {
+    "name": "asc",
+    "status": "ok",
+    "seconds": 121
+  },
+  {
+    "name": "bash-completion@2",
+    "status": "ok",
+    "seconds": 69
+  },
+  {
+    "name": "bcoin",
+    "status": "build",
+    "seconds": 44
+  },
+  {
+    "name": "bibtex-tidy",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "black",
+    "status": "test",
+    "seconds": 768
+  },
+  {
+    "name": "ca-certificates",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "carapace",
+    "status": "ok",
+    "seconds": 233
+  },
+  {
+    "name": "claude-carbon",
+    "status": "ok",
+    "seconds": 10
+  },
+  {
+    "name": "comtrya",
+    "status": "ok",
+    "seconds": 422
+  },
+  {
+    "name": "context7-mcp",
+    "status": "ok",
+    "seconds": 72
+  },
+  {
+    "name": "corepack",
+    "status": "ok",
+    "seconds": 15
+  },
+  {
+    "name": "credo",
+    "status": "ok",
+    "seconds": 42
+  },
+  {
+    "name": "deepline",
+    "status": "ok",
+    "seconds": 64
+  },
+  {
+    "name": "descope",
+    "status": "ok",
+    "seconds": 14
+  },
+  {
+    "name": "dexter-lsp",
+    "status": "build",
+    "seconds": 117
+  },
+  {
+    "name": "dezoomify-cli",
+    "status": "ok",
+    "seconds": 583
+  },
+  {
+    "name": "dnscrypt-wrapper",
+    "status": "ok",
+    "seconds": 27
+  },
+  {
+    "name": "dnsweaver",
+    "status": "ok",
+    "seconds": 83
+  },
+  {
+    "name": "docker-machine",
+    "status": "ok",
+    "seconds": 61
+  },
+  {
+    "name": "eas-cli",
+    "status": "ok",
+    "seconds": 243
+  },
+  {
+    "name": "exploitdb",
+    "status": "ok",
+    "seconds": 155
+  },
+  {
+    "name": "fallow",
+    "status": "ok",
+    "seconds": 1797
+  },
+  {
+    "name": "filmcraft-cli",
+    "status": "ok",
+    "seconds": 717
+  },
+  {
+    "name": "gcx",
+    "status": "build",
+    "seconds": 7
+  },
+  {
+    "name": "gf",
+    "status": "ok",
+    "seconds": 89
+  },
+  {
+    "name": "glab-tui",
+    "status": "ok",
+    "seconds": 285
+  },
+  {
+    "name": "goshs",
+    "status": "test",
+    "seconds": 24
+  },
+  {
+    "name": "hebcal",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "helm@3",
+    "status": "ok",
+    "seconds": 81
+  },
+  {
+    "name": "httpx",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "hubble",
+    "status": "ok",
+    "seconds": 82
+  },
+  {
+    "name": "immudb",
+    "status": "test",
+    "seconds": 211
+  },
+  {
+    "name": "ipapatch",
+    "status": "ok",
+    "seconds": 26
+  },
+  {
+    "name": "ipsw",
+    "status": "ok",
+    "seconds": 261
+  },
+  {
+    "name": "karakeep",
+    "status": "ok",
+    "seconds": 16
+  },
+  {
+    "name": "kata",
+    "status": "build",
+    "seconds": 21
+  },
+  {
+    "name": "kosli-cli",
+    "status": "build",
+    "seconds": 4
+  },
+  {
+    "name": "kubernetes-mcp-server",
+    "status": "ok",
+    "seconds": 154
+  },
+  {
+    "name": "kubevpn",
+    "status": "ok",
+    "seconds": 286
+  },
+  {
+    "name": "labctl",
+    "status": "ok",
+    "seconds": 15
+  },
+  {
+    "name": "lefthook",
+    "status": "build",
+    "seconds": 4
+  },
+  {
+    "name": "libplctag",
+    "status": "ok",
+    "seconds": 108
+  },
+  {
+    "name": "linecast",
+    "status": "ok",
+    "seconds": 84
+  },
+  {
+    "name": "mcp-publisher",
+    "status": "ok",
+    "seconds": 40
+  },
+  {
+    "name": "newrelic-cli",
+    "status": "build",
+    "seconds": 29
+  },
+  {
+    "name": "osctrl-mcp",
+    "status": "build",
+    "seconds": 5
+  },
+  {
+    "name": "photocraft-cli",
+    "status": "ok",
+    "seconds": 1564
+  },
+  {
+    "name": "phrase-cli",
+    "status": "ok",
+    "seconds": 76
+  },
+  {
+    "name": "redress",
+    "status": "ok",
+    "seconds": 16
+  },
+  {
+    "name": "release-it",
+    "status": "ok",
+    "seconds": 48
+  },
+  {
+    "name": "rulesync",
+    "status": "ok",
+    "seconds": 90
+  },
+  {
+    "name": "spring-completion",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "stackql",
+    "status": "build",
+    "seconds": 9
+  },
+  {
+    "name": "superseedr",
+    "status": "ok",
+    "seconds": 734
+  },
+  {
+    "name": "tgpt",
+    "status": "ok",
+    "seconds": 37
+  },
+  {
+    "name": "tile38",
+    "status": "test",
+    "seconds": 138
+  },
+  {
+    "name": "tox",
+    "status": "ok",
+    "seconds": 159
+  },
+  {
+    "name": "victoriametrics",
+    "status": "build",
+    "seconds": 23
+  },
+  {
+    "name": "vorbisgain",
+    "status": "ok",
+    "seconds": 40
+  },
+  {
+    "name": "wordcraft-cli",
+    "status": "build",
+    "seconds": 45
+  },
+  {
+    "name": "woxi",
+    "status": "build",
+    "seconds": 2702
+  },
+  {
+    "name": "xnec2c",
+    "status": "build",
+    "seconds": 25
+  },
+  {
+    "name": "yutu",
+    "status": "build",
+    "seconds": 41
+  },
+  {
+    "name": "zot",
+    "status": "ok",
+    "seconds": 52
+  }
+]

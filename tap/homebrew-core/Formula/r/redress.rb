@@ -1,8 +1,8 @@
 class Redress < Formula
   desc "Tool for analyzing stripped Go binaries compiled with the Go compiler"
   homepage "https://github.com/goretk/redress"
-  url "https://github.com/goretk/redress/archive/refs/tags/v1.2.103.tar.gz"
-  sha256 "a66566344f2e32694ea4406f42abadb2d02a43ed5341d1609602c709b49e0df0"
+  url "https://github.com/goretk/redress/archive/refs/tags/v1.2.104.tar.gz"
+  sha256 "61ee57a7f9d0bec6a802dd71e50561cb5c1056851658fb0188ef346378fa3a58"
   license "AGPL-3.0-only"
   head "https://github.com/goretk/redress.git", branch: "develop"
 
@@ -12,7 +12,7 @@ class Redress < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "be3e8c35f2920c55b1923f930fa8ca2eb4f6a5fb95bd787b3ab7849440517dcb"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "3381bd406039a2f659be1c2d429937ed7dd7dbed83acddfab807cd0be13b3fd9"
   end
 
   depends_on "go" => :build
