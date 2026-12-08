@@ -1,0 +1,262 @@
+[
+  {
+    "name": "asc",
+    "status": "ok",
+    "seconds": 196
+  },
+  {
+    "name": "benthos",
+    "status": "build",
+    "seconds": 4
+  },
+  {
+    "name": "c-blosc2",
+    "status": "ok",
+    "seconds": 59
+  },
+  {
+    "name": "cargo-generate",
+    "status": "ok",
+    "seconds": 688
+  },
+  {
+    "name": "claude-carbon",
+    "status": "ok",
+    "seconds": 12
+  },
+  {
+    "name": "comtrya",
+    "status": "ok",
+    "seconds": 433
+  },
+  {
+    "name": "conduit",
+    "status": "test",
+    "seconds": 156
+  },
+  {
+    "name": "context7-mcp",
+    "status": "ok",
+    "seconds": 81
+  },
+  {
+    "name": "cozypkg",
+    "status": "ok",
+    "seconds": 123
+  },
+  {
+    "name": "dbml-cli",
+    "status": "ok",
+    "seconds": 215
+  },
+  {
+    "name": "deepline",
+    "status": "ok",
+    "seconds": 67
+  },
+  {
+    "name": "depot",
+    "status": "ok",
+    "seconds": 111
+  },
+  {
+    "name": "dstask",
+    "status": "ok",
+    "seconds": 12
+  },
+  {
+    "name": "exploitdb",
+    "status": "ok",
+    "seconds": 179
+  },
+  {
+    "name": "fabric-ai",
+    "status": "ok",
+    "seconds": 156
+  },
+  {
+    "name": "frei0r",
+    "status": "ok",
+    "seconds": 66
+  },
+  {
+    "name": "gemini-cli",
+    "status": "ok",
+    "seconds": 160
+  },
+  {
+    "name": "go@1.26",
+    "status": "ok",
+    "seconds": 336
+  },
+  {
+    "name": "goodls",
+    "status": "ok",
+    "seconds": 27
+  },
+  {
+    "name": "goose-lang",
+    "status": "ok",
+    "seconds": 196
+  },
+  {
+    "name": "greenmask",
+    "status": "ok",
+    "seconds": 57
+  },
+  {
+    "name": "hf-mcp-server",
+    "status": "test",
+    "seconds": 140
+  },
+  {
+    "name": "httpx2",
+    "status": "ok",
+    "seconds": 137
+  },
+  {
+    "name": "idnits",
+    "status": "ok",
+    "seconds": 29
+  },
+  {
+    "name": "ipsw",
+    "status": "ok",
+    "seconds": 255
+  },
+  {
+    "name": "jbang",
+    "status": "test",
+    "seconds": 9
+  },
+  {
+    "name": "jello",
+    "status": "ok",
+    "seconds": 70
+  },
+  {
+    "name": "juju",
+    "status": "build",
+    "seconds": 21
+  },
+  {
+    "name": "labctl",
+    "status": "ok",
+    "seconds": 16
+  },
+  {
+    "name": "lfk",
+    "status": "build",
+    "seconds": 8
+  },
+  {
+    "name": "mcp-remote",
+    "status": "ok",
+    "seconds": 30
+  },
+  {
+    "name": "mcp-server-kubernetes",
+    "status": "ok",
+    "seconds": 286
+  },
+  {
+    "name": "newrelic-cli",
+    "status": "test",
+    "seconds": 105
+  },
+  {
+    "name": "newrelic-infra-agent",
+    "status": "build",
+    "seconds": 6
+  },
+  {
+    "name": "oxfmt",
+    "status": "ok",
+    "seconds": 14
+  },
+  {
+    "name": "packslip",
+    "status": "ok",
+    "seconds": 359
+  },
+  {
+    "name": "pg-schema-diff",
+    "status": "ok",
+    "seconds": 28
+  },
+  {
+    "name": "phrase-cli",
+    "status": "ok",
+    "seconds": 20
+  },
+  {
+    "name": "revdiff",
+    "status": "ok",
+    "seconds": 14
+  },
+  {
+    "name": "shiki",
+    "status": "ok",
+    "seconds": 22
+  },
+  {
+    "name": "skillshare",
+    "status": "ok",
+    "seconds": 45
+  },
+  {
+    "name": "stripe-cli",
+    "status": "build",
+    "seconds": 4
+  },
+  {
+    "name": "temporal",
+    "status": "ok",
+    "seconds": 191
+  },
+  {
+    "name": "tidemail",
+    "status": "ok",
+    "seconds": 37
+  },
+  {
+    "name": "vectorcraft-cli",
+    "status": "ok",
+    "seconds": 2059
+  },
+  {
+    "name": "versitygw",
+    "status": "ok",
+    "seconds": 68
+  },
+  {
+    "name": "vue-language-server",
+    "status": "ok",
+    "seconds": 49
+  },
+  {
+    "name": "weaviate",
+    "status": "ok",
+    "seconds": 242
+  },
+  {
+    "name": "worktrunk",
+    "status": "ok",
+    "seconds": 418
+  },
+  {
+    "name": "yo",
+    "status": "ok",
+    "seconds": 99
+  },
+  {
+    "name": "yorkie",
+    "status": "ok",
+    "seconds": 51
+  },
+  {
+    "name": "zuban",
+    "status": "ok",
+    "seconds": 203
+  }
+]

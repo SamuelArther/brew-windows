@@ -1,13 +1,13 @@
 class GooseLang < Formula
   desc "Systems programming language with flat, pointer-free data structures"
   homepage "https://aardappel.github.io/goose/"
-  url "https://github.com/aardappel/goose/archive/refs/tags/v2026.5.tar.gz"
-  sha256 "4d810fff5940c611fd085247457ac686e3d404c5efaa7fdc983ea11982481453"
+  url "https://github.com/aardappel/goose/archive/refs/tags/v2026.6.tar.gz"
+  sha256 "310b99af2f80c3ec87417c8e3141dd89735492a56730366a0dee119d2910f0e9"
   license all_of: ["Apache-2.0", "LGPL-2.0-or-later"]
   head "https://github.com/aardappel/goose.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "b906ea7b408f3b3832d3fdedb0518f5596a723bb7817d8b3f7b8da32aa68e72e"
+    sha256 cellar: :any, x86_64_windows: "07715ee1c885ae5a230af7c6f505ffc026313ca3b1fe1430a404fb527af61ba9"
   end
 
   depends_on "cmake" => :build

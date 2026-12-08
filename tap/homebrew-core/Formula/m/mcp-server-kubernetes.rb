@@ -1,12 +1,12 @@
 class McpServerKubernetes < Formula
   desc "MCP Server for kubernetes management commands"
   homepage "https://github.com/Flux159/mcp-server-kubernetes"
-  url "https://registry.npmjs.org/mcp-server-kubernetes/-/mcp-server-kubernetes-4.2.4.tgz"
-  sha256 "42f59686bd3b52bdcd67dfee01430e19101e587dc6b7f8d8c379c92f5ab1f9a6"
+  url "https://registry.npmjs.org/mcp-server-kubernetes/-/mcp-server-kubernetes-4.2.5.tgz"
+  sha256 "2a6402035c9c21a04577466059d401e52347940b660cc3bee319d879334f044f"
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "80ed7a28d90ceaa0fb74d6504ce3076d1dbfb8675030d512ede3ac9f3d7dc10d"
+    sha256 cellar: :any, x86_64_windows: "a23db82899397374ec30f6f9e66282ade505ea8559bfd2e37ed54d88ea79880d"
   end
 
   depends_on "node"

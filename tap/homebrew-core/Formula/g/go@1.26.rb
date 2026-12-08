@@ -1,9 +1,9 @@
 class GoAT126 < Formula
   desc "Open source programming language to build simple/reliable/efficient software"
   homepage "https://go.dev/"
-  url "https://go.dev/dl/go1.26.11.src.tar.gz"
-  mirror "https://fossies.org/linux/misc/go1.26.11.src.tar.gz"
-  sha256 "d44101b0ff27ed2a4c75ad46c17b9c74359209e2eb2ca7c9df6cb4fdb68e1969"
+  url "https://go.dev/dl/go1.26.12.src.tar.gz"
+  mirror "https://fossies.org/linux/misc/go1.26.12.src.tar.gz"
+  sha256 "7ba849c2d7d0c485c79be44670a3693106e6c16adb373d8d50f92f5bd1003c01"
   license "BSD-3-Clause"
   compatibility_version 1
 
@@ -21,7 +21,7 @@ class GoAT126 < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "9a0e57d44d59f1dc72a792c5c8dc0161e60ad50b40d80aa093bb95d9a1988397"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "62b349499423031a7f7beae493a2bfb051a1703d50fc33925cc9b0db76936325"
   end
 
   keg_only :versioned_formula

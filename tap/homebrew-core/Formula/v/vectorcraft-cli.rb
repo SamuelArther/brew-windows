@@ -1,8 +1,8 @@
 class VectorcraftCli < Formula
   desc "Headless VectorCraft CLI and MCP server to convert, inspect and script artwork"
   homepage "https://getartcraft.com/apps/vectorcraft"
-  url "https://github.com/storytold/vectorcraft/archive/refs/tags/v0.25.2.tar.gz"
-  sha256 "058613ea676a1c231dff060f94641caaf0d042fc6e176124f141e55da07abe72"
+  url "https://github.com/storytold/vectorcraft/archive/refs/tags/v0.25.3.tar.gz"
+  sha256 "deadcf72ba3dff6a95de5d9b84e5198df0ad9e678b304b0608a8db9cb386d066"
   license any_of: ["MIT", "Apache-2.0"]
   head "https://github.com/storytold/vectorcraft.git", branch: "main"
 
@@ -12,7 +12,7 @@ class VectorcraftCli < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "d6d298fa7997168ef56ed1259259ab2716d68bc4cfc9ee3f41506429dd39899b"
+    sha256 cellar: :any, x86_64_windows: "69af9cc7bad1df6956d94f98b90373073222d4d461447aaf75a6effa9322a946"
   end
 
   depends_on "rust" => :build
@@ -36,7 +36,7 @@ class VectorcraftCli < Formula
            "--export", "test.vectorcraft"
     info = JSON.parse(shell_output("#{bin}/vectorcraft-cli info test.vectorcraft"))
     assert_equal [0, 0, 64, 48], info["artboards"].first["rect"]
-    assert_equal({ "Layer" => 1, "Path" => 1, "Rectangle" => 1 }, info["kinds"])
+    assert_equal({ "Layer" => 1, "Rectangle" => 1, "Star" => 1 }, info["kinds"])
 
     system bin/"vectorcraft-cli", "convert", "test.vectorcraft", "test.svg"
     assert_match '<rect x="4" y="4" width="24" height="16"', (testpath/"test.svg").read

@@ -7,7 +7,7 @@ class Comtrya < Formula
   head "https://github.com/comtrya/comtrya.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "fab390dfc02010259736de3ec4119f1d5eca3c9887e7898ce1c89a174300da4c"
+    sha256 cellar: :any, x86_64_windows: "627729d9bdc5f8d67874512a10faae944332de669da9e4b45bc6f65516b5b0f8"
   end
 
   depends_on "rust" => :build
@@ -15,6 +15,12 @@ class Comtrya < Formula
   resource "testmanifest", :test do
     url "https://raw.githubusercontent.com/comtrya/comtrya/refs/heads/main/examples/onlyvariants/main.yaml"
     sha256 "0715e12cbbb95c8d6c36bb02ae4b49f9fa479e2f28356b8c1f3b5adfb000b93f"
+  end
+
+  deny_network_access!
+
+  def fetch
+    system "cargo", "fetch", *std_cargo_fetch_args
   end
 
   def install

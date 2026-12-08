@@ -1,8 +1,8 @@
 class Yorkie < Formula
   desc "Document store for collaborative applications"
   homepage "https://yorkie.dev/"
-  url "https://github.com/yorkie-team/yorkie/archive/refs/tags/v0.7.29.tar.gz"
-  sha256 "03d4ffeb2e3bee84df31536d67fe669c530f79e485976f8f02b43576cf3ae33b"
+  url "https://github.com/yorkie-team/yorkie/archive/refs/tags/v0.7.30.tar.gz"
+  sha256 "553c8b831b7657fbeb9b87d15f58d38c5b1a8dede48c4a39c94d9b9fb2bb142c"
   license "Apache-2.0"
   head "https://github.com/yorkie-team/yorkie.git", branch: "main"
 
@@ -12,7 +12,7 @@ class Yorkie < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "ff54e9339f49405e54098b2524d6878b9c1c3914dcad5f30bc4540c82f894961"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "5086841c3e3407243246a1dd8ac9dce7b1468d0ccab4ae7b5cf3fd126d4e6ff2"
   end
 
   depends_on "go" => :build
