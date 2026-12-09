@@ -6,10 +6,12 @@ class Fnlfmt < Formula
   license "LGPL-3.0-or-later"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "7980c34ffa0418874a5ffafd5e0f32bd91850c02a1b94044230ef836e087fe96"
+    sha256 cellar: :any, x86_64_windows: "3d54f8b896ffe6f6327657628e55d37c30c65b4daf856fa2fecf774596a7917a"
   end
 
   depends_on "lua"
+
+  deny_network_access!
 
   def install
     system "make", "install", "PREFIX=#{prefix}"

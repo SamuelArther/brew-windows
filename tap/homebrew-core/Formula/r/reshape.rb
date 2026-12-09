@@ -7,7 +7,7 @@ class Reshape < Formula
   head "https://github.com/fabianlindfors/reshape.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "83216c2bbcc7235a91afe2b198e9b8affce011fabc9a05063ad85b758835ac36"
+    sha256 cellar: :any, x86_64_windows: "3119c7892fe392df12e3d9a5c3169dd1ac652ea8b691e6d1e453ec3ab65d0db7"
   end
 
   depends_on "pkgconf" => :build
@@ -27,7 +27,7 @@ class Reshape < Formula
   end
 
   def install
-    ENV["OPENSSL_DIR"] = formula_opt_prefix(dep("openssl").name) if OS.linux?
+    ENV["OPENSSL_DIR"] = dep("openssl").opt_prefix if OS.linux?
     system "cargo", "install", *std_cargo_args
   end
 

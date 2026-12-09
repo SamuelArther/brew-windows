@@ -11,9 +11,10 @@ class Convmv < Formula
   end
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/convmv-2.06"
-    sha256 cellar: :any, x86_64_windows: "53d9b301f86dbc8e07df3e647790d167a90c845ffda4ab8a3e8aafda79b733b6"
+    sha256 cellar: :any, x86_64_windows: "e182fcbef4ebabd3ec8c5c53d86764c42be308f3fdebdc252d3dfba848e319a4"
   end
+
+  deny_network_access!
 
   def install
     system "make", "install", "PREFIX=#{prefix}"

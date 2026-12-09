@@ -1,8 +1,8 @@
 class Liblerc < Formula
   desc "Esri LERC library (Limited Error Raster Compression)"
   homepage "https://github.com/Esri/lerc"
-  url "https://github.com/Esri/lerc/archive/refs/tags/v4.3.0.tar.gz"
-  sha256 "28d74992e0bc0f13ecdda1dd9ca3b40b1a87009369b9ec5a599853f6f311fee7"
+  url "https://github.com/Esri/lerc/archive/refs/tags/v4.3.1.tar.gz"
+  sha256 "38daedd29f8ad4648fe7176a5a0a846b6b9472d26ada08c626dde899cece0806"
   license "Apache-2.0"
   compatibility_version 1
 
@@ -12,7 +12,7 @@ class Liblerc < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "4805d71accc48dabde97269459a0703d1e68c78b770662837d5c2e5ff4446dc6"
+    sha256 cellar: :any, x86_64_windows: "deac3c609defa6151b802ab82b5f345db751af3adf0904617bc4764325f2f77c"
   end
 
   depends_on "cmake" => :build

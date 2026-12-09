@@ -9,12 +9,14 @@ class Cogapp < Formula
   compatibility_version 1
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "da99b13587c9562fc8f8def92aaa2aa318f4a34c18f3dc667f8c9073d563dbf4"
+    sha256 cellar: :any, x86_64_windows: "132ecf9cc62f5405eb0c317e56f9a4a3f4bb42e06f7c4749a14e49d5a93082d7"
   end
 
   depends_on "python@3.15"
 
   conflicts_with "cocogitto", "cog", because: "both install `cog` binaries"
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

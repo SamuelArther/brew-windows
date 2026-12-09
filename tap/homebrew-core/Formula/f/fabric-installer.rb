@@ -19,10 +19,12 @@ class FabricInstaller < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "48e7deb675efc7a71f8cddc2a868a31e5d8def0c5f54603f40783b5dc1447cb9"
+    sha256 cellar: :any, x86_64_windows: "9f168977032b4cdc272c2cb2ab9c8615fc9bb6f39018af2a0b5abcb031d00daa"
   end
 
   depends_on "openjdk"
+
+  allow_network_access! :test
 
   def install
     libexec.install "fabric-installer-#{version}.jar"

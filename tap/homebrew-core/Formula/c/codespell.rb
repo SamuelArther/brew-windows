@@ -8,10 +8,12 @@ class Codespell < Formula
   license "GPL-2.0-only"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "d936c1c97a0c9baf97baf53b13adcb00a885d494b283de29850228332e4d9ab7"
+    sha256 cellar: :any, x86_64_windows: "6c967da7d6fdcc196af349ee918a82d45247993909ffe7fdb19710429727c4a7"
   end
 
   depends_on "python@3.15"
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

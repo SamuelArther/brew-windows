@@ -11,8 +11,10 @@ class Fairymax < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "bcfcf85560ba1e667339004b9ddf315500f1513a1f7590b57df84263d6d5b865"
+    sha256 cellar: :any, x86_64_windows: "94fbd9ad5b03666670fa7499ca5b3779c4acd1e1cd234ae6812e0fb62b8f3d2e"
   end
+
+  deny_network_access!
 
   def install
     # Workaround for newer Clang

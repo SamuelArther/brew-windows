@@ -6,10 +6,12 @@ class Fanyi < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "0dc64dac74fce7adc4ee568f13c780793a7d3a1f088736cecef5d3a7d9fed9b1"
+    sha256 cellar: :any, x86_64_windows: "31e6542a9212497223a6b9882dfc1bc2e910d3bdb180e38e6263139f1d5cbb2b"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

@@ -1,8 +1,8 @@
 class Convox < Formula
   desc "Command-line interface for the Convox PaaS"
   homepage "https://convox.com/"
-  url "https://github.com/convox/convox/archive/refs/tags/3.26.1.tar.gz"
-  sha256 "429b9ba0b119273d374c4ce200b36a1e5889d927dbc847250bb412bc908fcabb"
+  url "https://github.com/convox/convox/archive/refs/tags/3.26.2.tar.gz"
+  sha256 "37112d671c1fc7a3bc63abbd9cf631b57c0da3f9351f9279d90a9aaefd067201"
   license "Apache-2.0"
   version_scheme 1
   head "https://github.com/convox/convox.git", branch: "master"
@@ -13,7 +13,7 @@ class Convox < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "5b0d40219588709c2a3c160eecf04da19eafcae8701ee2b82c0adec1e901143e"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "5497f6a0987ddd4e2b920828b91dd25790894863adff383a063f7e254f4503bc"
   end
 
   depends_on "go" => :build

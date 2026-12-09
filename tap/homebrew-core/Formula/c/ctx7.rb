@@ -1,12 +1,12 @@
 class Ctx7 < Formula
   desc "Manage AI coding skills and documentation context"
   homepage "https://context7.com"
-  url "https://registry.npmjs.org/ctx7/-/ctx7-0.12.2.tgz"
-  sha256 "04c5cb6099d1406a80c1ecfb7ef1c56b8f984db442f498b24441e5e722b1f98a"
+  url "https://registry.npmjs.org/ctx7/-/ctx7-0.13.2.tgz"
+  sha256 "7975e22c376b5ec93e1ae044025f198304687a75ac8eec7a53c74b2da8e44428"
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "45883f6a33b0a9245fbd7f2fa4cd45c682830f220c4436f2c2cebf09c03dc812"
+    sha256 cellar: :any, x86_64_windows: "bea7d9918d3fb1fdbfe5c395ee93ea9d14309c68eaec9180d038f2d69ae78dcc"
   end
 
   depends_on "node"

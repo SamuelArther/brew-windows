@@ -1,13 +1,13 @@
 class K0sctl < Formula
   desc "Bootstrapping and management tool for k0s clusters"
   homepage "https://github.com/k0sproject/k0sctl"
-  url "https://github.com/k0sproject/k0sctl/archive/refs/tags/v0.34.0.tar.gz"
-  sha256 "d9347c8f408714aabe1311ac1464180a02239e700cf411522c97e172fe1002c0"
+  url "https://github.com/k0sproject/k0sctl/archive/refs/tags/v0.35.0.tar.gz"
+  sha256 "3080fb4740dd54e9343535cd78753811f10d37ce31173fd965b71340f74b7dcf"
   license "Apache-2.0"
   head "https://github.com/k0sproject/k0sctl.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "9c0e8f3d4726af582aeb199d18a0c62f7c9335eea62db2c1e02b3136a70b9752"
+    sha256 cellar: :any, x86_64_windows: "9af4323d253cceb18c790bbefa7977835cb649e0d190d4b7b7752a5ba38b3464"
   end
 
   depends_on "go" => :build

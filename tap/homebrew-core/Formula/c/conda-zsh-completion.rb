@@ -7,10 +7,12 @@ class CondaZshCompletion < Formula
   head "https://github.com/conda-incubator/conda-zsh-completion.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "59e8f335a2b994812a17654df5e65be55689e6170ee972d9e619902142fdb2c2"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "038b7f1e3e416cc61c52e68af9885b9ad3aba319cadf519847e816fd8d7fa920"
   end
 
   uses_from_macos "zsh" => :test
+
+  deny_network_access!
 
   def install
     zsh_completion.install "_conda"

@@ -1,13 +1,13 @@
 class PolicyEngine < Formula
   desc "Unified Policy Engine"
   homepage "https://github.com/snyk/policy-engine"
-  url "https://github.com/snyk/policy-engine/archive/refs/tags/v1.1.8.tar.gz"
-  sha256 "20df2dbcc8431835568bf97917e818596dcc0cc803f56636743f188fc7a93ac4"
+  url "https://github.com/snyk/policy-engine/archive/refs/tags/v1.1.9.tar.gz"
+  sha256 "a582969de0a55c411bd2cc3e49ede4129f9ade3d966b7640c5bc0978ca18b27e"
   license "Apache-2.0"
   head "https://github.com/snyk/policy-engine.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "125ea3cef4c231ca5d25af036511d4ed3f03bcbb80bd01b488f81bb25f70f079"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "86ee36768c334381f8bd68b024f413f8d4f035124eb573d40dba90909a1d49a3"
   end
 
   depends_on "go" => :build

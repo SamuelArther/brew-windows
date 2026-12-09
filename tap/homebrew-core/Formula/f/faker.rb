@@ -8,10 +8,12 @@ class Faker < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "a9ac621a2b15527913d2143b4181bcffbf70c3266004016907fc0ee6f96590db"
+    sha256 cellar: :any, x86_64_windows: "3f20adcdeb21e28273b2709421da3d69ab4da87e516d784bf69067254326cc05"
   end
 
   depends_on "python@3.15"
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

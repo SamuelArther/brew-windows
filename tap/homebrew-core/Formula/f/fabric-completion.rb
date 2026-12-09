@@ -12,9 +12,10 @@ class FabricCompletion < Formula
   end
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/fabric-completion-1"
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "a99da222cbd03f49813d62674645adb9aee2af435b94e8ee35b9c1d5de14187f"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "46420e4337af354021fcd6d961f6faeaa2db74757720e2f512f2bdb15d2609b5"
   end
+
+  deny_network_access!
 
   def install
     bash_completion.install "fabric-completion.bash" => "fabric"

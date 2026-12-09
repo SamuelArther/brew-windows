@@ -1,12 +1,12 @@
 class GraphqlInspector < Formula
   desc "Validate schema, get schema change notifications, validate operations, and more"
   homepage "https://the-guild.dev/graphql/inspector"
-  url "https://registry.npmjs.org/@graphql-inspector/cli/-/cli-7.0.11.tgz"
-  sha256 "61c8200f9c04fbf6f23f448ec84e7b57b8da14a82016ad03154e9f684cc4433a"
+  url "https://registry.npmjs.org/@graphql-inspector/cli/-/cli-8.0.0.tgz"
+  sha256 "e6155a30d504059c02c083efdc164400d5108f0ddc6f8d5ed37196406f7f4db4"
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "43748b9e11167bbf4312415bf6fae0f7571bd0f0abf074f35a9cd4ba364ec7be"
+    sha256 cellar: :any, x86_64_windows: "ba30104742c9ee01cbf7b67f3923d62d3d6055c3ee9f3d7fa9d31ce601e8366c"
   end
 
   depends_on "node"

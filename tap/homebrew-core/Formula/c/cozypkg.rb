@@ -1,8 +1,8 @@
 class Cozypkg < Formula
   desc "CLI for managing Cozystack packages"
   homepage "https://cozystack.io"
-  url "https://github.com/cozystack/cozystack/archive/refs/tags/v1.7.5.tar.gz"
-  sha256 "f701ba9dd9ae3fa576315cc994ab74dc48edeb85a13915dd84fe2f522b0983ca"
+  url "https://github.com/cozystack/cozystack/archive/refs/tags/v1.8.0.tar.gz"
+  sha256 "a0ad82ccddb3d5c748b06e25b1267d755f04640c0412d813ee7b46b9aba826cd"
   license "Apache-2.0"
   head "https://github.com/cozystack/cozystack.git", branch: "main"
 
@@ -12,7 +12,7 @@ class Cozypkg < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "cfca8d0beaae8cda6434480db8324a39021f0268d987fa6583bf4b32dd455581"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "3988081945e85632b16d68d44ac758b446748c7d0641fc94bb16119554e135c5"
   end
 
   depends_on "go" => :build

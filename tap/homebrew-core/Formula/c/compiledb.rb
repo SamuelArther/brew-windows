@@ -10,7 +10,7 @@ class Compiledb < Formula
   head "https://github.com/nickdiego/compiledb.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "01ccf4f6b60fcdfd7bb98ff795c002859eea5c556e5c575f43dcff6b09233607"
+    sha256 cellar: :any, x86_64_windows: "9ecf9418e0634e6c450087b249a38c8bd0892abe87b40a4fa5b14cbe90289cb6"
   end
 
   depends_on "python@3.15"
@@ -24,6 +24,8 @@ class Compiledb < Formula
     url "https://files.pythonhosted.org/packages/c7/0e/7fa0ef50764b67090eca4114772a2abf8b6148198475e54c660b97caeee6/click-8.5.0.tar.gz"
     sha256 "ba0d2089de75ea0310e2dde03160e6ca10009947fb95a182f9b54021bb272e34"
   end
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

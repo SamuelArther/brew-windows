@@ -7,10 +7,12 @@ class CodexAcp < Formula
   head "https://github.com/agentclientprotocol/codex-acp.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "43379fcf517fd7277453bf058dccc90c310c221be330683b410f308a839bd564"
+    sha256 cellar: :any, x86_64_windows: "3b452fcf5f4c5b7db6818fcb420a6ff41bd178f9adc5d8a56ad8139ce56b3b70"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

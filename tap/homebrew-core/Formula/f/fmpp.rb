@@ -7,10 +7,12 @@ class Fmpp < Formula
   revision 2
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "b990b1e2758e0229c67bb49cc94ec18cee94c116deb150f8f16386858f741875"
+    sha256 cellar: :any, x86_64_windows: "3c726d231dba2b39040680a02a2de30399d7d4cb1b72a50ba1bd292072f1a294"
   end
 
   depends_on "openjdk"
+
+  deny_network_access!
 
   def install
     libexec.install "lib"

@@ -7,12 +7,14 @@ class Coffeescript < Formula
   head "https://github.com/jashkenas/coffeescript.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "66b383f0509f7c0d499fc0a802705498a7e9598f059ee8324678102997b29ff5"
+    sha256 cellar: :any, x86_64_windows: "ec81fe58338ecb1083b10c1f397b2f071f9144df00aa1aeb6d13024838cc1bdc"
   end
 
   depends_on "node"
 
   conflicts_with "cake", because: "both install `cake` binaries"
+
+  deny_network_access!
 
   def install
     system "npm", "install", *std_npm_args

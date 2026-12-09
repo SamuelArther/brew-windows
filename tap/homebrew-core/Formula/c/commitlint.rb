@@ -6,10 +6,12 @@ class Commitlint < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "1434435a323f5b4e2afd0b6893754b23ef524890028f9a49043907e4d6124dde"
+    sha256 cellar: :any, x86_64_windows: "8b1dd2078d7cf8fdf472012816160c1d74a2c609356f3c03753853bf35001213"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

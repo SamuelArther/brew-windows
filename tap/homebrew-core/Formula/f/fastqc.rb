@@ -7,12 +7,14 @@ class Fastqc < Formula
   head "https://github.com/s-andrews/FastQC.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "dbb032fded67680a605cf124ece99a1736971cdb79b34c1134f8d8157f7164da"
+    sha256 cellar: :any, x86_64_windows: "fe72b79262d3c29cbf0185e1625ab129bac42e32bbad2d4328fd20f9ccd092b5"
   end
 
   depends_on "openjdk"
 
   uses_from_macos "python"
+
+  deny_network_access!
 
   def install
     libexec.install Dir["*"]

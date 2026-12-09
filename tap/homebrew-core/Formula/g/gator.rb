@@ -1,13 +1,13 @@
 class Gator < Formula
   desc "CLI Utility for Open Policy Agent Gatekeeper"
   homepage "https://open-policy-agent.github.io/gatekeeper/"
-  url "https://github.com/open-policy-agent/gatekeeper/archive/refs/tags/v3.23.1.tar.gz"
-  sha256 "8d49585365c26e809754850b4119b0f97eaba608071b1c99bc3e68b41038272e"
+  url "https://github.com/open-policy-agent/gatekeeper/archive/refs/tags/v3.24.0.tar.gz"
+  sha256 "94307777681a5e1fade92bea282aa2431996cb11b98240117a25187000f9053b"
   license "Apache-2.0"
   head "https://github.com/open-policy-agent/gatekeeper.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "11ac8f2be27935c02a243bec803901e2af283fb2a1f70fe77780b73e0b3bbe07"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "98c4815dfc56ca193fc9cf63adb3651a83f44332860e6754f9055ff7cc704c6c"
   end
 
   depends_on "go" => :build

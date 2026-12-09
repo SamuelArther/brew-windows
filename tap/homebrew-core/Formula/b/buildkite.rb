@@ -1,13 +1,13 @@
 class Buildkite < Formula
   desc "Work with Buildkite from the command-line"
   homepage "https://github.com/buildkite/cli"
-  url "https://github.com/buildkite/cli/archive/refs/tags/v3.71.0.tar.gz"
-  sha256 "9194630249fea5ccdbb75057921cdb0bb9366aa86e9743d65c18153530458553"
+  url "https://github.com/buildkite/cli/archive/refs/tags/v3.72.0.tar.gz"
+  sha256 "1ca62dde75d5c69400447d25655f29c57aab470b33e0c2e0a018fe17bc089894"
   license "MIT"
   head "https://github.com/buildkite/cli.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "ee066d955bed47cf1b3334faa14967596592eb685a5c3bbac973df06ebac9e1e"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "2804fec49524edce12b84a34da395a311c4df823c0edb5f29c5b759933abb68a"
   end
 
   depends_on "go" => :build

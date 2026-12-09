@@ -6,13 +6,14 @@ class Fastgron < Formula
   license "MIT"
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/fastgron-0.7.7"
-    sha256 cellar: :any, x86_64_windows: "58d100dfa908f639b3b5a78af7676bc2480c0e14e6154edb765e3e0055854813"
+    sha256 cellar: :any, x86_64_windows: "ff8f1b1cdfd883cf4d72287a1245451d4d9e6167c6a275e2384e0638f3665e5f"
   end
 
   depends_on "cmake" => :build
 
   uses_from_macos "curl"
+
+  deny_network_access!
 
   def install
     system "cmake", "-S", ".", "-B", "build", *std_cmake_args

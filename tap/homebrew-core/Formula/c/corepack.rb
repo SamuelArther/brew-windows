@@ -7,7 +7,7 @@ class Corepack < Formula
   compatibility_version 1
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "c5f6f102058255c7cb08b94ac86ec58cfbdb71af2e9f42cbb70f65b432be5c09"
+    sha256 cellar: :any, x86_64_windows: "31347f604d1692f609a2b05785a1b185d848c8c474db1e256e6fd91a117dfe02"
   end
 
   depends_on "node"
@@ -15,6 +15,8 @@ class Corepack < Formula
   conflicts_with "hadoop", because: "both install `yarn` binaries"
   conflicts_with "pnpm", because: "both install `pnpm` and `pnpx` binaries"
   conflicts_with "yarn", because: "both install `yarn` and `yarnpkg` binaries"
+
+  allow_network_access! :test
 
   def install
     system "npm", "install", *std_npm_args

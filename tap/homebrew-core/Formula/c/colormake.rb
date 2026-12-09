@@ -6,9 +6,10 @@ class Colormake < Formula
   license "GPL-2.0-or-later"
   head "https://github.com/pagekite/Colormake.git", branch: "master"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/colormake-0.9.20140503"
-    sha256 cellar: :any, x86_64_windows: "882545447d55bf3f82a8f5782d17820fde0349e8cd11c3737757325f315cddbf"
+    sha256 cellar: :any, x86_64_windows: "527d562c376ac2b7103ee13ac4f7f63a458a3ed494b093e870a7160caf65a2ee"
   end
 
   def install

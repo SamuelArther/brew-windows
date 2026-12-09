@@ -6,10 +6,12 @@ class Codeburn < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "03026e10509ba927cb5c91578d90b84f219db7bcfcb7b0fdb14fe69dbe31f1cb"
+    sha256 cellar: :any, x86_64_windows: "dbd958c93d67bc73730d3fb47794258aff48b22bc763c6697a762ba03a4d28b6"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

@@ -11,7 +11,7 @@ class Commandbox < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "3508d0638cc17187b1c559c3037bb8514b3189c55b5d22e2a88d3d4f73a0cce4"
+    sha256 cellar: :any, x86_64_windows: "bff72cd9f213abdf8e3a93e244f4f01d9c606bb02585d327b85d5a02680a82b5"
   end
 
   # Keep pinned to Java 21 until https://ortussolutions.atlassian.net/browse/COMMANDBOX-1685 is resolved
@@ -25,6 +25,8 @@ class Commandbox < Formula
       formula :parent
     end
   end
+
+  deny_network_access!
 
   def install
     odie "apidocs resource needs to be updated" if version != resource("apidocs").version

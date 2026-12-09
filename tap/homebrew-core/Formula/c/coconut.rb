@@ -10,7 +10,7 @@ class Coconut < Formula
   license "Apache-2.0"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "cf4fc91b11301f917ffbf66d087e36e3eca35699a5b41eefa71182d9cfae60c2"
+    sha256 cellar: :any, x86_64_windows: "dd3d7aec278f7ed8e4d0f6c1a4a40f7d8a7bdbc60c958bb66294d54b2a661947"
   end
 
   depends_on "python@3.15"
@@ -69,6 +69,8 @@ class Coconut < Formula
     url "https://files.pythonhosted.org/packages/8e/da/d59374b2c893ae70a41fdb064637ccef218f25df8c67e5431a96708235d9/wcwidth-0.9.5.tar.gz"
     sha256 "713534e2ecb16e0fc39f19e0a5dda997da76d010953e9e8f803e7971f8accd80"
   end
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources
