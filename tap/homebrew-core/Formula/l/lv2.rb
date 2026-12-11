@@ -13,11 +13,13 @@ class Lv2 < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "24531d675f2d1b68e8e95f15230f34ba7db316b3ac9fc2ed04a4fac8bbd6d425"
+    sha256 cellar: :any, x86_64_windows: "298ba64784c2df3d2afd8a00a7fe00e59c8cd2c7457fe7ae9f59088fa8dcdb36"
   end
 
   depends_on "meson" => :build
   depends_on "ninja" => :build
+
+  deny_network_access!
 
   def install
     system "meson", "setup", "build", "-Dplugins=disabled", "-Dlv2dir=#{lib}/lv2", *std_meson_args

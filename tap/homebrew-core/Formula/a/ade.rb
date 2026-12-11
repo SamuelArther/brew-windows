@@ -8,7 +8,7 @@ class Ade < Formula
   compatibility_version 1
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "89aca2dcbcb0054d2f336a8f1551dfa25560398ae4ce8b856ea58dc2164e82e4"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "8c8a3a1dc08c90d7d37b941f670d9faca59575e2666f056bcce1f062fcc94427"
   end
 
   depends_on "cmake" => :build

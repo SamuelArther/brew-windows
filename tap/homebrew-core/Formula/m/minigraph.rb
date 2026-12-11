@@ -11,12 +11,14 @@ class Minigraph < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "427099d38c0fb83fc03b88a566b66bbbd9a73b697a54e3e7f02be6faeac8c1e5"
+    sha256 cellar: :any, x86_64_windows: "3253db05582ee6542eb38053af002ba370d2dff334b1ecad7a44bfa05011a119"
   end
 
   on_linux do
     depends_on "zlib-ng-compat"
   end
+
+  deny_network_access!
 
   def install
     inreplace "Makefile" do |s|

@@ -5,8 +5,10 @@ class Jsmn < Formula
   sha256 "5f0913a10657fe7ec8d5794ccf00a01000e3e1f2f1e1f143c34a0f7b47edcb38"
   license "MIT"
 
+  deny_network_access!
+
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "acd3e9443639daddbf87958ea5910cfa59c43a0c63cf9e5d3ac8ba310f77aec9"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "09e4691ff28c54bcf849b5575c92ea0b169dedf13a641e8578e4ac031f5d781e"
   end
 
   def install

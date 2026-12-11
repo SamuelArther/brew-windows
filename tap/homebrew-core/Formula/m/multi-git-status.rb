@@ -5,9 +5,10 @@ class MultiGitStatus < Formula
   sha256 "2634b4b8b3d69a397f5462ec1d72a77d5b395f363ed8e1aabfbf7e5e4172f93f"
   license "MIT"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/multi-git-status-2.3"
-    sha256 cellar: :any, x86_64_windows: "cf4e6047fe7989fc87fc04610b64f0092d621deb086419705b1d83a9a1f9a86a"
+    sha256 cellar: :any, x86_64_windows: "09e0076c51fb4103cbd610d7582fbd582c845d5284a6cbbdf38fe86660a64f22"
   end
 
   def install

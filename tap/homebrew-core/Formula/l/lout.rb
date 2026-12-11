@@ -5,8 +5,10 @@ class Lout < Formula
   sha256 "4fad5c0a23d42e05e127fa236b1bd60693829d61d98dcf2bec5d80b1a212bdaf"
   license "GPL-3.0-or-later"
 
+  deny_network_access!
+
   bottle do
-    sha256 cellar: :any, x86_64_windows: "fe1ea4d3a3c79b1562bf96a4c2b4c72f643bdd64de609bec62bd877f511c86e9"
+    sha256 cellar: :any, x86_64_windows: "9dbf867c9768f8d7d27b01ad25e932db7de72fd3a76636d00e0117d0bdb2c210"
   end
 
   def install

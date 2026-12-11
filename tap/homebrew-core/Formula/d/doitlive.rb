@@ -10,7 +10,7 @@ class Doitlive < Formula
   head "https://github.com/sloria/doitlive.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "beb7e423375e7e914ddd29b67f63e9c0fcfe990d79368c4a3478d17ebbb5fbbd"
+    sha256 cellar: :any, x86_64_windows: "f5bebc298a33547ab7833e27f40ff7ea4ff6c7707caf9518b78a459ada73cdcf"
   end
 
   depends_on "python@3.15"
@@ -49,6 +49,8 @@ class Doitlive < Formula
     url "https://files.pythonhosted.org/packages/94/e7/b2c673351809dca68a0e064b6af791aa332cf192da575fd474ed7d6f16a2/six-1.17.0.tar.gz"
     sha256 "ff70335d468e7eb6ec65b95b99d3a2836546063f63acc5171de367e834932a81"
   end
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

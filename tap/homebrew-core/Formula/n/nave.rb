@@ -6,8 +6,10 @@ class Nave < Formula
   license "BlueOak-1.0.0"
   head "https://github.com/isaacs/nave.git", branch: "main"
 
+  allow_network_access! :test
+
   bottle do
-    sha256 cellar: :any, x86_64_windows: "6f1fb70c4e0519502af02069cc3675d32fb6b91dd7ff93de6751ac50849dd38e"
+    sha256 cellar: :any, x86_64_windows: "accc9d549930d5c1143b9921cb62ca8ef1d71eb0d8d5f1fa4cb181d4c3a84b21"
   end
 
   def install

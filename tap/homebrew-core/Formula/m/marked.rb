@@ -6,10 +6,12 @@ class Marked < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "bb2154832ec1a2eae2138df066a45949898982424788a0d58b81d36fdf73b4c0"
+    sha256 cellar: :any, x86_64_windows: "c7bef52e32dba045db53177e159db8cc8df3b6b6a63f855e68553f1dd73f7109"
   end
 
   depends_on "node"
+
+  deny_network_access!
 
   def install
     system "npm", "install", *std_npm_args

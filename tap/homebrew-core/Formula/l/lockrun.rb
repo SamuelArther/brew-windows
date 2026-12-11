@@ -9,8 +9,10 @@ class Lockrun < Formula
   deprecate! date: "2026-01-05", because: "is not available via HTTPS"
   disable! date: "2027-01-05", because: "is not available via HTTPS"
 
+  deny_network_access!
+
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "8b4de0fd174017452b24ca544c8bd26fc1b728ee28cd4ef613df143039797b2c"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "64f638aa5fcade4907e5fd9bdf03b2c7c225a7be888e1c01c17294fa87418a54"
   end
 
   def install

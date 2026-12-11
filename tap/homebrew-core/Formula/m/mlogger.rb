@@ -5,9 +5,10 @@ class Mlogger < Formula
   sha256 "141bb9af13a8f0e865c8509ac810c10be4e21f14db5256ef5c7a6731b490bf32"
   license "BSD-4-Clause-UC"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/mlogger-1.2.0"
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "db9470b7eb2574f1fc17bffe3e99adef1ba742e9cadd297a9116358fa8207da4"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "a6ef3351684e97028f51d023165210cc35497ca75cc7504f7d04c99b67e5ae06"
   end
 
   def install

@@ -8,12 +8,14 @@ class MuRepo < Formula
   license "GPL-3.0-only"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "92194fc1ea6c5b47cdb20b951a049e0d1519907acf28ee8e3139c03b2164a177"
+    sha256 cellar: :any, x86_64_windows: "e60eb86a1c39832148da326d5611efdec95e2f7b17f2a1886791dfb128eb675b"
   end
 
   depends_on "python@3.15"
 
   conflicts_with "mu", because: "both install `mu` binaries"
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

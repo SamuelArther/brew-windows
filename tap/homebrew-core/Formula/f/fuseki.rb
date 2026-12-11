@@ -7,10 +7,12 @@ class Fuseki < Formula
   license "Apache-2.0"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "1bc8fb1cc270aff5307ae8179c986b9baac2b44a9f7b5ec90bd516e09bbd06e1"
+    sha256 cellar: :any, x86_64_windows: "cd0395635cfc846624c00291ecd6c0e391e50c34304095a0ce38c4edde90eb58"
   end
 
   depends_on "openjdk"
+
+  deny_network_access!
 
   def install
     fuseki_env = Language::Java.java_home_env.merge(

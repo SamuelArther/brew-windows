@@ -5,9 +5,10 @@ class Mp3cat < Formula
   sha256 "b1ec915c09c7e1c0ff48f54844db273505bc0157163bed7b2940792dca8ff951"
   license "GPL-2.0-or-later"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/mp3cat-0.5"
-    sha256 cellar: :any, x86_64_windows: "9f798d83e6bec5fc67a1a943b5c8ff88c9c2ccbf2843c283c196a29a6782e33b"
+    sha256 cellar: :any, x86_64_windows: "908db7a3e86665e7c5b36d977ee448a9ad49a99a712bafc81b0129087c332eee"
   end
 
   def install

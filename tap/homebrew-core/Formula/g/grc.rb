@@ -10,10 +10,12 @@ class Grc < Formula
   head "https://github.com/garabik/grc.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "ecd2429fcf369dcbfbf080b3a6744013958856e4de6390becf63dca526e4d8db"
+    sha256 cellar: :any, x86_64_windows: "27ecae8769c4461508647743342278c3b3c541a5dbb0b9ab2b49f9672b3e5958"
   end
 
   depends_on "python@3.15"
+
+  deny_network_access!
 
   def install
     # fix non-standard prefix installs

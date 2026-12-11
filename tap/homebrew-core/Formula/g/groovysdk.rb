@@ -11,12 +11,14 @@ class Groovysdk < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "729b7fbc6fb444ee3a13ec4fe2b9737dde7b46a3ab5cc033d6e53de2c1d46199"
+    sha256 cellar: :any, x86_64_windows: "1c2457e59b8eb24e4eab1bc6e0779a40c97c940bea1f525c4a6911b3cedbc381"
   end
 
   depends_on "openjdk"
 
   conflicts_with "groovy", because: "both install the same binaries"
+
+  allow_network_access! :test
 
   def install
     # We don't need Windows' files.

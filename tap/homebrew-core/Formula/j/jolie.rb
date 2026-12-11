@@ -6,10 +6,12 @@ class Jolie < Formula
   license "LGPL-2.1-only"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "f47f5590921fd9fb9975d0ce821a6992fc0f9fe8dbd7fd4aec579cfabefff7c1"
+    sha256 cellar: :any, x86_64_windows: "8484d42abf56ec9db95890a9df64039c227685b8dfb87e8c95d7d8786b4e67b8"
   end
 
   depends_on "openjdk"
+
+  deny_network_access!
 
   def install
     system formula_opt_bin("openjdk")/"java",

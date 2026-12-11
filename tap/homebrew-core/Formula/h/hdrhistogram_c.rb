@@ -7,7 +7,7 @@ class HdrhistogramC < Formula
   compatibility_version 1
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "928ad8860553dd513b7c9f743799914874269cd42b32badfa9ca589ed6c751b3"
+    sha256 cellar: :any, x86_64_windows: "a708dc2c8aa5f8dbf4cf5d74351b4888e8b19197efc557e28773522947ba130f"
   end
 
   depends_on "cmake" => :build
@@ -15,6 +15,8 @@ class HdrhistogramC < Formula
   on_linux do
     depends_on "zlib-ng-compat"
   end
+
+  deny_network_access!
 
   def install
     system "cmake", "-S", ".", "-B", "build", "-DHDR_HISTOGRAM_BUILD_PROGRAMS=OFF", *std_cmake_args

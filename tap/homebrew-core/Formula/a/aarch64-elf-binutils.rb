@@ -12,7 +12,7 @@ class Aarch64ElfBinutils < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "04dc329e8f5f24b87ba096d2d3b58d25558e2f77000f7fb391b031313fade35c"
+    sha256 cellar: :any, x86_64_windows: "b43ab102576ee580fb81982c38d067a25e733034b0a506feaba052ca102ddc96"
   end
 
   depends_on "pkgconf" => :build

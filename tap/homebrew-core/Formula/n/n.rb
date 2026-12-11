@@ -6,8 +6,10 @@ class N < Formula
   license "MIT"
   head "https://github.com/tj/n.git", branch: "master"
 
+  deny_network_access!
+
   bottle do
-    sha256 cellar: :any, x86_64_windows: "6a7e37ab91af90aa2b207507b5705dc8b35e6895cea85ba3dc47a31839e42fb1"
+    sha256 cellar: :any, x86_64_windows: "0c06bfc7f44eef4a91013dac0cc09f14e5465cc46a247a45cb079f1a8be324ec"
   end
 
   def install

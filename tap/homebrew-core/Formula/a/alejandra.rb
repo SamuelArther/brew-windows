@@ -7,7 +7,7 @@ class Alejandra < Formula
   head "https://github.com/kamadorueda/alejandra.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "c772407f7b6f99b3bbcb83e4b98764a8fcb3655234acfdb4e0b1a2ce3b5b4bc1"
+    sha256 cellar: :any, x86_64_windows: "3159eed4fd487d0c683e4720e7abdf726112c4fb0ca3fff3bb5724686189095b"
   end
 
   depends_on "rust" => :build

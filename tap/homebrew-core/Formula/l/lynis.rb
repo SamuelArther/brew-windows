@@ -5,9 +5,10 @@ class Lynis < Formula
   sha256 "48d829d0dc2c583a3e838cc09a7190b69a3af844bcb913c7cf9c0226b04b95c5"
   license "GPL-3.0-only"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/lynis-3.1.7"
-    sha256 cellar: :any, x86_64_windows: "a03c48a341218a3bde3a2248422f3db6827f5d461dbb52cbdf9dd91557e27392"
+    sha256 cellar: :any, x86_64_windows: "7f2ca80c9d6f1b77422c492a22dea371bead5abddff63f3b1159f3a0a5721e5e"
   end
 
   def install

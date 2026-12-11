@@ -6,7 +6,7 @@ class Gws < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "9b777d8d8b03fbbb225c5bec2b7f480d5609515af7f93cdaaa8a1dfa5536addb"
+    sha256 cellar: :any, x86_64_windows: "f81509b7a8068394c3a0ddc474d0be3d53b5fa6287a04400d5a1f391da0beaaa"
   end
 
   on_macos do
@@ -14,6 +14,8 @@ class Gws < Formula
   end
 
   conflicts_with "googleworkspace-cli", because: "both install a `gws` binary"
+
+  deny_network_access!
 
   def install
     bin.install "src/gws"

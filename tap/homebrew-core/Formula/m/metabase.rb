@@ -14,10 +14,12 @@ class Metabase < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "51cd931c169ef361ea715bc1aa39536c63396dafae62d01f42e02d70f70160d8"
+    sha256 cellar: :any, x86_64_windows: "ea36c0cfd9e42d5bbb601c37a56ebf3b73d61cf3888cd5f99660c01e7fdbc50e"
   end
 
   depends_on "openjdk"
+
+  deny_network_access!
 
   def install
     libexec.install "metabase.jar"

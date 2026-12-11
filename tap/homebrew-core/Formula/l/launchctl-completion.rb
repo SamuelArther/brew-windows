@@ -5,9 +5,10 @@ class LaunchctlCompletion < Formula
   sha256 "990499494562cedf361482c5bf9f89b3a8b6a8aee92fda4e1eadaacb96688ecd"
   license "MIT"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/launchctl-completion-2.0"
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "7443d259a712579712112a1f29d89dd94e63f995136e2b0f3e55f1435866250e"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "a93c812b9081212fc9a5b6696408b9bfa7823661037ab514e700d9f0003a7b80"
   end
 
   def install

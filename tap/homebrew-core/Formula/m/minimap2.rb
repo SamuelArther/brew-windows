@@ -12,12 +12,14 @@ class Minimap2 < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "ae0f64aa8903189fccbe5212568b6d7ca3e0a596105156b16dd5a07543783017"
+    sha256 cellar: :any, x86_64_windows: "3a641b9ceb841b8f07d2d52254b961e922eb7b533aedf78811296ffff6d4af6e"
   end
 
   on_linux do
     depends_on "zlib-ng-compat"
   end
+
+  deny_network_access!
 
   def install
     if Hardware::CPU.arm?

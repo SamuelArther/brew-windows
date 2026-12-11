@@ -6,10 +6,12 @@ class Jmxterm < Formula
   license "Apache-2.0"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "ef59b1e65814fcb1af812d6d3a0bd688d4f59bf75f95b067d4a0ba202b8a2e80"
+    sha256 cellar: :any, x86_64_windows: "c26635b9d5b8254573c4a2c5d2fb2bb62f7b86e0bd180cdcdc679aff9807227e"
   end
 
   depends_on "openjdk"
+
+  deny_network_access!
 
   def install
     libexec.install "jmxterm-#{version}-uber.jar"

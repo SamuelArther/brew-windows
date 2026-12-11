@@ -6,10 +6,12 @@ class Inshellisense < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "857c87b7f1e39e7bf02b5997ae645c3374af0f17bbb0c04b70117a89bf3fdeee"
+    sha256 cellar: :any, x86_64_windows: "fc04a2ac4b29d5da07f47740797e5c3af731fe7682a7721e2ca13bb121ab01e1"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

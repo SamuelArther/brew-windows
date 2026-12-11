@@ -8,12 +8,13 @@ class Httpstat < Formula
   license "MIT"
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/httpstat-1.3.2"
-    sha256 cellar: :any, x86_64_windows: "6dbc11ffdeb925d1f98cfa9a3f1f1bf75a3693c956558ba8910b597601c0eed0"
+    sha256 cellar: :any, x86_64_windows: "154a0ec2aacaf6e223010cabd9e72a715a3deca4003cb15c79ba22dfcd0b0c03"
   end
 
   uses_from_macos "curl"
   uses_from_macos "python"
+
+  allow_network_access! :test
 
   def install
     rw_info = python_shebang_rewrite_info("/usr/bin/env python3")

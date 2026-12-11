@@ -6,10 +6,12 @@ class N8nMcp < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "b36d9e7a0db1aa4d35829f1aef05cb11ae69fd95f1fc7d16e2010fb3a5c798eb"
+    sha256 cellar: :any, x86_64_windows: "d249df41876cdd625dc476e03b9f37163ef21106a09ee0c09352986edee06fb3"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

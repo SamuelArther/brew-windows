@@ -11,10 +11,12 @@ class Json2tsv < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "e0dd860d035bceecc6d608c9fcd6422778d9342fac939fcd238154e4f1b44458"
+    sha256 cellar: :any, x86_64_windows: "3f9427066fdeb2bbccd486307c7aa1a701f986e6f34e8e4d55028b2b42bdb1fb"
   end
 
   conflicts_with "jaq", because: "both install `jaq` binaries"
+
+  deny_network_access!
 
   def install
     system "make", "install", "PREFIX=#{prefix}", "MANPREFIX=#{man}"

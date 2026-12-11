@@ -15,11 +15,13 @@ class HicolorIconTheme < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "95026b5fe2e3144724d89e67d4aeff9b0e7f3f3495c9e5ae56ed7481da7dafdc"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "10f20422db5573c64f1cf893ba423232af06ee5a9217933718c4fbe4a5e4b595"
   end
 
   depends_on "meson" => :build
   depends_on "ninja" => :build
+
+  deny_network_access!
 
   def install
     system "meson", "setup", "build", *std_meson_args

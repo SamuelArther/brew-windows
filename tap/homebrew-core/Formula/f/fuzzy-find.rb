@@ -18,10 +18,12 @@ class FuzzyFind < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "e0b55532ede90629507946d1ff6e9ad44b0b7dea27e7bbdd32a9ac65938d5b19"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "f585b99569d21f5e2e915d285c03e3be02880516178c8ff3105fa8b7a5ebff14"
   end
 
   no_autobump! because: :incompatible_version_format
+
+  deny_network_access!
 
   def install
     system "make"

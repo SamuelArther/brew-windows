@@ -13,8 +13,7 @@ class IsoCodes < Formula
   end
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/iso-codes-4.20.1"
-    sha256 cellar: :any, x86_64_windows: "fc12c129118d74e08c4c6970ab3f915011639341b9479e4a9412dde3a85cf6b5"
+    sha256 cellar: :any, x86_64_windows: "7e230bbf635073c17bfad229274be3a1faacaac353f2dc87f82b20ba32637dc2"
   end
 
   depends_on "gettext" => :build
@@ -22,6 +21,8 @@ class IsoCodes < Formula
   depends_on "ninja" => :build
 
   uses_from_macos "python" => :build
+
+  deny_network_access!
 
   def install
     system "meson", "setup", "build", *std_meson_args

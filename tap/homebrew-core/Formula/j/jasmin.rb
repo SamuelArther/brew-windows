@@ -7,10 +7,12 @@ class Jasmin < Formula
   revision 2
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "41911fc41cdadaf14ae0a8ca8a6d5f3274c1247b88f1de1b5dcd499af4ecae4c"
+    sha256 cellar: :any, x86_64_windows: "71731163ba8475d4a5a5a6075123bdbaf4d878edd57ae098e3790eecbc158921"
   end
 
   depends_on "openjdk"
+
+  deny_network_access!
 
   def install
     # Remove Windows scripts

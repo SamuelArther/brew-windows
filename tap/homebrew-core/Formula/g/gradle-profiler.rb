@@ -7,10 +7,12 @@ class GradleProfiler < Formula
   license "Apache-2.0"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "414c8697a62a6bc541050ffd3febc6489a5e95d74067068b75067ef6d5769333"
+    sha256 cellar: :any, x86_64_windows: "d6cf6cb0ec3f7e4c49faa066cb2c7dcbd73b4f32d7638832e8d6c06d1b67a72c"
   end
 
   depends_on "openjdk@21"
+
+  allow_network_access! :test
 
   def install
     rm(Dir["bin/*.bat"])

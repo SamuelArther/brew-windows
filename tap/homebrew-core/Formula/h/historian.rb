@@ -6,11 +6,12 @@ class Historian < Formula
   license "BSD-2-Clause"
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/historian-0.0.2"
-    sha256 cellar: :any, x86_64_windows: "05facebd339bf62d8eafcc98fd0725c2fe4f579ff76550546ef17bc413abddd8"
+    sha256 cellar: :any, x86_64_windows: "8280b247d0a9f4cef21095b0815ac5ec48f7e45b67246d76966f941689265048"
   end
 
   uses_from_macos "sqlite"
+
+  deny_network_access!
 
   def install
     bin.install "hist"

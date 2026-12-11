@@ -5,9 +5,10 @@ class Mussh < Formula
   sha256 "6ba883cfaacc3f54c2643e8790556ff7b17da73c9e0d4e18346a51791fedd267"
   license "GPL-1.0-or-later"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/mussh-1.0"
-    sha256 cellar: :any, x86_64_windows: "fe0760f0d5b9c30608de04a0633c1ad01da6adb3c38a0d9f8c511f98710fa6bd"
+    sha256 cellar: :any, x86_64_windows: "57752f46e6b6dec29811b999c77b4062cc3d89843e356bc07dba8bad9d595f85"
   end
 
   def install

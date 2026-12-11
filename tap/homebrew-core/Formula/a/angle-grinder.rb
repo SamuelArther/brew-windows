@@ -6,7 +6,7 @@ class AngleGrinder < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "cddf767b4ad20c1a6c4666f90e16f78dcfa0d183f28eddf8354fb8e0e14a3269"
+    sha256 cellar: :any, x86_64_windows: "5a83278de07de8c209d6c690a620ad3fc801d7a0407f7eaae93e06b96f8fec91"
   end
 
   depends_on "rust" => :build

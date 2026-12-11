@@ -10,7 +10,7 @@ class Aha < Formula
   deny_network_access!
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "62dbaeb00678d9ad905bd410bc3a2f263dd0e68f89477a8d57a74b7aff74d03b"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "b99d76416217de210aeabb532b45cedcc97db2dbe235f03927f8fdcd4ec7a797"
   end
 
   def install

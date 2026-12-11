@@ -12,11 +12,12 @@ class Gpcslots2 < Formula
   end
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/gpcslots2-0.4.5b"
-    sha256 cellar: :any, x86_64_windows: "731b8621523e5148f44d16ceee28719b7d951105897e338268a4d2cd714df3eb"
+    sha256 cellar: :any, x86_64_windows: "ab793a6991b1a892c752134b8213899651374914f29bffe0cdebbed4c5afa4cf"
   end
 
   no_autobump! because: :incompatible_version_format
+
+  deny_network_access!
 
   def install
     bin.install "gpcslots2_0-4-5b" => "gpcslots2"

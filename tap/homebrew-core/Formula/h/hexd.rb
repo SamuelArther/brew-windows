@@ -13,9 +13,10 @@ class Hexd < Formula
     resolves "https://github.com/FireyFly/hexd/commit/ebfa9b5f76b5c71eea4fc003ab031f83615cea9b"
   end
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/hexd-1.1.0"
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "c5a4f3e74f246acec8503c062bf7399cd4a8cc29a1b67fac20c3b2e7328c8085"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "272ab064099bb5bc875358a7568bc329be5bd243da0e6aa8ee52903b47676f9c"
   end
 
   def install

@@ -6,10 +6,12 @@ class MarkdownlintCli2 < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "cd731aca1401e3417e1f2b4b8bf6a46f9a9263a0a73a28f5f9198cfab2f2a72d"
+    sha256 cellar: :any, x86_64_windows: "a3e90b8fce7908de595906bdae698739070d36c5705a1daf924ef5c975b9d63a"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

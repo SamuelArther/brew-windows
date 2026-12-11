@@ -6,10 +6,12 @@ class Json5 < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "0cd214eb99bea8f31a7b94cecb6dafa439ef6f94e09a3931c01eb1c197ec0f28"
+    sha256 cellar: :any, x86_64_windows: "e35ba31b4bc70e33eb2c1547f26d6bb53e778e1ce8b9532f1a883bd07c5ae377"
   end
 
   depends_on "node"
+
+  deny_network_access!
 
   def install
     system "npm", "install", *std_npm_args

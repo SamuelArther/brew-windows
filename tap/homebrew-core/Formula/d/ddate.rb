@@ -5,9 +5,10 @@ class Ddate < Formula
   sha256 "d53c3f0af845045f39d6d633d295fd4efbe2a792fd0d04d25d44725d11c678ad"
   license :public_domain
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/ddate-0.2.2"
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "3d65cdb9a5ac5bbac1e8056666f19d1a55f9456ee2defed493a5b9c1520cf06c"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "5b35a04b21b238a41099177783e337eeacbe1f0e9edc97c69f228b37d523ef5a"
   end
 
   def install

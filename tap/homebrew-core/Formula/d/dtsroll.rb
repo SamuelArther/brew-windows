@@ -6,10 +6,12 @@ class Dtsroll < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "dcfae985a3a9facfc0eecfde40bc5a78df062289ecce225cb630c78391791a58"
+    sha256 cellar: :any, x86_64_windows: "a562458d7f028559d6bc5131a0978d6e56fa2191a06293639c5f3ca61de3557e"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

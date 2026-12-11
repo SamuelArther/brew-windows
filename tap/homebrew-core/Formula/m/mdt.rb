@@ -6,10 +6,12 @@ class Mdt < Formula
   license "GPL-3.0-or-later"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "3e9bd0fd43a3e1309c4f542a8aace78b2add5bd46da2a58f730012d4ca3b9905"
+    sha256 cellar: :any, x86_64_windows: "e13a437dfdeb310024697ef9c0c4fb559e101d6f317c36c77806c8ca2bc1c5c4"
   end
 
   depends_on "gum"
+
+  deny_network_access!
 
   def install
     bin.install "mdt"

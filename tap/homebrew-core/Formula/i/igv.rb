@@ -1,8 +1,8 @@
 class Igv < Formula
   desc "Interactive Genomics Viewer"
   homepage "https://igv.org/doc/desktop/"
-  url "https://data.broadinstitute.org/igv/projects/downloads/2.19/IGV_2.19.8.zip"
-  sha256 "7476fc44f15788f52dfe1d40e99748c7aedcb9dbf6a91f7634a81344e50d07a6"
+  url "https://data.broadinstitute.org/igv/projects/downloads/2.19/IGV_2.19.9.zip"
+  sha256 "733131d4537c7158b23c976cb57f2490afd609fc38153f4861bef88a36edf105"
   license "MIT"
 
   livecheck do
@@ -11,10 +11,12 @@ class Igv < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "21af611cd979b76592ac0203293cc852e5d49d33b81185b86ae29120e86e0046"
+    sha256 cellar: :any, x86_64_windows: "2289c8db6f351763f02cd1dc18deca80d7afdc4fbdba528c9b7290431951ec84"
   end
 
   depends_on "openjdk"
+
+  deny_network_access!
 
   def install
     inreplace ["igv.sh", "igvtools"], /^prefix=.*/, "prefix=#{libexec}"

@@ -7,7 +7,7 @@ class Ancient < Formula
   compatibility_version 1
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "4c45fc36c612ec405c9957f0bca251e48d18ab94cb64116bf75faa1a66f4151a"
+    sha256 cellar: :any, x86_64_windows: "cdfd6595db13e19a19adbcd0895cf8d81ebd17b00566c6e60c7e3c4bb52ce6f6"
   end
 
   depends_on "autoconf" => :build

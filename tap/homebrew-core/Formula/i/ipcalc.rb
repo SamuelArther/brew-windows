@@ -6,8 +6,10 @@ class Ipcalc < Formula
   license "GPL-2.0-or-later"
   compatibility_version 1
 
+  deny_network_access!
+
   bottle do
-    sha256 cellar: :any, x86_64_windows: "f561273bce78a8b73b820494e8d494f71ebf397d56976323efa2f43b87bc0e15"
+    sha256 cellar: :any, x86_64_windows: "59499ca233b1fc74fd366bc6bc40ceb8a9c84408af1da0f499455e4c5f1034b7"
   end
 
   def install

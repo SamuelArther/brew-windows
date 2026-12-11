@@ -9,10 +9,12 @@ class Docutils < Formula
   compatibility_version 1
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "ceb35f1c0ebac6ff1e6e294c4d12483a5c5ee38d0a41e692dfc78d0c7e74d79c"
+    sha256 cellar: :any, x86_64_windows: "b066b052a86e6151ff28353ff3c221f69f69c8e65800d0c29be7daeba0da36ae"
   end
 
   depends_on "python@3.15"
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

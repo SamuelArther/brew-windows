@@ -6,10 +6,12 @@ class Graphqurl < Formula
   license "Apache-2.0"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "875d3aa2b3320b52b648dace7ebaf06fc0e053d97f9bad894f458d750f2fc6f8"
+    sha256 cellar: :any, x86_64_windows: "4a3449d06fa60f491efd7ac74f02843d5ef942e84d88e7ab291fc35444de8d83"
   end
 
   depends_on "node"
+
+  allow_network_access! [:build, :test]
 
   def install
     system "npm", "install", *std_npm_args

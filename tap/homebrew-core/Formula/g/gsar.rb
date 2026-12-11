@@ -15,9 +15,10 @@ class Gsar < Formula
   end
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/gsar-1.51"
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "e01f8fd3e48458edb61c11bd0ef376fe38b4ad28ce5728329aa1317d1fa69b15"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "4aec640a38da800a651111636d2b155cacf0c8324a5cdb5a4506bf47de4dc925"
   end
+
+  deny_network_access!
 
   def install
     system "make"

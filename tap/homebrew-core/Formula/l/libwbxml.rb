@@ -7,7 +7,7 @@ class Libwbxml < Formula
   head "https://github.com/libwbxml/libwbxml.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "873a6bc52f005355d14b4b59d0c17e8276b7e285bc4c54783016a4cf77fd6b44"
+    sha256 cellar: :any, x86_64_windows: "b69ea9ce1d1e65cd1ee7065d2e812c3926330735b8af1685cc960c6dd62dbab1"
   end
 
   depends_on "cmake" => :build
@@ -17,6 +17,8 @@ class Libwbxml < Formula
   depends_on "wget"
 
   uses_from_macos "expat"
+
+  deny_network_access!
 
   def install
     args = %W[

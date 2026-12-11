@@ -7,12 +7,14 @@ class GdriveDownloader < Formula
   head "https://github.com/Akianonymus/gdrive-downloader.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "bf5191ce0bbf94dc71f952b54ee1bc0db614155c4852fc22d9acb77b3b70c3f1"
+    sha256 cellar: :any, x86_64_windows: "2ba727762e45b9127589e2d8e587d90238f79c0d29993fcba2e82635d6f111cb"
   end
 
   on_macos do
     depends_on "bash"
   end
+
+  deny_network_access!
 
   def install
     bin.install "release/gdl"

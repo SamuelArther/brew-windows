@@ -6,10 +6,12 @@ class Jsdoc3 < Formula
   license "Apache-2.0"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "1f9c8a9aa307532648e4a476560d85c564118c8750bde4c281ab551995c04e3f"
+    sha256 cellar: :any, x86_64_windows: "644a6b5ac85ffe825a0253272944461e2c196f98cd5d9ca11473fa57521dcfa8"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

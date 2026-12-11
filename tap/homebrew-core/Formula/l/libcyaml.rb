@@ -6,10 +6,12 @@ class Libcyaml < Formula
   license "ISC"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "f74dda61ee0051edbe916c80138e94868e1fb030ff37a769b5ac037f001fc562"
+    sha256 cellar: :any, x86_64_windows: "a877538f0d3ab66b65a52ad5e73d379b0bb366d36463824a16841175a24ab153"
   end
 
   depends_on "libyaml"
+
+  deny_network_access!
 
   def install
     system "make", "install", "PREFIX=#{prefix}"

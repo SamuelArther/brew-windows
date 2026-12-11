@@ -6,9 +6,10 @@ class Liquidprompt < Formula
   license "AGPL-3.0-or-later"
   head "https://github.com/liquidprompt/liquidprompt.git", branch: "master"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/liquidprompt-2.3.0"
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "acd82a36ec6198e2797ac4667a1ca635e2f971e6521d4214022f8a40b63fe394"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "d6519109c0cf1ff3914d33b2472f8d18016b63864f38248d8982f4b6a4f5737c"
   end
 
   def install

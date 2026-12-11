@@ -5,9 +5,10 @@ class Hoedown < Formula
   sha256 "01b6021b1ec329b70687c0d240b12edcaf09c4aa28423ddf344d2bd9056ba920"
   license "ISC"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/hoedown-3.0.7"
-    sha256 cellar: :any, x86_64_windows: "f26c22019774bf2b25e2f349444f574551b471f3e7c99087a413318b57b6928a"
+    sha256 cellar: :any, x86_64_windows: "a19d1beec7047cff17e8d422a6e65fe93ca6b5d09c5cf0410a9481e2cdec2b56"
   end
 
   def install

@@ -7,7 +7,7 @@ class Antigen < Formula
   head "https://github.com/zsh-users/antigen.git", branch: "develop"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "cda19e1e73dcb883d3f6662c29a8b9fa01242d5fb9c0a1d35d4c49dfa3783a11"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "42a5f730f9b83b68288fe042d8d613d22aae2deb949300453fcbb4d24b13effc"
   end
 
   uses_from_macos "zsh"

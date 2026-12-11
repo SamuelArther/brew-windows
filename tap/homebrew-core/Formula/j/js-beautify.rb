@@ -6,12 +6,14 @@ class JsBeautify < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "37d3898287ea56e26d473114758de71add45b7ad9e5f237bcb853b97da5d21be"
+    sha256 cellar: :any, x86_64_windows: "7d80beeced3b692c6bdaae305761255bb4b8f8ec625194c08f30de581c072a37"
   end
 
   depends_on "node"
 
   conflicts_with "jsbeautifier", because: "both install `js-beautify` binaries"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

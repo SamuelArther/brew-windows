@@ -6,10 +6,12 @@ class DockerComposeLangserver < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "ed0c8335056a3f417dc9388f334a935e854dd4070f549a026d6cdb76194b2791"
+    sha256 cellar: :any, x86_64_windows: "f0979554e9554a33d3849360854e7934ab0891cf9c1cf87d02acd1c34ae87ba1"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

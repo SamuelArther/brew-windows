@@ -8,7 +8,7 @@ class GoogleJavaFormat < Formula
   license "Apache-2.0"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "b21c957bad51aab7d225fed9663ae98e0c236f243ad0d46c96eeb6bc3ab9d731"
+    sha256 cellar: :any, x86_64_windows: "5d3ac5a311af17bc52cc3a33c9535e405f6ff0c95553c7eed10cf68ffa2352f9"
   end
 
   depends_on "openjdk"
@@ -23,6 +23,8 @@ class GoogleJavaFormat < Formula
       formula :parent
     end
   end
+
+  deny_network_access!
 
   def install
     if version != resource("google-java-format-diff").version

@@ -11,9 +11,10 @@ class Dmagnetic < Formula
   end
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/dmagnetic-0.37"
-    sha256 cellar: :any, x86_64_windows: "f735cfa069c876e663bb18ef918df3d593fdf9ba9788861cf6328bebc50f30c4"
+    sha256 cellar: :any, x86_64_windows: "058544a52c563347fc4c86830b8cd01d97e0acbc9b033b69255bcbdd95a0657f"
   end
+
+  deny_network_access!
 
   def install
     # Look for configuration and other data within the Homebrew prefix rather than the default paths

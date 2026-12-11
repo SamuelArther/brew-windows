@@ -15,7 +15,7 @@ class Ain < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "03490138fba112c5fb8720aedd39196ee82feeed8c242e33d47a38f7751cf61c"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "4de8dd2436194ecb61388bcdd798164871b0fdb97b78e0d57c6308add06580c1"
   end
 
   depends_on "go" => :build

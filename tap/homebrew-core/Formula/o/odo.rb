@@ -7,9 +7,10 @@ class Odo < Formula
 
   conflicts_with "odo-dev", because: "odo-dev also ships 'odo' binary"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/odo-0.2.2"
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "bb8e2a85f789056c9387b4bee575dd734599ba3cf6135632d9a33c0941d423f4"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "3331f5212aa3958edc0ee58993c1c50921ace784bd4a94861db1852097ce1cab"
   end
 
   def install

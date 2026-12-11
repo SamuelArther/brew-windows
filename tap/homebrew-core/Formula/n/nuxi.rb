@@ -7,10 +7,12 @@ class Nuxi < Formula
   head "https://github.com/nuxt/cli.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "59a0ad766049fa1f1bcb93fa4b930dbd1087536ba05bd7e37f335847220dd8e2"
+    sha256 cellar: :any, x86_64_windows: "5ff5f4d62fccaec70f1b5e8153f166c69d12da4b1e26624cce835da3a848e9d1"
   end
 
   depends_on "node"
+
+  allow_network_access! :test
 
   def install
     system "npm", "install", *std_npm_args

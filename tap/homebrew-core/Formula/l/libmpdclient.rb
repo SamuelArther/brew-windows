@@ -13,11 +13,13 @@ class Libmpdclient < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "8221ac367899e716c05eb61b8b1b19318740d7ea5daabd42c5b468b962de461e"
+    sha256 cellar: :any, x86_64_windows: "0d007be16b84d5b73c784c666eb2d89d5c47c061c02baeabfa025a10f9acc02d"
   end
 
   depends_on "meson" => :build
   depends_on "ninja" => :build
+
+  deny_network_access!
 
   def install
     system "meson", "setup", "build", *std_meson_args

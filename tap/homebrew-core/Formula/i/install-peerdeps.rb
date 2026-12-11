@@ -6,10 +6,12 @@ class InstallPeerdeps < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "66b87cf2ab0760584b3483eeff79d8922c86eb1c17aaf5bdf435fb899068a262"
+    sha256 cellar: :any, x86_64_windows: "46fbde9a80ae3fc470de4b29b55cfa6aa94d176243191c93bfc60d8c0807da5d"
   end
 
   depends_on "node"
+
+  allow_network_access! [:build, :test]
 
   def install
     system "npm", "install", *std_npm_args

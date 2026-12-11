@@ -18,11 +18,13 @@ class JsonSpirit < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "a3d19c0615d2a6f765324cbe0057796851c994d5eeb0ce0e2575e36f835f8d32"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "b2d65eec126cec018563cf0c401799035bad97ab432be95e7ee4231e54b2e778"
   end
 
   depends_on "cmake" => :build
   depends_on "boost" => :no_linkage
+
+  deny_network_access!
 
   def install
     args = %w[

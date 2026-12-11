@@ -9,7 +9,7 @@ class Ipython < Formula
   head "https://github.com/ipython/ipython.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "c15c75c2b1dac97b7cf4eeb04839b7e3d5d01b46bba2b149a3a7fe0053af63d4"
+    sha256 cellar: :any, x86_64_windows: "a9eaf4ef37a7dd7ea452f7d8e5a3b1796197636a42c5b86855974293bd56681e"
   end
 
   depends_on "python@3.15"
@@ -94,6 +94,8 @@ class Ipython < Formula
     url "https://files.pythonhosted.org/packages/8e/da/d59374b2c893ae70a41fdb064637ccef218f25df8c67e5431a96708235d9/wcwidth-0.9.5.tar.gz"
     sha256 "713534e2ecb16e0fc39f19e0a5dda997da76d010953e9e8f803e7971f8accd80"
   end
+
+  allow_network_access! :build
 
   def install
     venv = virtualenv_install_with_resources

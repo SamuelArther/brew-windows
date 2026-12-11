@@ -8,8 +8,10 @@ class Dupseek < Formula
   deprecate! date: "2026-01-05", because: "is not available via HTTPS"
   disable! date: "2027-01-05", because: "is not available via HTTPS"
 
+  deny_network_access!
+
   bottle do
-    sha256 cellar: :any, x86_64_windows: "cc8bca2a976fe02a97c305f2606efe1e7c158a61551e1e93678aefabde97cc71"
+    sha256 cellar: :any, x86_64_windows: "b178b86a9321a19d50bf3bfe66eb7dc54aed5b8808b59787c5755a5af66f7f34"
   end
 
   def install

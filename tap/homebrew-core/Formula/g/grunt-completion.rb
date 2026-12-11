@@ -6,9 +6,10 @@ class GruntCompletion < Formula
   license "MIT"
   head "https://github.com/gruntjs/grunt-cli.git", branch: "main"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/grunt-completion-1.5.0"
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "518b3c1b39ddc2d80a93e5a92c3e13b62d6490787c4a97be352fe153df49df2e"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "5b3bbff9a760700cfb38f0857c7a63496a6eddc891ab38245c3a55d2023c3630"
   end
 
   def install

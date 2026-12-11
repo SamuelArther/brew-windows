@@ -1,0 +1,1742 @@
+[
+  {
+    "name": "aamath",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "aarch64-elf-binutils",
+    "status": "ok",
+    "seconds": 363
+  },
+  {
+    "name": "abcm2ps",
+    "status": "ok",
+    "seconds": 14
+  },
+  {
+    "name": "abcmidi",
+    "status": "ok",
+    "seconds": 22
+  },
+  {
+    "name": "abseil",
+    "status": "build",
+    "seconds": 29
+  },
+  {
+    "name": "abtop",
+    "status": "ok",
+    "seconds": 141
+  },
+  {
+    "name": "action-docs",
+    "status": "ok",
+    "seconds": 24
+  },
+  {
+    "name": "action-validator",
+    "status": "ok",
+    "seconds": 69
+  },
+  {
+    "name": "actions-batch",
+    "status": "ok",
+    "seconds": 46
+  },
+  {
+    "name": "actions-languageserver",
+    "status": "ok",
+    "seconds": 739
+  },
+  {
+    "name": "actions-up",
+    "status": "ok",
+    "seconds": 16
+  },
+  {
+    "name": "adamstark-audiofile",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "addons-linter",
+    "status": "ok",
+    "seconds": 52
+  },
+  {
+    "name": "ade",
+    "status": "ok",
+    "seconds": 11
+  },
+  {
+    "name": "admesh",
+    "status": "ok",
+    "seconds": 27
+  },
+  {
+    "name": "adr-viewer",
+    "status": "ok",
+    "seconds": 86
+  },
+  {
+    "name": "aha",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "aiac",
+    "status": "ok",
+    "seconds": 57
+  },
+  {
+    "name": "aicommits",
+    "status": "ok",
+    "seconds": 13
+  },
+  {
+    "name": "aiken",
+    "status": "ok",
+    "seconds": 473
+  },
+  {
+    "name": "ain",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "airtable-mcp-server",
+    "status": "ok",
+    "seconds": 37
+  },
+  {
+    "name": "akamai",
+    "status": "ok",
+    "seconds": 20
+  },
+  {
+    "name": "aklomp-base64",
+    "status": "ok",
+    "seconds": 8
+  },
+  {
+    "name": "alass",
+    "status": "ok",
+    "seconds": 43
+  },
+  {
+    "name": "alejandra",
+    "status": "ok",
+    "seconds": 39
+  },
+  {
+    "name": "alexjs",
+    "status": "ok",
+    "seconds": 51
+  },
+  {
+    "name": "align",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "alloy-analyzer",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "allure",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "amass",
+    "status": "build",
+    "seconds": 50
+  },
+  {
+    "name": "amazon-ecs-cli",
+    "status": "ok",
+    "seconds": 47
+  },
+  {
+    "name": "amfora",
+    "status": "test",
+    "seconds": 43
+  },
+  {
+    "name": "ammonite-repl",
+    "status": "ok",
+    "seconds": 25
+  },
+  {
+    "name": "ancient",
+    "status": "ok",
+    "seconds": 118
+  },
+  {
+    "name": "angle-grinder",
+    "status": "ok",
+    "seconds": 234
+  },
+  {
+    "name": "ansible-language-server",
+    "status": "ok",
+    "seconds": 64
+  },
+  {
+    "name": "ant",
+    "status": "ok",
+    "seconds": 17
+  },
+  {
+    "name": "antigen",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "any2fasta",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "anycable-go",
+    "status": "ok",
+    "seconds": 48
+  },
+  {
+    "name": "apache-arrow-adbc",
+    "status": "ok",
+    "seconds": 27
+  },
+  {
+    "name": "arcane-cli",
+    "status": "ok",
+    "seconds": 36
+  },
+  {
+    "name": "aws-vault",
+    "status": "ok",
+    "seconds": 32
+  },
+  {
+    "name": "azion",
+    "status": "ok",
+    "seconds": 87
+  },
+  {
+    "name": "azure-dev",
+    "status": "ok",
+    "seconds": 165
+  },
+  {
+    "name": "buildkit",
+    "status": "ok",
+    "seconds": 44
+  },
+  {
+    "name": "buildkite",
+    "status": "ok",
+    "seconds": 32
+  },
+  {
+    "name": "c-blosc2",
+    "status": "ok",
+    "seconds": 69
+  },
+  {
+    "name": "cargo-expand",
+    "status": "ok",
+    "seconds": 204
+  },
+  {
+    "name": "ccusage",
+    "status": "build",
+    "seconds": 65
+  },
+  {
+    "name": "crit",
+    "status": "ok",
+    "seconds": 14
+  },
+  {
+    "name": "ctx7",
+    "status": "ok",
+    "seconds": 37
+  },
+  {
+    "name": "cypher-shell",
+    "status": "ok",
+    "seconds": 18
+  },
+  {
+    "name": "darker",
+    "status": "ok",
+    "seconds": 327
+  },
+  {
+    "name": "darkhttpd",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "dasel",
+    "status": "ok",
+    "seconds": 19
+  },
+  {
+    "name": "dasht",
+    "status": "ok",
+    "seconds": 58
+  },
+  {
+    "name": "db-vcs",
+    "status": "ok",
+    "seconds": 4
+  },
+  {
+    "name": "dbml-cli",
+    "status": "ok",
+    "seconds": 213
+  },
+  {
+    "name": "ddate",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "ddgr",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "deepline",
+    "status": "ok",
+    "seconds": 79
+  },
+  {
+    "name": "defuddle",
+    "status": "ok",
+    "seconds": 24
+  },
+  {
+    "name": "dehydrated",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "denominator",
+    "status": "ok",
+    "seconds": 12
+  },
+  {
+    "name": "dependency-check",
+    "status": "ok",
+    "seconds": 32
+  },
+  {
+    "name": "depot",
+    "status": "ok",
+    "seconds": 239
+  },
+  {
+    "name": "desk",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "detox",
+    "status": "ok",
+    "seconds": 32
+  },
+  {
+    "name": "devcontainer",
+    "status": "ok",
+    "seconds": 26
+  },
+  {
+    "name": "diceware",
+    "status": "ok",
+    "seconds": 30
+  },
+  {
+    "name": "diffle",
+    "status": "test",
+    "seconds": 934
+  },
+  {
+    "name": "djhtml",
+    "status": "ok",
+    "seconds": 22
+  },
+  {
+    "name": "djl-serving",
+    "status": "test",
+    "seconds": 6
+  },
+  {
+    "name": "dmagnetic",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "doc8",
+    "status": "ok",
+    "seconds": 102
+  },
+  {
+    "name": "docbook",
+    "status": "ok",
+    "seconds": 13
+  },
+  {
+    "name": "docker-agent",
+    "status": "build",
+    "seconds": 76
+  },
+  {
+    "name": "docker-clean",
+    "status": "ok",
+    "seconds": 8
+  },
+  {
+    "name": "docker-completion",
+    "status": "ok",
+    "seconds": 12
+  },
+  {
+    "name": "docker-compose-langserver",
+    "status": "ok",
+    "seconds": 24
+  },
+  {
+    "name": "dockerfile-language-server",
+    "status": "ok",
+    "seconds": 14
+  },
+  {
+    "name": "docutils",
+    "status": "ok",
+    "seconds": 19
+  },
+  {
+    "name": "doitlive",
+    "status": "ok",
+    "seconds": 56
+  },
+  {
+    "name": "dolt",
+    "status": "build",
+    "seconds": 10
+  },
+  {
+    "name": "dooit",
+    "status": "ok",
+    "seconds": 180
+  },
+  {
+    "name": "doubledown",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "doxygen",
+    "status": "build",
+    "seconds": 11
+  },
+  {
+    "name": "dropbox-uploader",
+    "status": "ok",
+    "seconds": 8
+  },
+  {
+    "name": "dtsroll",
+    "status": "ok",
+    "seconds": 28
+  },
+  {
+    "name": "dunamai",
+    "status": "ok",
+    "seconds": 33
+  },
+  {
+    "name": "dungeon",
+    "status": "ok",
+    "seconds": 48
+  },
+  {
+    "name": "dupseek",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "dvd-vr",
+    "status": "build",
+    "seconds": 6
+  },
+  {
+    "name": "dwatch",
+    "status": "build",
+    "seconds": 6
+  },
+  {
+    "name": "dyld-headers",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "dynaconf",
+    "status": "ok",
+    "seconds": 28
+  },
+  {
+    "name": "egctl",
+    "status": "build",
+    "seconds": 58
+  },
+  {
+    "name": "eksctl",
+    "status": "build",
+    "seconds": 8
+  },
+  {
+    "name": "fallow",
+    "status": "ok",
+    "seconds": 2533
+  },
+  {
+    "name": "fastly",
+    "status": "ok",
+    "seconds": 79
+  },
+  {
+    "name": "fedify",
+    "status": "build",
+    "seconds": 222
+  },
+  {
+    "name": "fern-api",
+    "status": "ok",
+    "seconds": 25
+  },
+  {
+    "name": "fierce",
+    "status": "ok",
+    "seconds": 37
+  },
+  {
+    "name": "firebase-cli",
+    "status": "ok",
+    "seconds": 243
+  },
+  {
+    "name": "fortran-language-server",
+    "status": "ok",
+    "seconds": 23
+  },
+  {
+    "name": "fortune",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "frei0r",
+    "status": "ok",
+    "seconds": 33
+  },
+  {
+    "name": "fuseki",
+    "status": "ok",
+    "seconds": 10
+  },
+  {
+    "name": "fuzzy-find",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "gcviewer",
+    "status": "ok",
+    "seconds": 4
+  },
+  {
+    "name": "gdrive-downloader",
+    "status": "ok",
+    "seconds": 4
+  },
+  {
+    "name": "gem-completion",
+    "status": "ok",
+    "seconds": 4
+  },
+  {
+    "name": "gemini-cli",
+    "status": "ok",
+    "seconds": 148
+  },
+  {
+    "name": "generate-json-schema",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "geoip2fast",
+    "status": "ok",
+    "seconds": 16
+  },
+  {
+    "name": "geoserver",
+    "status": "ok",
+    "seconds": 11
+  },
+  {
+    "name": "gifcap",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "gimme",
+    "status": "ok",
+    "seconds": 4
+  },
+  {
+    "name": "gist",
+    "status": "ok",
+    "seconds": 8
+  },
+  {
+    "name": "gnhf",
+    "status": "ok",
+    "seconds": 14
+  },
+  {
+    "name": "gogcli",
+    "status": "ok",
+    "seconds": 90
+  },
+  {
+    "name": "google-java-format",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "goto",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "gpcslots2",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "gradle-completion",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "gradle-profiler",
+    "status": "ok",
+    "seconds": 30
+  },
+  {
+    "name": "grails",
+    "status": "test",
+    "seconds": 156
+  },
+  {
+    "name": "graphql-cli",
+    "status": "ok",
+    "seconds": 144
+  },
+  {
+    "name": "graphql-inspector",
+    "status": "ok",
+    "seconds": 60
+  },
+  {
+    "name": "graphqlviz",
+    "status": "ok",
+    "seconds": 17
+  },
+  {
+    "name": "graphqurl",
+    "status": "ok",
+    "seconds": 37
+  },
+  {
+    "name": "grc",
+    "status": "ok",
+    "seconds": 8
+  },
+  {
+    "name": "grepcidr",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "groovysdk",
+    "status": "ok",
+    "seconds": 58
+  },
+  {
+    "name": "grunt-cli",
+    "status": "ok",
+    "seconds": 34
+  },
+  {
+    "name": "grunt-completion",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "gruyere",
+    "status": "test",
+    "seconds": 75
+  },
+  {
+    "name": "gsar",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "gtop",
+    "status": "ok",
+    "seconds": 21
+  },
+  {
+    "name": "guetzli",
+    "status": "ok",
+    "seconds": 14
+  },
+  {
+    "name": "gulp-cli",
+    "status": "ok",
+    "seconds": 22
+  },
+  {
+    "name": "gws",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "h2c",
+    "status": "ok",
+    "seconds": 4
+  },
+  {
+    "name": "hblock",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "hdrhistogram_c",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "heatshrink",
+    "status": "ok",
+    "seconds": 10
+  },
+  {
+    "name": "hexd",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "hexgui",
+    "status": "ok",
+    "seconds": 10
+  },
+  {
+    "name": "hf-mcp-server",
+    "status": "test",
+    "seconds": 107
+  },
+  {
+    "name": "hicolor-icon-theme",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "historian",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "hoedown",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "homeshick",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "hostdb",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "hr",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "htmlcompressor",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "htmlhint",
+    "status": "ok",
+    "seconds": 15
+  },
+  {
+    "name": "http-server",
+    "status": "test",
+    "seconds": 10
+  },
+  {
+    "name": "httpry",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "httpstat",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "httpx2",
+    "status": "ok",
+    "seconds": 91
+  },
+  {
+    "name": "httpyac",
+    "status": "ok",
+    "seconds": 74
+  },
+  {
+    "name": "hy",
+    "status": "ok",
+    "seconds": 37
+  },
+  {
+    "name": "hyx",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "icdiff",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "idnits",
+    "status": "ok",
+    "seconds": 31
+  },
+  {
+    "name": "igv",
+    "status": "ok",
+    "seconds": 21
+  },
+  {
+    "name": "ikea-availability-checker",
+    "status": "ok",
+    "seconds": 14
+  },
+  {
+    "name": "imagejs",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "immich-cli",
+    "status": "ok",
+    "seconds": 13
+  },
+  {
+    "name": "inih",
+    "status": "ok",
+    "seconds": 12
+  },
+  {
+    "name": "inshellisense",
+    "status": "ok",
+    "seconds": 14
+  },
+  {
+    "name": "install-peerdeps",
+    "status": "ok",
+    "seconds": 65
+  },
+  {
+    "name": "inxi",
+    "status": "ok",
+    "seconds": 11
+  },
+  {
+    "name": "ios-sim",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "ip_relay",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "ipcalc",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "ipinfo",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "iproute2mac",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "ipython",
+    "status": "ok",
+    "seconds": 170
+  },
+  {
+    "name": "iso-codes",
+    "status": "ok",
+    "seconds": 34
+  },
+  {
+    "name": "jadx",
+    "status": "ok",
+    "seconds": 227
+  },
+  {
+    "name": "jasmin",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "javacc",
+    "status": "ok",
+    "seconds": 15
+  },
+  {
+    "name": "jbake",
+    "status": "ok",
+    "seconds": 10
+  },
+  {
+    "name": "jello",
+    "status": "ok",
+    "seconds": 53
+  },
+  {
+    "name": "jflex",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "jhiccup",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "jmeter",
+    "status": "build",
+    "seconds": 11
+  },
+  {
+    "name": "jmxterm",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "jolie",
+    "status": "ok",
+    "seconds": 10
+  },
+  {
+    "name": "jpdfbookmarks",
+    "status": "ok",
+    "seconds": 13
+  },
+  {
+    "name": "js-beautify",
+    "status": "ok",
+    "seconds": 22
+  },
+  {
+    "name": "jsbeautifier",
+    "status": "ok",
+    "seconds": 39
+  },
+  {
+    "name": "jsdoc3",
+    "status": "ok",
+    "seconds": 35
+  },
+  {
+    "name": "jslint4java",
+    "status": "ok",
+    "seconds": 11
+  },
+  {
+    "name": "jsmn",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "json_spirit",
+    "status": "ok",
+    "seconds": 134
+  },
+  {
+    "name": "json2ts",
+    "status": "ok",
+    "seconds": 21
+  },
+  {
+    "name": "json2tsv",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "json5",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "jsonlint",
+    "status": "ok",
+    "seconds": 10
+  },
+  {
+    "name": "jsrepo",
+    "status": "ok",
+    "seconds": 13
+  },
+  {
+    "name": "jtbl",
+    "status": "ok",
+    "seconds": 47
+  },
+  {
+    "name": "juju",
+    "status": "build",
+    "seconds": 60
+  },
+  {
+    "name": "jython",
+    "status": "ok",
+    "seconds": 51
+  },
+  {
+    "name": "ketch",
+    "status": "ok",
+    "seconds": 60
+  },
+  {
+    "name": "kosli-cli",
+    "status": "build",
+    "seconds": 4
+  },
+  {
+    "name": "lacework-cli",
+    "status": "ok",
+    "seconds": 188
+  },
+  {
+    "name": "lando-cli",
+    "status": "ok",
+    "seconds": 195
+  },
+  {
+    "name": "lastz",
+    "status": "ok",
+    "seconds": 25
+  },
+  {
+    "name": "latex2rtf",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "latexdiff",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "launchctl-completion",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "lavat",
+    "status": "ok",
+    "seconds": 12
+  },
+  {
+    "name": "leakcanary-shark",
+    "status": "ok",
+    "seconds": 18
+  },
+  {
+    "name": "libcpuid",
+    "status": "ok",
+    "seconds": 45
+  },
+  {
+    "name": "libcyaml",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "libheif",
+    "status": "ok",
+    "seconds": 243
+  },
+  {
+    "name": "libmpdclient",
+    "status": "ok",
+    "seconds": 19
+  },
+  {
+    "name": "libnsgif",
+    "status": "build",
+    "seconds": 5
+  },
+  {
+    "name": "libsass",
+    "status": "ok",
+    "seconds": 143
+  },
+  {
+    "name": "libscfg",
+    "status": "ok",
+    "seconds": 8
+  },
+  {
+    "name": "libudfread",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "libvmaf",
+    "status": "ok",
+    "seconds": 28
+  },
+  {
+    "name": "libwapcaplet",
+    "status": "build",
+    "seconds": 4
+  },
+  {
+    "name": "libwbxml",
+    "status": "ok",
+    "seconds": 47
+  },
+  {
+    "name": "libxcvt",
+    "status": "ok",
+    "seconds": 8
+  },
+  {
+    "name": "libxdiff",
+    "status": "ok",
+    "seconds": 54
+  },
+  {
+    "name": "linecast",
+    "status": "ok",
+    "seconds": 78
+  },
+  {
+    "name": "liquibase",
+    "status": "ok",
+    "seconds": 22
+  },
+  {
+    "name": "liquidprompt",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "livekit",
+    "status": "test",
+    "seconds": 210
+  },
+  {
+    "name": "livereload",
+    "status": "test",
+    "seconds": 24
+  },
+  {
+    "name": "lizard-analyzer",
+    "status": "ok",
+    "seconds": 66
+  },
+  {
+    "name": "llhttp",
+    "status": "ok",
+    "seconds": 8
+  },
+  {
+    "name": "localtunnel",
+    "status": "ok",
+    "seconds": 19
+  },
+  {
+    "name": "lockrun",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "lorem",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "lout",
+    "status": "ok",
+    "seconds": 16
+  },
+  {
+    "name": "lr",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "lsix",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "ltl2ba",
+    "status": "ok",
+    "seconds": 29
+  },
+  {
+    "name": "lv",
+    "status": "ok",
+    "seconds": 36
+  },
+  {
+    "name": "lv2",
+    "status": "ok",
+    "seconds": 10
+  },
+  {
+    "name": "lynis",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "mackup",
+    "status": "ok",
+    "seconds": 53
+  },
+  {
+    "name": "mailsy",
+    "status": "ok",
+    "seconds": 37
+  },
+  {
+    "name": "makeself",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "mako",
+    "status": "ok",
+    "seconds": 44
+  },
+  {
+    "name": "mapscii",
+    "status": "test",
+    "seconds": 7
+  },
+  {
+    "name": "mark",
+    "status": "build",
+    "seconds": 30
+  },
+  {
+    "name": "markdown",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "markdownlint-cli",
+    "status": "ok",
+    "seconds": 38
+  },
+  {
+    "name": "markdownlint-cli2",
+    "status": "ok",
+    "seconds": 19
+  },
+  {
+    "name": "marked",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "maven-completion",
+    "status": "ok",
+    "seconds": 4
+  },
+  {
+    "name": "mcp-remote",
+    "status": "ok",
+    "seconds": 14
+  },
+  {
+    "name": "mcp-server-chart",
+    "status": "ok",
+    "seconds": 38
+  },
+  {
+    "name": "mdformat",
+    "status": "ok",
+    "seconds": 28
+  },
+  {
+    "name": "mdt",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "memtester",
+    "status": "ok",
+    "seconds": 8
+  },
+  {
+    "name": "metabase",
+    "status": "ok",
+    "seconds": 51
+  },
+  {
+    "name": "metalang99",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "mhonarc",
+    "status": "ok",
+    "seconds": 47
+  },
+  {
+    "name": "micronaut",
+    "status": "ok",
+    "seconds": 199
+  },
+  {
+    "name": "midicsv",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "minigraph",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "minimap2",
+    "status": "ok",
+    "seconds": 12
+  },
+  {
+    "name": "miniprot",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "minised",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "mjml",
+    "status": "ok",
+    "seconds": 95
+  },
+  {
+    "name": "mlogger",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "mm-common",
+    "status": "ok",
+    "seconds": 12
+  },
+  {
+    "name": "modman",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "mon",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "mongosh",
+    "status": "ok",
+    "seconds": 180
+  },
+  {
+    "name": "mp3cat",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "mpremote",
+    "status": "ok",
+    "seconds": 81
+  },
+  {
+    "name": "msgpack-cxx",
+    "status": "ok",
+    "seconds": 96
+  },
+  {
+    "name": "mu-repo",
+    "status": "ok",
+    "seconds": 23
+  },
+  {
+    "name": "multi-git-status",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "mussh",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "mysqltuner",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "n",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "n8n-mcp",
+    "status": "ok",
+    "seconds": 152
+  },
+  {
+    "name": "name-that-hash",
+    "status": "ok",
+    "seconds": 90
+  },
+  {
+    "name": "nave",
+    "status": "ok",
+    "seconds": 12
+  },
+  {
+    "name": "nbimg",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "nbsdgames",
+    "status": "ok",
+    "seconds": 18
+  },
+  {
+    "name": "ncc",
+    "status": "ok",
+    "seconds": 67
+  },
+  {
+    "name": "neo4j-mcp",
+    "status": "ok",
+    "seconds": 71
+  },
+  {
+    "name": "nerdfetch",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "netaddr",
+    "status": "ok",
+    "seconds": 21
+  },
+  {
+    "name": "netshow",
+    "status": "ok",
+    "seconds": 100
+  },
+  {
+    "name": "netsurf-buildsystem",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "newrelic-cli",
+    "status": "test",
+    "seconds": 43
+  },
+  {
+    "name": "ni",
+    "status": "build",
+    "seconds": 5
+  },
+  {
+    "name": "nifi",
+    "status": "ok",
+    "seconds": 81
+  },
+  {
+    "name": "nkf",
+    "status": "ok",
+    "seconds": 8
+  },
+  {
+    "name": "node-red",
+    "status": "test",
+    "seconds": 94
+  },
+  {
+    "name": "notion-mcp-server",
+    "status": "ok",
+    "seconds": 93
+  },
+  {
+    "name": "nova-fairwinds",
+    "status": "build",
+    "seconds": 40
+  },
+  {
+    "name": "npm-check-updates",
+    "status": "ok",
+    "seconds": 8
+  },
+  {
+    "name": "npq",
+    "status": "ok",
+    "seconds": 29
+  },
+  {
+    "name": "nsnake",
+    "status": "ok",
+    "seconds": 25
+  },
+  {
+    "name": "numpy",
+    "status": "build",
+    "seconds": 50
+  },
+  {
+    "name": "nuxi",
+    "status": "ok",
+    "seconds": 125
+  },
+  {
+    "name": "nvimpager",
+    "status": "ok",
+    "seconds": 12
+  },
+  {
+    "name": "nx",
+    "status": "ok",
+    "seconds": 107
+  },
+  {
+    "name": "nyancat",
+    "status": "build",
+    "seconds": 5
+  },
+  {
+    "name": "objconv",
+    "status": "ok",
+    "seconds": 20
+  },
+  {
+    "name": "obscura",
+    "status": "ok",
+    "seconds": 754
+  },
+  {
+    "name": "odo",
+    "status": "ok",
+    "seconds": 133
+  },
+  {
+    "name": "okteto",
+    "status": "ok",
+    "seconds": 239
+  },
+  {
+    "name": "open-code-review",
+    "status": "ok",
+    "seconds": 65
+  },
+  {
+    "name": "openfga",
+    "status": "test",
+    "seconds": 111
+  },
+  {
+    "name": "photocraft-cli",
+    "status": "ok",
+    "seconds": 1307
+  },
+  {
+    "name": "pkgsite",
+    "status": "test",
+    "seconds": 55
+  },
+  {
+    "name": "pluto",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "polaris",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "quill",
+    "status": "ok",
+    "seconds": 17
+  },
+  {
+    "name": "rapidfuzz-cpp",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "rattler-index",
+    "status": "ok",
+    "seconds": 473
+  },
+  {
+    "name": "redocly-cli",
+    "status": "ok",
+    "seconds": 22
+  },
+  {
+    "name": "redress",
+    "status": "ok",
+    "seconds": 13
+  },
+  {
+    "name": "render",
+    "status": "build",
+    "seconds": 4
+  },
+  {
+    "name": "robot-framework-robocop",
+    "status": "ok",
+    "seconds": 122
+  },
+  {
+    "name": "rollup",
+    "status": "ok",
+    "seconds": 16
+  },
+  {
+    "name": "rqlite",
+    "status": "ok",
+    "seconds": 166
+  },
+  {
+    "name": "rulesync",
+    "status": "ok",
+    "seconds": 95
+  },
+  {
+    "name": "safe-chain",
+    "status": "ok",
+    "seconds": 33
+  },
+  {
+    "name": "sanity",
+    "status": "ok",
+    "seconds": 457
+  },
+  {
+    "name": "sf",
+    "status": "ok",
+    "seconds": 811
+  },
+  {
+    "name": "skillshare",
+    "status": "ok",
+    "seconds": 46
+  },
+  {
+    "name": "stripe-cli",
+    "status": "build",
+    "seconds": 4
+  },
+  {
+    "name": "tmuxinator-completion",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "tox",
+    "status": "ok",
+    "seconds": 137
+  },
+  {
+    "name": "varlock",
+    "status": "ok",
+    "seconds": 15
+  },
+  {
+    "name": "vnu",
+    "status": "ok",
+    "seconds": 10
+  },
+  {
+    "name": "weaviate",
+    "status": "ok",
+    "seconds": 217
+  },
+  {
+    "name": "webdav",
+    "status": "test",
+    "seconds": 8
+  },
+  {
+    "name": "whistle",
+    "status": "ok",
+    "seconds": 33
+  },
+  {
+    "name": "workerd",
+    "status": "build",
+    "seconds": 30
+  },
+  {
+    "name": "xbyak",
+    "status": "ok",
+    "seconds": 8
+  },
+  {
+    "name": "yaegi",
+    "status": "ok",
+    "seconds": 115
+  }
+]

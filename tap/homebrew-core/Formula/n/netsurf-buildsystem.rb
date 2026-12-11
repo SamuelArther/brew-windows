@@ -13,8 +13,10 @@ class NetsurfBuildsystem < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "a2a46446f399e5d4c1472215d1604f574a2a9be43e139987f5182cfea6376d2e"
+    sha256 cellar: :any, x86_64_windows: "3d21fd7721f67da996e1ce091ee548a004f0cfff7b94a2fe3965a97097cd0339"
   end
+
+  deny_network_access!
 
   def install
     system "make", "install", "PREFIX=#{prefix}"

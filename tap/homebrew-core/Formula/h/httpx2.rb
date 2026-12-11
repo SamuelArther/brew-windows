@@ -8,7 +8,7 @@ class Httpx2 < Formula
   license "BSD-3-Clause"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "2a38e6dc52d7a82b18a8e6dabd1d3eb33cd7d9776ec293336119f7912b243599"
+    sha256 cellar: :any, x86_64_windows: "67dd58681cb3531c038e5209a41ba3e2f747a5744e34a67ff51ec8defe02a232"
   end
 
   depends_on "python@3.15"
@@ -79,6 +79,8 @@ class Httpx2 < Formula
     url "https://files.pythonhosted.org/packages/ee/9f/c5201d42a484c061e528825fc8e2d565f5abd50a4ced6fb7d29c4ec99b2b/truststore-0.10.5.tar.gz"
     sha256 "30d36967ccaded5cbb38d602c433f53600036c79d502f4533a49b60a03bbefcd"
   end
+
+  allow_network_access! [:build, :test]
 
   def install
     virtualenv_install_with_resources

@@ -1,13 +1,13 @@
 class ArcaneCli < Formula
   desc "Command-line client for the Arcane Docker management platform"
   homepage "https://getarcane.app"
-  url "https://github.com/getarcaneapp/arcane/archive/refs/tags/v2.16.1.tar.gz"
-  sha256 "6dc7313e10acef004c9bc8e01bcb566cc4decdd4dbb26413422e922db13b5459"
+  url "https://github.com/getarcaneapp/arcane/archive/refs/tags/v3.3.0.tar.gz"
+  sha256 "5694ff895083096e582125522ce1d55a20a94c802e8abe6d669952d20a807730"
   license "BSD-3-Clause"
   head "https://github.com/getarcaneapp/arcane.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "4c104dc0bb05147c773ca4c0b827418c67fbf4b2709ea187f0f24e2296ebc039"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "91adf39bdc3ef7c05e2aac3f0c91a90c98eba53f74e89bef6058f7b931d98145"
   end
 
   depends_on "go" => :build
@@ -25,14 +25,14 @@ class ArcaneCli < Formula
 
     # Homebrew manages upgrades, so drop the self-update command
     inreplace "cli/pkg/root.go" do |s|
-      s.gsub! "\t\"github.com/getarcaneapp/arcane/cli/v2/pkg/selfupdate\"\n", ""
+      s.gsub! "\t\"getarcane.dev/cli/v3/pkg/selfupdate\"\n", ""
       s.gsub! "selfupdate.Command(), ", ""
     end
 
     cd "cli" do
       ldflags = %W[
-        -X github.com/getarcaneapp/arcane/cli/v2/internal/config.Version=#{version}
-        -X github.com/getarcaneapp/arcane/cli/v2/internal/config.Revision=#{tap.user}
+        -X getarcane.dev/cli/v3/internal/config.Version=#{version}
+        -X getarcane.dev/cli/v3/internal/config.Revision=#{tap.user}
       ]
       system "go", "build", *std_go_args(ldflags:)
     end
@@ -50,6 +50,6 @@ class ArcaneCli < Formula
     output = shell_output("#{bin}/arcane-cli --config #{config} version 2>&1")
     assert_match "authentication is not configured", output
 
-    assert_match(/^ENCRYPTION_KEY=\h{64}$/, shell_output("#{bin}/arcane-cli generate secret --format hex"))
+    assert_match(/^ARCANE_ENCRYPTION_KEY=\h{64}$/, shell_output("#{bin}/arcane-cli generate secret --format hex"))
   end
 end

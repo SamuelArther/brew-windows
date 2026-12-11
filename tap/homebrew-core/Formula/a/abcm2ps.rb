@@ -11,7 +11,7 @@ class Abcm2ps < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "29557ae6dc48ce6ea98f0465686fdb98b6f9a0c4eabdeedc7678c3c699fc4f68"
+    sha256 cellar: :any, x86_64_windows: "1561f8887414684213418e0008740e33ca293895d7db753c67768f56206f41c5"
   end
 
   depends_on "pkgconf" => :build

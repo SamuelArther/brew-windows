@@ -6,9 +6,10 @@ class MavenCompletion < Formula
   license "Apache-2.0"
   head "https://github.com/juven/maven-bash-completion.git", branch: "master"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/maven-completion-20200420"
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "c4e258bb2102b1422c89efc05c18b64c2864b3ac5fccb60d3866a9db17de705c"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "036bc9f36fa15b123913e7ab92fca2926b692b0dd13e1c61849574ece4e81f6d"
   end
 
   def install

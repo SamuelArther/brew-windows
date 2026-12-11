@@ -7,11 +7,12 @@ class Inxi < Formula
   head "https://codeberg.org/smxi/inxi.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/inxi-3.3.41-1"
-    sha256 cellar: :any, x86_64_windows: "8e662130ae749e7a7a96b28028641ee62ecc8ff66578f832528d8f70f11abdf2"
+    sha256 cellar: :any, x86_64_windows: "4d21356b8911f6ccf8bfd198da3e8e3072992b40d681da8fb8b5725e63659d2a"
   end
 
   uses_from_macos "perl"
+
+  deny_network_access!
 
   def install
     bin.install "inxi"

@@ -11,10 +11,12 @@ class Fortune < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "609616cd623f2516b8c0a023b0ecfddcef891990ab0a5c897f46260bee5b4997"
+    sha256 cellar: :any, x86_64_windows: "2e29e52a83f8482a45e962af6354065f7878f2c2fc9337516c31a878fd4141fd"
   end
 
   patch :DATA
+
+  deny_network_access!
 
   def install
     ENV.deparallelize

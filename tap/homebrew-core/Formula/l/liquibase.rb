@@ -14,10 +14,12 @@ class Liquibase < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "1d5ad735cf877b0991346defe37e9ec2246508db6f85fd82285b5248d146f51e"
+    sha256 cellar: :any, x86_64_windows: "799595011750727dc85a479554e404785b0f14a847d41a7f127cfd130c466932"
   end
 
   depends_on "openjdk"
+
+  deny_network_access!
 
   def install
     rm(Dir["*.bat"])

@@ -10,11 +10,13 @@ class Guetzli < Formula
   disable! date: "2027-01-14", because: :repo_archived
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "8d2c0b0eb996608ad6c7e9ea7f64afe199813cf81962ffc210380360c2ac6f9a"
+    sha256 cellar: :any, x86_64_windows: "39e69b6377a2ac81a9fff64e9c201013d60f91b0e9ba9506756c8e36f02c4ba7"
   end
 
   depends_on "pkgconf" => :build
   depends_on "libpng"
+
+  deny_network_access!
 
   def install
     system "make"

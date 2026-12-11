@@ -9,7 +9,7 @@ class Darker < Formula
   revision 2
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "bc74c3d088d0bd26260064c6cd33e31de17eecfe0221c8a6a15b12037e9fcc14"
+    sha256 cellar: :any, x86_64_windows: "1be05c2ad6d43ec233ad2eb4c0ac8a7752397bcf42b8c8d957e391659fa87f84"
   end
 
   depends_on "rust" => :build
@@ -66,6 +66,8 @@ class Darker < Formula
     url "https://files.pythonhosted.org/packages/f6/cc/6253133b5bb138fc3306cebfbda2c520f545d36b5be2c7255cc528bb45d6/typing_extensions-4.16.0.tar.gz"
     sha256 "dc983d19a509c94dba722ee6abd33940f7c05a89e243c47e907eb4db6f1a43e5"
   end
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

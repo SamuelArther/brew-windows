@@ -9,7 +9,7 @@ class AdrViewer < Formula
   revision 8
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "37035ed6890365a36b1a85e3752cb2af4dae091fa91e90ad689b59f36c652bdf"
+    sha256 cellar: :any, x86_64_windows: "a732b9a5fe16020d56a6088c513c14940d9dc804a37f619962669121cc4cf34d"
   end
 
   depends_on "python@3.15"

@@ -8,7 +8,7 @@ class Jsbeautifier < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "6b7c950576f76f5c3911dd81a9d38c9bea64c898047b474bc138d19e9a602652"
+    sha256 cellar: :any, x86_64_windows: "8d926fd6a88576e2288e83f40f9e041701fba88f5cf6fece73efcfc160b79cf1"
   end
 
   depends_on "python@3.15"
@@ -19,6 +19,8 @@ class Jsbeautifier < Formula
     url "https://files.pythonhosted.org/packages/88/3a/a61d9a1f319a186b05d14df17daea42fcddea63c213bcd61a929fb3a6796/editorconfig-0.17.1.tar.gz"
     sha256 "23c08b00e8e08cc3adcddb825251c497478df1dada6aefeb01e626ad37303745"
   end
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

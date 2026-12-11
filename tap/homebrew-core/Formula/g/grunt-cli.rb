@@ -6,10 +6,12 @@ class GruntCli < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "647aa56fa25116efa68f6aee99b20087ef95d8c305b701567386f9a13ba0d19c"
+    sha256 cellar: :any, x86_64_windows: "79cfdc78634d0484927fac0b91100ca693f7485b0373b292d29d19a6f6a7e204"
   end
 
   depends_on "node"
+
+  allow_network_access! [:build, :test]
 
   def install
     system "npm", "install", *std_npm_args

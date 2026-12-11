@@ -1,8 +1,8 @@
 class TmuxinatorCompletion < Formula
   desc "Shell completion for Tmuxinator"
   homepage "https://github.com/tmuxinator/tmuxinator"
-  url "https://github.com/tmuxinator/tmuxinator/archive/refs/tags/v3.4.2.tar.gz"
-  sha256 "5abf32ddd6cb22fac7991310024bc14d95820e09cb7d86c6b633210afd549f67"
+  url "https://github.com/tmuxinator/tmuxinator/archive/refs/tags/v3.4.3.tar.gz"
+  sha256 "b96f1824ac05e9f7f21cdd01415257123cf47427d1ab6d3bbdd3a3ace6b0e804"
   license "MIT"
   compatibility_version 1
   head "https://github.com/tmuxinator/tmuxinator.git", branch: "master"
@@ -12,7 +12,7 @@ class TmuxinatorCompletion < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "4bbabd8b047641419e49910eb0125f9bbbb165d3d28648d873c41a1b597caefb"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "754073168eee887e17002d6b68a6172c21d18756dec8bb72489adf5c958815b6"
   end
 
   def install

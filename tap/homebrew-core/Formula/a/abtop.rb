@@ -7,7 +7,7 @@ class Abtop < Formula
   head "https://github.com/graykode/abtop.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "1ce45811d6ee49d357d85d8829d433acf770cd986c9632274146a7dd862f122f"
+    sha256 cellar: :any, x86_64_windows: "d3af4eb53fd1bae55b6c5506d3be6bd75b7486aabed867e267bf8d2655c220b4"
   end
 
   depends_on "rust" => :build

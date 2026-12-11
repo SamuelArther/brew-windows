@@ -6,9 +6,10 @@ class Nerdfetch < Formula
   license "MIT"
   head "https://github.com/ThatOneCalculator/NerdFetch.git", branch: "main"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/nerdfetch-8.5.5"
-    sha256 cellar: :any, x86_64_windows: "f8d0f0ad190401938340afd0830768abf911513bba8d8e353a052a64d2e70da0"
+    sha256 cellar: :any, x86_64_windows: "62fd1a4ab0e07fdfeadc6640c5889c3a495152d76132741dcc1bd51475c46d14"
   end
 
   def install

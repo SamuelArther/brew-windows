@@ -5,9 +5,10 @@ class Heatshrink < Formula
   sha256 "7529a1c8ac501191ad470b166773364e66d9926aad632690c72c63a1dea7e9a6"
   license "ISC"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/heatshrink-0.4.1"
-    sha256 cellar: :any, x86_64_windows: "a044cd5abc4e0c3eebfdfc539c752c321e58f60d64047744dbc67a9b3b246e70"
+    sha256 cellar: :any, x86_64_windows: "6cdd847c3b1e83b51fc3e41dea3abdd60cce0df33c95ce33589669510ce8ceec"
   end
 
   def install

@@ -8,10 +8,12 @@ class Detox < Formula
   deprecate! date: "2026-07-28", because: :unmaintained
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "3afdd41bacdf68e43199450f21ba6bb3d93064f27f55d2b1ffadb480851de3e0"
+    sha256 cellar: :any, x86_64_windows: "799327ea9ef3834ff237753d113fdc22dfc3b55f5ebc436a663afc1bfb7dcdfe"
   end
 
   depends_on "pkgconf" => :build
+
+  deny_network_access!
 
   def install
     system "./configure", "--mandir=#{man}", *std_configure_args

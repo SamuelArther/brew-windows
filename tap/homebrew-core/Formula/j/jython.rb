@@ -11,10 +11,12 @@ class Jython < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "b74f1d2694c3df20250f698bf79b6b9e78bb050a726e8330ea90faba0ea9e28d"
+    sha256 cellar: :any, x86_64_windows: "5e3827af18ac40e1f0bd3196aedbd866e1b575562300c1c3fd7191e9396b2b47"
   end
 
   depends_on "openjdk"
+
+  deny_network_access!
 
   def install
     system "java", "-jar", cached_download, "-s", "-d", libexec

@@ -8,10 +8,12 @@ class Djhtml < Formula
   license "GPL-3.0-or-later"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "b01c41b219d28c4a3018789eef32861822506bb927dd546124e693f9355b4222"
+    sha256 cellar: :any, x86_64_windows: "bde911e75f0ed1123a8fe17691249524ae4449c694705e534ac63d28f3f860f6"
   end
 
   depends_on "python@3.15"
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

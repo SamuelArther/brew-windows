@@ -6,10 +6,12 @@ class ImmichCli < Formula
   license "AGPL-3.0-only"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "f819e833b007b76012decbd660b534764be2c1e0708437a1bc3dfb4f5f21ae70"
+    sha256 cellar: :any, x86_64_windows: "3c0fa686ecb78bd80d0be641631c467fc2c09a4f88c321e890ec852da4dd3608"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

@@ -7,11 +7,12 @@ class Gist < Formula
   head "https://github.com/defunkt/gist.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/gist-6.1.0"
-    sha256 cellar: :any, x86_64_windows: "96393c0c745da1050ebb4654c2677de7c796935b63c7e35c0d3ed8982be32380"
+    sha256 cellar: :any, x86_64_windows: "e1cae53fe4f7a6277c5f5ecba4d0e4c3d713cef1c040f958cf4d97ca1f950aa6"
   end
 
   uses_from_macos "ruby"
+
+  deny_network_access!
 
   def install
     system "rake", "install", "prefix=#{prefix}"

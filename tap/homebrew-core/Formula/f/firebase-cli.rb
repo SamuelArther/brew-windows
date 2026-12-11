@@ -6,10 +6,12 @@ class FirebaseCli < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "85310e51561ef1547acdfba5fa7bfc483a88ea653467298f9fe51358b8692091"
+    sha256 cellar: :any, x86_64_windows: "e982c76cd2de568fd77b18476ab5718e2a93f70339f0176e753a1a4045da8403"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

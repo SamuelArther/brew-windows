@@ -6,13 +6,15 @@ class Dasht < Formula
   license "ISC"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "91d069793ef570c3f2b6c4e659efcefbf9aa06e0288aaec2c126955922ae1085"
+    sha256 cellar: :any, x86_64_windows: "99e1069cec71cc86f3bb0704a496dbd5f2a4e2b1f59a792a30232bae4e6b6a94"
   end
 
   depends_on "socat"
   depends_on "sqlite"
   depends_on "w3m"
   depends_on "wget"
+
+  allow_network_access! :test
 
   def install
     bin.install Dir["bin/*"]

@@ -6,10 +6,12 @@ class Jpdfbookmarks < Formula
   license "GPL-3.0-or-later"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "a1e88964714c27b421397eb4a1a27023a7048f85369cadf47cd206023316199e"
+    sha256 cellar: :any, x86_64_windows: "aee8cad7369b14118f16de633500336807fbbfc164f53fc5a6b9f0b07411c52a"
   end
 
   depends_on "openjdk"
+
+  deny_network_access!
 
   def install
     libexec.install Dir["jpdfbookmarks.jar", "lib"]

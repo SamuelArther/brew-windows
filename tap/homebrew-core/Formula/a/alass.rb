@@ -6,7 +6,7 @@ class Alass < Formula
   license "GPL-3.0-or-later"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "a597c2289083ea70a8f038c93252de748b774b336e76a7d59ca29375c60b7bd6"
+    sha256 cellar: :any, x86_64_windows: "b4b6b66bd0a76080216600ee53375fcb0bc2e61cd281ce5a8ef66cfafb744906"
   end
 
   depends_on "rust" => :build

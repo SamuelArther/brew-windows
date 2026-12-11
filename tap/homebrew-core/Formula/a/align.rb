@@ -11,7 +11,7 @@ class Align < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "37a934b09ec1677ed428700ca9e3e6b8c47cd0a6cc0a9be6f976441abcb1954f"
+    sha256 cellar: :any, x86_64_windows: "e30e3d647752107a90e8b52eed9e9a550f97f25b67bdc13e89dfadf74357ecad"
   end
 
   conflicts_with "speech-tools", because: "both install `align` binaries"

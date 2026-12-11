@@ -11,9 +11,10 @@ class Midicsv < Formula
   end
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/midicsv-1.1"
-    sha256 cellar: :any, x86_64_windows: "124524a74ba13369315af293cbb9b0e98c1cb9bfdcf461b40115322636a897f4"
+    sha256 cellar: :any, x86_64_windows: "27977dad4f0cbb2c5012a729744af4a3aa83aee8d48913551a7dd5d83cc433d5"
   end
+
+  deny_network_access!
 
   def install
     system "make"

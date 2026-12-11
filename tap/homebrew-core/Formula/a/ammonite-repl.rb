@@ -15,7 +15,7 @@ class AmmoniteRepl < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "33d52ba05b80fed5c265366c6cc106fa43d307dcc6720c492d0b0bd1eeca7858"
+    sha256 cellar: :any, x86_64_windows: "618e4b1d09379f71de5940ebe2b9674664e7c81b52328868f174c6b4ae411ce0"
   end
 
   deprecate! date: "2026-07-17", because: :deprecated_upstream, replacement_formula: "scala-cli"

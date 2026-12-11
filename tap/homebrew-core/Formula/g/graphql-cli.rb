@@ -14,10 +14,12 @@ class GraphqlCli < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "466382f54078c4f008127a264aa40954e503188b5d4a7fffbaf637b2ea98d44e"
+    sha256 cellar: :any, x86_64_windows: "33c9a0b4c5e0ee609d5718dfcb6c7b753f09dfd44d2c1c883b4aef6ec8a449cc"
   end
 
   depends_on "node"
+
+  allow_network_access! [:build, :test]
 
   def install
     system "npm", "install", *std_npm_args

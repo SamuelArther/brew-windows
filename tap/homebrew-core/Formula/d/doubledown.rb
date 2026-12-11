@@ -6,9 +6,10 @@ class Doubledown < Formula
   license "BSD-2-Clause"
   head "https://github.com/devstructure/doubledown.git", branch: "master"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/doubledown-0.0.2"
-    sha256 cellar: :any, x86_64_windows: "ecd18865ec645f8955844d14504e18b4835d8e3a3390373369e752ee14c51c3e"
+    sha256 cellar: :any, x86_64_windows: "d6e6ac52160604e74f3801becc6e3b6ce0ffc8299a80bec0a418f2cf5075fa26"
   end
 
   def install

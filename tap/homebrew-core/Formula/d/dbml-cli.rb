@@ -6,10 +6,12 @@ class DbmlCli < Formula
   license "Apache-2.0"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "38cb5b61669c48f64ba3a490285e023b4aa09aca5a05548662060e3c29b0847d"
+    sha256 cellar: :any, x86_64_windows: "f234e75d8d964501884b1bf70f31ff51457e993924f6905b00190458d520cf4a"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

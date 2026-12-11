@@ -6,10 +6,12 @@ class Gnhf < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "61d4de2a2e1b3bfa621e7174f21d52b4c724844d381fc78b28a88abf88adce05"
+    sha256 cellar: :any, x86_64_windows: "0351fbdc0ea683f79d9446b9e908a16954b3059be7fd9e701a40620a1244c3ba"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

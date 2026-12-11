@@ -5,9 +5,10 @@ class Hostdb < Formula
   sha256 "beea7cfcdc384eb40d0bc8b3ad2eb094ee81ca75e8eef7c07ea4a47e9f0da350"
   license "GPL-2.0-or-later"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/hostdb-1.004"
-    sha256 cellar: :any, x86_64_windows: "bda4199a9c65c4efb693394a5c7a2e6d4a2895593ac13ab80e8aa96caf92e81d"
+    sha256 cellar: :any, x86_64_windows: "d794695bc8744302b5e04622c4465fd4924c600a0777c3762bcfe6f9b691cb5c"
   end
 
   def install

@@ -6,10 +6,12 @@ class Jbake < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "6e1079042779590848e9b9288d3748fb20e2256d75a9f4261ed68e5b5d076bc0"
+    sha256 cellar: :any, x86_64_windows: "f3c81f6ddeadc98b2b868770fd52f2f5b386ea3c248e39b46d05f1cf2b6f3c5e"
   end
 
   depends_on "openjdk"
+
+  deny_network_access!
 
   def install
     rm(Dir["bin/*.bat"])

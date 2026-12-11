@@ -8,7 +8,7 @@ class Mpremote < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "dcf0a73b4cb1c599ac4c0a1566505b12b594d09f06466826d8c427472de46846"
+    sha256 cellar: :any, x86_64_windows: "9cab24fc8b5327c36a1607ad5cf3f29c51285893da847c7e1c63392ec2f4cdde"
   end
 
   depends_on "python@3.15"
@@ -22,6 +22,8 @@ class Mpremote < Formula
     url "https://files.pythonhosted.org/packages/1e/7d/ae3f0a63f41e4d2f6cb66a5b57197850f919f59e558159a4dd3a818f5082/pyserial-3.5.tar.gz"
     sha256 "3c77e014170dfffbd816e6ffc205e9842efb10be9f58ec16d3e8675b4925cddb"
   end
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

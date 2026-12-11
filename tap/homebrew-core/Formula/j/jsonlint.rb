@@ -6,10 +6,12 @@ class Jsonlint < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "b8cf88f5d4461481ec83ad770d0dd3eeca8985f09e39dbbb1ef46e5e728cc0ac"
+    sha256 cellar: :any, x86_64_windows: "43712119736207241ee29c8cccacfc81254c0ed86b3509ec47aa6f1e47ce1f37"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

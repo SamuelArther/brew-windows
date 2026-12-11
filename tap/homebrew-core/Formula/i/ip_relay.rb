@@ -11,9 +11,10 @@ class IpRelay < Formula
   end
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/ip_relay-0.71"
-    sha256 cellar: :any, x86_64_windows: "de93c0ba73f85aa88ccbb18b0ede75974c719ae77a8028a036bc86a5b0f32d84"
+    sha256 cellar: :any, x86_64_windows: "3905e9ee2eeeaed3cbee64185f5613c2f44ebdb419ca262dd8bb60c3e66058eb"
   end
+
+  deny_network_access!
 
   def install
     bin.install "ip_relay.pl" => "ip_relay"

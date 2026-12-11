@@ -11,10 +11,12 @@ class Jflex < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "d06c78906295b2bfb91e8b42f67975b91dfc410a6114c2e714611299edb8c919"
+    sha256 cellar: :any, x86_64_windows: "4c2d1d51cca0edb0c22a3cb41f8d7d38b4fb3a8ef351ab75855b74347da69624"
   end
 
   depends_on "openjdk"
+
+  deny_network_access!
 
   def install
     pkgshare.install "examples"

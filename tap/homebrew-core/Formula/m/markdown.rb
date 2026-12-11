@@ -11,12 +11,13 @@ class Markdown < Formula
   end
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/markdown-1.0.1"
-    sha256 cellar: :any, x86_64_windows: "3f18717c3a3f74ac3d975083a30adcfdcffa5839076845a13d26977f5ba6ec3d"
+    sha256 cellar: :any, x86_64_windows: "5bc90aa33f52b35c3725f6d049c745753d90884241d19b20c78cbf8ef0ff6749"
   end
 
   conflicts_with "discount", because: "both install `markdown` binaries"
   conflicts_with "multimarkdown", because: "both install `markdown` binaries"
+
+  deny_network_access!
 
   def install
     bin.install "Markdown.pl" => "markdown"

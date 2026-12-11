@@ -8,7 +8,7 @@ class LizardAnalyzer < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "2f4e0e6c0e848d01d763dddc2e1bce17a05deb2b7323f80527a5a42758184033"
+    sha256 cellar: :any, x86_64_windows: "fcbf1b95a58ebe24c49bdae34917f9e8a32a093e55f69b8b4f4d3bf140bd771b"
   end
 
   depends_on "python@3.15"
@@ -36,6 +36,8 @@ class LizardAnalyzer < Formula
     url "https://files.pythonhosted.org/packages/49/2e/ced460408999b33da6b31b0021b0f37d329e202d4169aeb164493778f25b/pygments-2.21.0.tar.gz"
     sha256 "610ca751c9bc2492b38eb9a38a7fbc93edbbb2d7182edaf34e66ae493dee5c8c"
   end
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

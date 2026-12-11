@@ -6,10 +6,12 @@ class Jslint4java < Formula
   license "BSD-2-Clause"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "5b00c52007f012531243600f08b12ad1c6e28a0ccdc5b3bc5e093e6d566b8112"
+    sha256 cellar: :any, x86_64_windows: "66aa42a8b65058f02a553fa2b4d1adcbd421ea81f9edba1d29e5bce2a4773848"
   end
 
   depends_on "openjdk"
+
+  deny_network_access!
 
   def install
     doc.install Dir["docs/*"]

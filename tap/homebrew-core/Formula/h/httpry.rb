@@ -7,11 +7,12 @@ class Httpry < Formula
   head "https://github.com/jbittel/httpry.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/httpry-0.1.8"
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "b3547f3e910d1df50f143f80bc7034b9e2fb530517dc20a5054e7cef38094635"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "a934866d5f31ece73f27ca0a0aa89b02795f697dc3b39932cd69df0452041822"
   end
 
   uses_from_macos "libpcap"
+
+  deny_network_access!
 
   def install
     system "make"

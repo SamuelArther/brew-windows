@@ -10,10 +10,12 @@ class FernApi < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "780e08317090a96b5b96524096d35e0ab15a243dc9f4582c5302fdaf50b96864"
+    sha256 cellar: :any, x86_64_windows: "8d541483dabe192e54c8848d61382f3a0850eb66dca764abe1b5d8463f34bae6"
   end
 
   depends_on "node"
+
+  allow_network_access! [:build, :test]
 
   def install
     # Supress self update notifications

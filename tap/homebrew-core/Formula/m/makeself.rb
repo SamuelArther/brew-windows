@@ -6,8 +6,10 @@ class Makeself < Formula
   license "GPL-2.0-or-later"
   head "https://github.com/megastep/makeself.git", branch: "master"
 
+  deny_network_access!
+
   bottle do
-    sha256 cellar: :any, x86_64_windows: "c53f9c83ea0b8e0c30f9ce6825807cc6dff6eab5f0af36e353af7413032cf2c3"
+    sha256 cellar: :any, x86_64_windows: "9726e74a69d29b9afdd4fe515f019bafbfd18b169254a295a3e5c156b577856f"
   end
 
   def install

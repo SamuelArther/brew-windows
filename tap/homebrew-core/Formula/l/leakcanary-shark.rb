@@ -6,7 +6,7 @@ class LeakcanaryShark < Formula
   license "Apache-2.0"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "9c1cb1cea5989f8c94790e50f7015fae2e82b117ff011cdc6cbd8d7bb15483f1"
+    sha256 cellar: :any, x86_64_windows: "1a930a40fccea39b2877881342a0bdafb27ea5cd91f3d72040f2d7c06ea71a28"
   end
 
   depends_on "openjdk"
@@ -15,6 +15,8 @@ class LeakcanaryShark < Formula
     url "https://github.com/square/leakcanary/raw/v2.6/shark-android/src/test/resources/leak_asynctask_m.hprof"
     sha256 "7575158108b701e0f7233bc208decc243e173c75357bf0be9231a1dcb5b212ab"
   end
+
+  deny_network_access!
 
   def install
     # Remove Windows scripts

@@ -12,9 +12,10 @@ class GemCompletion < Formula
   end
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/gem-completion-1.0.3"
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "a1884e2b59d27aba19420ff7da6b3bc55a3808cc5b19981fa8e3c80c7d7550c7"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "fd12b1c801b564aae52c718e69e3703b1c12b7ebba6178626491713cb17d5b4d"
   end
+
+  deny_network_access!
 
   def install
     bash_completion.install "completion-gem" => "gem"

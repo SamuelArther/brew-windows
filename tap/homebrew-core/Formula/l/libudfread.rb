@@ -12,11 +12,13 @@ class Libudfread < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "13c7773c9f869a830a0b4baf9177d1b2eb7583dfc39ea2f3929a4413bf27edc8"
+    sha256 cellar: :any, x86_64_windows: "623b4d6ab2133e104e937e36d5650bf3e5fec48f751cc22bf014241cd62a6ba9"
   end
 
   depends_on "meson" => :build
   depends_on "ninja" => :build
+
+  deny_network_access!
 
   def install
     system "meson", "setup", "build", *std_meson_args

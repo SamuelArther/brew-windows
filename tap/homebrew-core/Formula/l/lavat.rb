@@ -6,8 +6,10 @@ class Lavat < Formula
   license "MIT"
   head "https://github.com/AngelJumbo/lavat.git", branch: "main"
 
+  deny_network_access!
+
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "ae90939170fdc597fe362c76f8f22f1bdcde7877a0bc871a00dc5772b7a3e7a7"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "30a0956f0bc3e76379b486a857e47c869e3c465adddc14e5b560bbe72548b100"
   end
 
   def install

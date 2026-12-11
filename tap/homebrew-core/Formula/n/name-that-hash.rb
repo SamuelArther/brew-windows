@@ -10,7 +10,7 @@ class NameThatHash < Formula
   head "https://github.com/bee-san/Name-That-Hash.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "7eeea9fc7fbcb059c3c353e6bc37b32709270b2335501bbd1178b093f9372b06"
+    sha256 cellar: :any, x86_64_windows: "47684166e2c0404b0be34a74ef8700b03103a25f6b9c57648cefcfd88fb3c461"
   end
 
   depends_on "python@3.15"
@@ -39,6 +39,8 @@ class NameThatHash < Formula
     url "https://files.pythonhosted.org/packages/c0/8f/0722ca900cc807c13a6a0c696dacf35430f72e0ec571c4275d2371fca3e9/rich-15.0.0.tar.gz"
     sha256 "edd07a4824c6b40189fb7ac9bc4c52536e9780fbbfbddf6f1e2502c31b068c36"
   end
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

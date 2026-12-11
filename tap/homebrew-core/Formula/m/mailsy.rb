@@ -6,10 +6,12 @@ class Mailsy < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "0b8bae04d2db6891f61187a4607563fe3e05d37e641a95a61b78e8b97a833482"
+    sha256 cellar: :any, x86_64_windows: "202bfac1ec2c2440b9227ad478675eba3d20de7c90e83cf6cc6d12af4376433c"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

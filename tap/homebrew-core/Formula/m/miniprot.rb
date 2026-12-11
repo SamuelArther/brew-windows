@@ -6,13 +6,14 @@ class Miniprot < Formula
   license "MIT"
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/miniprot-0.18"
-    sha256 cellar: :any, x86_64_windows: "eb9a5812b41682e173fcbd23fc1e11be69062737c9122a8b5770297390facc21"
+    sha256 cellar: :any, x86_64_windows: "04c044426f7eb356eacdefa67e2f4223cb6ac56749e5b42c2e69a73fa6af9d66"
   end
 
   on_linux do
     depends_on "zlib-ng-compat"
   end
+
+  deny_network_access!
 
   def install
     system "make"

@@ -14,9 +14,10 @@ class Ltl2ba < Formula
   end
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/ltl2ba-1.3"
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "8ae5ce211d9cb142835b5457a7c42522b2fadda7cd1d49c5cf883690338e28c2"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "9c93b461ea0011a0c4ef2f5303ced3d159697fb0078d8d127a4c7b3a88bc1daa"
   end
+
+  deny_network_access!
 
   def install
     system "make"

@@ -6,10 +6,12 @@ class Latexdiff < Formula
   license "GPL-3.0-or-later"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "7f0f9970504193671a0a3a61c6008f89de15aab33c4f5c6fb424ac52c0668e60"
+    sha256 cellar: :any, x86_64_windows: "113660c215f004f5a8a8560e88232261cedf942868b09a1e257aa08f38b393ab"
   end
 
   uses_from_macos "perl"
+
+  deny_network_access!
 
   def install
     bin.install %w[latexdiff-fast latexdiff-so latexdiff-vc latexrevise]

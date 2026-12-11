@@ -1,12 +1,12 @@
 class Rollup < Formula
   desc "Next-generation ES module bundler"
   homepage "https://rollupjs.org/"
-  url "https://registry.npmjs.org/rollup/-/rollup-4.70.0.tgz"
-  sha256 "2e7c4db498e6c24eba92dc179951bd7a5ba8512474d78241ef35debca546345c"
+  url "https://registry.npmjs.org/rollup/-/rollup-4.70.1.tgz"
+  sha256 "08a4b34f10ce7668d23aef7fa7c01859025eb3eb10de5711bc9a7db57b813d5d"
   license all_of: ["ISC", "MIT"]
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "ac30d8b8a310d5775a997faac109de026ce4fe5ac2a564121cad6565bc195baf"
+    sha256 cellar: :any, x86_64_windows: "476a99542d8e5fdc5f32a7d14ab5c53baee8fbdb22d3214e0855dffea616d8c0"
   end
 
   depends_on "node"

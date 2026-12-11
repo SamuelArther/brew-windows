@@ -6,10 +6,12 @@ class McpServerChart < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "3ae13ad9f915ec480265e792d28345e1e6cc30cae73463e056250a78abc6e64a"
+    sha256 cellar: :any, x86_64_windows: "e40c752552b3073f0f87f0d47cf064f0e06812b348b507b87a274e246fc20763"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

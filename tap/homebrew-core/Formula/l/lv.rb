@@ -9,7 +9,7 @@ class Lv < Formula
   head "https://salsa.debian.org/debian/lv.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "40f0db241cf7098bfafcbe77a1a83292465648221b09d5a764895ccea866af1f"
+    sha256 cellar: :any, x86_64_windows: "f48147c38fad959d6379583182821126c911da96b499c180e58add34d0d0b39b"
   end
 
   uses_from_macos "ncurses"
@@ -17,6 +17,8 @@ class Lv < Formula
   on_linux do
     depends_on "gzip"
   end
+
+  deny_network_access!
 
   def install
     File.read("debian/patches/series").each_line do |line|

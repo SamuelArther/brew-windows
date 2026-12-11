@@ -7,7 +7,7 @@ class IosSim < Formula
   # Windows-native rewrite (brew-windows' wintools) of a macOS/Linux-only formula.
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "90ed80c9b33774a9a027916fc901d341f3bf7bb054156db359a758d2c4e97a20"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "c4c20697736b016a88a44627750e4422f5032674f8a51a84341af408e834ff9c"
   end
 
   def install

@@ -6,10 +6,12 @@ class Devcontainer < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "309e0ccaf2f2953c1a59b95722baaea754913843a05a5fc00af2d95a5b28a3e1"
+    sha256 cellar: :any, x86_64_windows: "bddd0236e7c09c372d004bf7c893a557d6479e105170053aabebf38536242485"
   end
 
   depends_on "node"
+
+  deny_network_access!
 
   def install
     system "npm", "install", *std_npm_args

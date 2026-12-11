@@ -7,10 +7,12 @@ class GenerateJsonSchema < Formula
   head "https://github.com/Nijikokun/generate-schema.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "b530228944a4d4cd5bad1567d57bc11d893e701225b8671ecc6108e061b20b20"
+    sha256 cellar: :any, x86_64_windows: "c2e3a72e93e65a3df94979624e21c68ca5dc6849879dd987a1115e3cf45ff43c"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

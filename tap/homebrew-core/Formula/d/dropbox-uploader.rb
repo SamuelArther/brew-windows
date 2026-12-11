@@ -5,8 +5,10 @@ class DropboxUploader < Formula
   sha256 "8c9be8bd38fb3b0f0b4d1a863132ad38c8299ac62ecfbd1e818addf32b48d84c"
   license "GPL-3.0-or-later"
 
+  deny_network_access!
+
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "3dae06f26d99d1c52e132e852f19b64c074029fb3d02876c31e397ff0c84011b"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "69b443f9ca218a92f24ecc0791f7154bcad7a31a968a84d612da9c4352811fbd"
   end
 
   def install

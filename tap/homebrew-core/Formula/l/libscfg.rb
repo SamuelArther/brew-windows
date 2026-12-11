@@ -7,12 +7,13 @@ class Libscfg < Formula
   head "https://codeberg.org/emersion/libscfg.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/libscfg-0.2.0"
-    sha256 cellar: :any, x86_64_windows: "2f35c67a7c27cf7c909ed78e4a8111512a8759e64488c0698eaa6950be9bc4ea"
+    sha256 cellar: :any, x86_64_windows: "a87f9bab3df799edb66a666dc133ca965fc99752a4adac25ec5fddea60af40d6"
   end
 
   depends_on "meson" => :build
   depends_on "ninja" => :build
+
+  deny_network_access!
 
   def install
     system "meson", "setup", "build", *std_meson_args

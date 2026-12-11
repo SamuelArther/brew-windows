@@ -8,7 +8,7 @@ class Admesh < Formula
   deny_network_access!
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "8c4be88c4e0fc190fe66fffc622275c49beb0b781ce12be3e20252a428ce5b7c"
+    sha256 cellar: :any, x86_64_windows: "6f67ece58ef601f3da5546b550bfed6b25c6911238e8c0ddcacf200300b3ba71"
   end
 
   def install

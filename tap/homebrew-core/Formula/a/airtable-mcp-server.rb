@@ -6,7 +6,7 @@ class AirtableMcpServer < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "239454734d86fd40f9a28dfad9932234e73280d1904aa27a915eaf776dec6b9d"
+    sha256 cellar: :any, x86_64_windows: "8a94f4f1cec845e2153fb2a1d014b7930ae316af09352d477358e1ec3f01836b"
   end
 
   depends_on "node"

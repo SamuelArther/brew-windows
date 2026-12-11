@@ -6,10 +6,12 @@ class NotionMcpServer < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "a6127675fc8bbc1f7d23d97ab57754ad9a4c101b20383eb663cf842bcf240a22"
+    sha256 cellar: :any, x86_64_windows: "469981c5b89c6977e41c018accba6afd420d940dbf8fee012ac47e4601668e31"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

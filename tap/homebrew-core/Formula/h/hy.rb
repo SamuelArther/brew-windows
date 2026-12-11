@@ -8,7 +8,7 @@ class Hy < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "f540e35509a0a68440f6e844b898b7ea7a2925ffcfb44195f574b696d201a865"
+    sha256 cellar: :any, x86_64_windows: "4601e43ba66825507052a323833e5a2b5ce5ca86457e830ef5c53d84a672b43a"
   end
 
   depends_on "python@3.15"
@@ -17,6 +17,8 @@ class Hy < Formula
     url "https://files.pythonhosted.org/packages/93/44/a21dfd9c45ad6909257e5186378a4fedaf41406824ce1ec06bc2a6c168e7/funcparserlib-1.0.1.tar.gz"
     sha256 "a2c4a0d7942f7a0e7635c369d921066c8d4cae7f8b5bf7914466bec3c69837f4"
   end
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

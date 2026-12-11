@@ -9,12 +9,14 @@ class Libxdiff < Formula
   disable! date: "2027-01-05", because: "is not available via HTTPS"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "990ccf18a2602a73b888b8fc59526e4b485fd97bec1c0853f54c8e0593100be3"
+    sha256 cellar: :any, x86_64_windows: "f6d8a06daa501b8877b0cab58e97b332d25caf6b40e0992f67db69139977d72c"
   end
 
   depends_on "autoconf" => :build
   depends_on "automake" => :build
   depends_on "libtool" => :build
+
+  deny_network_access!
 
   def install
     system "autoreconf", "--force", "--verbose", "--install"

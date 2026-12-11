@@ -10,7 +10,7 @@ class Doc8 < Formula
   head "https://github.com/PyCQA/doc8.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "da070df5b1442ffddc7b160ff5f7f28166607a6b201e69fdbcc4aac6108ccaa4"
+    sha256 cellar: :any, x86_64_windows: "c59ad4c553c8e48935d00fcf94e53471ed9c5b5e281f63ab48824fc0337ead99"
   end
 
   depends_on "python@3.15"
@@ -34,6 +34,8 @@ class Doc8 < Formula
     url "https://files.pythonhosted.org/packages/db/a1/3b8ed9c1fc3aa6eebb57732d924ddaa0500ecc3b638d0454816320994383/stevedore-5.9.1.tar.gz"
     sha256 "e97a2667923efda926e8713fde6a73616df68210a3cbc6f02b48967b676fd8bf"
   end
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

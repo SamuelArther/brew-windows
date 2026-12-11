@@ -6,10 +6,12 @@ class DockerfileLanguageServer < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "2f3aa20e312e097fae14a8ac51392dbafbbe274aeffd280ba322f273f905ad98"
+    sha256 cellar: :any, x86_64_windows: "04b380891b3b4946ab86ba7b122fa74c3b9ddceb89f0cd80a1d21cbd2aa1ebb3"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

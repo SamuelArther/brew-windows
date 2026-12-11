@@ -1,15 +1,17 @@
 class Defuddle < Formula
   desc "Extract article content and metadata from web pages"
   homepage "https://defuddle.md"
-  url "https://registry.npmjs.org/defuddle/-/defuddle-0.19.12.tgz"
-  sha256 "e01117c2be46f439cbed00e127dd1003b640a102f4a50e3215001180bcb4bbba"
+  url "https://registry.npmjs.org/defuddle/-/defuddle-0.19.13.tgz"
+  sha256 "888a10efc0ce489732036f5cb4fb4f53da39442495632753361c972c3ac2f54e"
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "df0bd633ed1243a8e6ad4cfbc58e20b5fe723398db051a63b134c831bdb805eb"
+    sha256 cellar: :any, x86_64_windows: "1a40161297bb1e2285bddcd2ddbb65b4985e8f0c9c685d86fed29f6359bd0c8f"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

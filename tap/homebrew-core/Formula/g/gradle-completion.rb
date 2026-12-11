@@ -7,9 +7,10 @@ class GradleCompletion < Formula
   compatibility_version 1
   head "https://github.com/gradle/gradle-completion.git", branch: "master"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/gradle-completion-9.8.0"
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "63a5be104a5f18111d7c1051b5fe5b563f75e59b691edff50adccce00e120815"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "a3c8deed8839d38c10b85d2fcd8bb667f6d07402cf264aaf87d425e1cb751596"
   end
 
   def install

@@ -8,10 +8,12 @@ class Ddgr < Formula
   license "GPL-3.0-or-later"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "d19379e2338f274ac913ee8e3d85d7aa0fcb14cd52b13762efb6e3856596f573"
+    sha256 cellar: :any, x86_64_windows: "c5cf56583e19617836121be8b9e0ef73a688406fa31a791e79ca5b67732b3d78"
   end
 
   uses_from_macos "python"
+
+  deny_network_access!
 
   def install
     rewrite_shebang detected_python_shebang(use_python_from_path: true), "ddgr"

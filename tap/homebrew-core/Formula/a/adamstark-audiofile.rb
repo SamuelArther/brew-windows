@@ -9,7 +9,7 @@ class AdamstarkAudiofile < Formula
   deny_network_access!
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "fdfa0af32c70357147416b39904765d8bcd9a6ab3432f7b3e9e9956910cf79bc"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "6e00e136c09e7215ceecd341220ee407e0261d9ebcea9adb9f2b635eab9e6964"
   end
 
   def install

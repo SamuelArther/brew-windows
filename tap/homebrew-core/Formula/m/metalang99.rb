@@ -7,8 +7,10 @@ class Metalang99 < Formula
   compatibility_version 1
   head "https://github.com/Hirrolot/metalang99.git", branch: "master"
 
+  deny_network_access!
+
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "27645a69800925e55bced9ea3894c581e99eeaa7cc2ffceada71e256390cf7fb"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "6473e0910d5cbc7720f0334362eb99ff87870b1a4887794bd67e450f82f3bbc5"
   end
 
   def install

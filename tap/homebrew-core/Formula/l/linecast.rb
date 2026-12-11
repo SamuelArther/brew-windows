@@ -8,10 +8,12 @@ class Linecast < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "d41787f6a929d183934c363dfed73d16a4efa3096c3f08deeb4992934a7b98c2"
+    sha256 cellar: :any, x86_64_windows: "6c28192d5176e38ce86023de4955cd89cd407742d58e5099a1762c2da38908e0"
   end
 
   depends_on "python@3.15"
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

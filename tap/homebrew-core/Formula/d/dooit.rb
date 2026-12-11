@@ -10,7 +10,7 @@ class Dooit < Formula
   head "https://github.com/dooit-org/dooit.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "16ffdad8306100c3bcaa462ac413c4c0eed1a65159df184df7247a0bb5810d07"
+    sha256 cellar: :any, x86_64_windows: "bd3609f52e057dbaaf9a5dc80ffa919a6ce4c09cade1636028de41089a7fdafa"
   end
 
   depends_on "cmake" => :build
@@ -96,6 +96,8 @@ class Dooit < Formula
     url "https://files.pythonhosted.org/packages/81/5b/879b2f932adfa7a053c360d50bc896c977fa6426109185f7c12ebdd0cb9d/tzlocal-5.4.4.tar.gz"
     sha256 "8dbb8660838688a7b6ba4fed31d18dedf842afb4d47ca050d6d891c2c15f3be4"
   end
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

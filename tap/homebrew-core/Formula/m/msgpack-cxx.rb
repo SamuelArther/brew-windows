@@ -13,11 +13,13 @@ class MsgpackCxx < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "35c6d685a8724c49c0c611f0eb8965b0d075480517e471d5c855069d0a09eb00"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "7685e64fd3fafe1cc23b8d52ddcc5ca4393a667ec88a052237f5828cd073a61e"
   end
 
   depends_on "cmake" => :build
   depends_on "boost" => :no_linkage
+
+  deny_network_access!
 
   def install
     system "cmake", "-S", ".", "-B", "build", *std_cmake_args

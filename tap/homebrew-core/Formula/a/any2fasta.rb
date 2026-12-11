@@ -7,7 +7,7 @@ class Any2fasta < Formula
   compatibility_version 1
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "daa8d4238da332de1d1d6a270745bdb8a45f1b11710a6e26c0053c9231f0c2c9"
+    sha256 cellar: :any, x86_64_windows: "bd51f14cd2c6d2e57995ae276277578f08c47e3ce1dc95eaec7194c0e8a4547a"
   end
 
   uses_from_macos "perl"

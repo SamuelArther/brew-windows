@@ -6,10 +6,12 @@ class IkeaAvailabilityChecker < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "85af60bec92b410c83ed912311026602950756ea09639a0a1a19ad659b183eaa"
+    sha256 cellar: :any, x86_64_windows: "ea5ae2c35ba454f2cd1fae306d2f35785e52e1b463886a376c78ea176810089a"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

@@ -6,10 +6,12 @@ class Ncc < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "b1220c6f98d1141b8b893e288774c5bd2442d0f0ac9373bdf6626b94677839ea"
+    sha256 cellar: :any, x86_64_windows: "1d2c505992d01050c1649b58885ec122b5d57538eb83d9d3b3cdf01f82db1734"
   end
 
   depends_on "node"
+
+  deny_network_access!
 
   def install
     system "npm", "install", *std_npm_args

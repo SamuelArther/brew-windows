@@ -6,10 +6,12 @@ class Gtop < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "8e18bae8fc86e21f879bf49375f24ead1495198439e65d5d0dfc0a531fae0ee9"
+    sha256 cellar: :any, x86_64_windows: "ff19cbee43b1dbf86712c8c577b563ac3f1c33ae7125cf06a9d2ea952f5ac15a"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

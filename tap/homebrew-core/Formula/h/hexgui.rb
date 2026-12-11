@@ -7,11 +7,13 @@ class Hexgui < Formula
   head "https://github.com/apetresc/hexgui.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "4b765752f45fe4b6262854ca210d5abb056cd40b0c3049235bf552a237b557df"
+    sha256 cellar: :any, x86_64_windows: "0d027f9125a00d350fa1389be605b7d4980904e52390ce2d1e2e2421e147a76c"
   end
 
   depends_on "ant" => :build
   depends_on "openjdk"
+
+  deny_network_access!
 
   def install
     system "ant"

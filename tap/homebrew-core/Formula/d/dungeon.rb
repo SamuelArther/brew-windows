@@ -7,10 +7,12 @@ class Dungeon < Formula
   revision 3
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "288c5489a1bb86cbdc9cb05de8c34c50870e0304311c1e99da3bba24c8c858d8"
+    sha256 cellar: :any, x86_64_windows: "886ec76b1c1f93c27e7c14f7f3bf5302e524bc1304cab2823c942512130d31b5"
   end
 
   depends_on "gcc" # for gfortran
+
+  deny_network_access!
 
   def install
     chdir "src" do

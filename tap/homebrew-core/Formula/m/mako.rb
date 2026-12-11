@@ -6,10 +6,12 @@ class Mako < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "24f84529710298697ce335e01520f1230e6ef88f98b40cb06e9fc3f5c80ff7a7"
+    sha256 cellar: :any, x86_64_windows: "95547c521c77b86c2439bd4f087e8e90d552d571a71fc5bd220e1e362b084301"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

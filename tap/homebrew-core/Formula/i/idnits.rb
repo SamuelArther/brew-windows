@@ -13,7 +13,7 @@ class Idnits < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "446cb8983e2f65258592df401ac15a3dbcfa1c98a1648c8dd1aa61cd8fc588fe"
+    sha256 cellar: :any, x86_64_windows: "4f685d0e2149b47f4cad49c5cd6c3bf2e5a2df1918bf09e9d15ff905bc674eaa"
   end
 
   depends_on "node"
@@ -22,6 +22,8 @@ class Idnits < Formula
     url "https://datatracker.ietf.org/doc/id/draft-tian-frr-alt-shortest-path-01.txt"
     sha256 "dd20ac54e5e864cfd426c7fbbbd7a1c200eeff5b7b4538ba3a929d9895f01b76"
   end
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

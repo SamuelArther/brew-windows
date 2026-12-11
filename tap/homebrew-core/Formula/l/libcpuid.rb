@@ -6,7 +6,7 @@ class Libcpuid < Formula
   license "BSD-2-Clause"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "18e5bf67ce71454dad868c506aa9adbfde2ff7d378b2c00ab5a5ed1d2f248a62"
+    sha256 cellar: :any, x86_64_windows: "d6b39d66f2cc1488e3ea452c0b5fe6ed597012944e7acdad2de94da0c58dae59"
   end
 
   head do
@@ -26,6 +26,8 @@ class Libcpuid < Formula
     deprecate! date: "2025-09-25", because: :unsupported
     disable! date: "2026-09-25", because: :unsupported
   end
+
+  deny_network_access!
 
   def install
     system "autoreconf", "--force", "--install", "--verbose" if build.head?

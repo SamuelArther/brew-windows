@@ -9,10 +9,12 @@ class Netaddr < Formula
   head "https://github.com/netaddr/netaddr.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "2e032981b198834c29512d929f2541e12cc075e8a5f7d48694253c0c1f38d282"
+    sha256 cellar: :any, x86_64_windows: "75ec5c8ee2e10fba00ccbee8ba7ed74d0aa30fca1db04c7e72344cb0735408ec"
   end
 
   depends_on "python@3.15"
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

@@ -9,7 +9,7 @@ class Jtbl < Formula
   head "https://github.com/kellyjonbrazil/jtbl.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "ca7c8feb16c55f6ccc9bc8d887e2aef3f759e8e61346cd5cfa4b1802746a17be"
+    sha256 cellar: :any, x86_64_windows: "54eb4797094a7449c94a76f4005145b0dccb0e40887ae2fad213d0ac5741e32f"
   end
 
   depends_on "python@3.15"
@@ -18,6 +18,8 @@ class Jtbl < Formula
     url "https://files.pythonhosted.org/packages/46/58/8c37dea7bbf769b20d58e7ace7e5edfe65b849442b00ffcdd56be88697c6/tabulate-0.10.0.tar.gz"
     sha256 "e2cfde8f79420f6deeffdeda9aaec3b6bc5abce947655d17ac662b126e48a60d"
   end
+
+  allow_network_access! :build
 
   def install
     venv = virtualenv_install_with_resources

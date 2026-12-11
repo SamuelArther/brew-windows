@@ -8,10 +8,12 @@ class Diceware < Formula
   license "GPL-3.0-or-later"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "23d8646867f3efa83c56e3029795f606de5b5a964915bde3ccafd010bfc6f00b"
+    sha256 cellar: :any, x86_64_windows: "e23b4fbaceae5ad9a61a7f117f9a3182d963b0897e1d3a50577e9fd91b25b994"
   end
 
   depends_on "python@3.15"
+
+  allow_network_access! :build
 
   def install
     venv = virtualenv_install_with_resources

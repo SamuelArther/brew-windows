@@ -7,10 +7,12 @@ class Nx < Formula
   version_scheme 1
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "2a0176e6a10d3911ddf41a0855180898c3316010da2da585230f96f409c197d7"
+    sha256 cellar: :any, x86_64_windows: "36e5a969826d2471d8eefe2681a19417c63c13e2e91ac397a974296fad4b2efb"
   end
 
   depends_on "node"
+
+  allow_network_access! [:build, :test]
 
   def install
     system "npm", "install", *std_npm_args

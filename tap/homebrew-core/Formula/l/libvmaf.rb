@@ -7,7 +7,7 @@ class Libvmaf < Formula
   compatibility_version 1
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "cb2cc57a81d1dca88323845119a2faf95e263fe2ea3decf1e1e3aaceaf8069e0"
+    sha256 cellar: :any, x86_64_windows: "8051a9c1f785973fcf9dc99b1b01eb000b907a0877e47ae78451c48a1d468341"
   end
 
   depends_on "meson" => :build
@@ -17,6 +17,8 @@ class Libvmaf < Formula
   on_intel do
     depends_on "nasm" => :build
   end
+
+  deny_network_access!
 
   def install
     system "meson", "setup", "build", "libvmaf", *std_meson_args

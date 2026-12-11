@@ -8,11 +8,13 @@ class Libxcvt < Formula
   head "https://gitlab.freedesktop.org/xorg/lib/libxcvt.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "01c01287e18e7abfa6f09f099e81ed3fec0fa6b34051056de995bd88882f725e"
+    sha256 cellar: :any, x86_64_windows: "f5fb8fd04d0f1550bfbdf8f74c2cb4ebd8d7aba1258277e3e7f4df33d096e892"
   end
 
   depends_on "meson" => :build
   depends_on "ninja" => :build
+
+  deny_network_access!
 
   def install
     system "meson", "setup", "build", *std_meson_args

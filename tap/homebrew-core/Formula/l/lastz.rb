@@ -6,9 +6,10 @@ class Lastz < Formula
   license "MIT"
   head "https://github.com/lastz/lastz.git", branch: "master"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/lastz-1.04.60"
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "f4a302bbe9a413b33cb4e9fd4d8c7c08fcca4089dd13db1a0967d71ee474b9a7"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "6e69e1f39f81382eaa149339657f056c4a4253f5e516fe5ca5778420a136b22a"
   end
 
   def install

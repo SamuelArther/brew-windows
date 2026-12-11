@@ -6,10 +6,12 @@ class Mjml < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "88dfe5d70c1f20295f7c4d73257a5fa9590b0e2cd1d5b1829f2ae87999643d40"
+    sha256 cellar: :any, x86_64_windows: "b15e0cb53c55c63160f2ea579b517358fc49301be389a2df2e8f3c328aba98fc"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

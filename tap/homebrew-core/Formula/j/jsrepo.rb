@@ -6,10 +6,12 @@ class Jsrepo < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "0a25e8280546060f286657789f871294d98c197b5d41ebfa77fef73db585ed59"
+    sha256 cellar: :any, x86_64_windows: "d15cea3a04384fa7eb6bae8897d836778606a8709862fbc285bf1796c249f859"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

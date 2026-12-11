@@ -7,10 +7,12 @@ class Mongosh < Formula
   compatibility_version 1
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "0c8203680ef9904f97f4bab5cee4647bb3c9d7e94b0c52f7bb475703255f2ddd"
+    sha256 cellar: :any, x86_64_windows: "cd74dca2215f53e747829f6e62235c06f10a0fbdeab6bf6948dca949fe791923"
   end
 
   depends_on "node"
+
+  allow_network_access! [:build, :test]
 
   def install
     system "npm", "install", *std_npm_args

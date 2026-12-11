@@ -11,13 +11,15 @@ class Denominator < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "0dbfd48b6f31e967ceb9fc558c60291b4d33bc409d9fde65efbd151b56d877e7"
+    sha256 cellar: :any, x86_64_windows: "7e6622dfb27e22b0f4d9158822542f167dbbef42be1215bda14a47b3cbb23983"
   end
 
   deprecate! date: "2026-07-17", because: :repo_archived
   disable! date: "2027-01-17", because: :repo_archived
 
   depends_on "openjdk"
+
+  deny_network_access!
 
   def install
     (libexec/"bin").install "denominator-cli-#{version}-fat.jar"

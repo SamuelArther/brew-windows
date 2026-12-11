@@ -7,11 +7,13 @@ class Inih < Formula
   compatibility_version 1
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "59034ba054dcda8480b05e25a57023de1aab266d0d52f7fe9b4466e5c8f9031a"
+    sha256 cellar: :any, x86_64_windows: "30eccb6288d52b1114acb8eb8112be5c26c6d1caab5649163d2536e1c5c4d4d1"
   end
 
   depends_on "meson" => :build
   depends_on "ninja" => :build
+
+  deny_network_access!
 
   def install
     system "meson", "setup", "build", "-Dcpp_std=c++11", *std_meson_args

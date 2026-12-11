@@ -9,10 +9,12 @@ class Dynaconf < Formula
   head "https://github.com/dynaconf/dynaconf.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "e5820f3b227d59abc6a6d4b5935a6ae749b2adbb52d1d1ffcaa07ad8cb08c4c7"
+    sha256 cellar: :any, x86_64_windows: "8e3d09b9c34529681fa6e6250f5fd7b967b5e73b3c3665055948d29ddb363f3c"
   end
 
   depends_on "python@3.15"
+
+  allow_network_access! :build
 
   def install
     # Backport 3.15 support: https://github.com/dynaconf/dynaconf/commit/455ee38569d76cd3707c73209b660cf60bd97b29

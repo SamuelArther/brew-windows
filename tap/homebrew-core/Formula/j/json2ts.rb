@@ -6,10 +6,12 @@ class Json2ts < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "fadc648c5fd198cb8233d01299fb58b63903d0e7528097a0b3289a6b21a26a03"
+    sha256 cellar: :any, x86_64_windows: "3fd2adb6a2dcf83a3361173f9579982bdfc7f83b35ad1254bb55c40e9cd7de57"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

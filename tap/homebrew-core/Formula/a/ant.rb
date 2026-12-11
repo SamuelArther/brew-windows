@@ -9,7 +9,7 @@ class Ant < Formula
   head "https://git-wip-us.apache.org/repos/asf/ant.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "abbe0348fb8baaf3f5c8daf5b537b61f1b446c58cf9e020a4b6b1e0a4e4fe223"
+    sha256 cellar: :any, x86_64_windows: "18ef6c528dc0ea68f96006278c5180ab5b1cb335b55d952a12437cfa238d7c64"
   end
 
   depends_on "openjdk"
@@ -44,12 +44,13 @@ class Ant < Formula
     end
 
     resource("bcel").stage do
-      (libexec/"lib").install "bcel-#{resource("bcel").version}.jar"
+      bcel_version = resource("bcel").version
+      (libexec/"lib").install "bcel-#{bcel_version}.jar"
 
       # Ensure bcel jar is readable by world, see https://github.com/Homebrew/homebrew-core/issues/203905
       # Fixed upstream in https://github.com/apache/commons-bcel/commit/3afa84f8cc19e56ea550ae743ce0693f4c7d8ec5,
       # remove on next update of bcel resource.
-      chmod 0644, libexec/"lib/bcel-#{resource("bcel").version}.jar"
+      chmod 0644, libexec/"lib/bcel-#{bcel_version}.jar"
     end
   end
 

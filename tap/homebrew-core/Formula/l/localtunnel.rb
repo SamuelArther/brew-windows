@@ -6,10 +6,12 @@ class Localtunnel < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "99b19e58ea117079f3d809b1cc127eb3f29055402740226ec6bf89d0deb63d8c"
+    sha256 cellar: :any, x86_64_windows: "7480ca71dad8a0647fa055d3a59bff6223f86073138f31f6db63b35b8c49f642"
   end
 
   depends_on "node"
+
+  allow_network_access! [:build, :test]
 
   def install
     system "npm", "install", *std_npm_args

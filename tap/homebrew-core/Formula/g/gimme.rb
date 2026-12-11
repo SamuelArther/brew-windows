@@ -5,9 +5,10 @@ class Gimme < Formula
   sha256 "50c42ec01505bee0e5b60165a0f577fe1e08fe9278fe3fe4b073c521f781c61e"
   license "MIT"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/gimme-1.5.6"
-    sha256 cellar: :any, x86_64_windows: "37f2a3a9f44318753e0eeb37571213dbd76c835715e0504073a8770d88dcd544"
+    sha256 cellar: :any, x86_64_windows: "ad59136547e54e88d58941a7762e04fa8f4f9b6bc16a1666e708998522d36477"
   end
 
   def install

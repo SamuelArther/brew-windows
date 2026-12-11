@@ -7,7 +7,7 @@ class Lsix < Formula
   license any_of: ["GPL-3.0-or-later", "X11"]
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "231316f210c370ad06ce9abb43c4e7450d8e4a242089a3dfd99d5ed2dfcbdc23"
+    sha256 cellar: :any, x86_64_windows: "7b43a3212564c03846eb4456bd00252c57877844a9da38c71939e176156cdf04"
   end
 
   depends_on "imagemagick"
@@ -15,6 +15,8 @@ class Lsix < Formula
   on_macos do
     depends_on "bash"
   end
+
+  deny_network_access!
 
   def install
     bin.install "lsix"

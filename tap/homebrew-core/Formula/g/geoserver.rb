@@ -1,8 +1,8 @@
 class Geoserver < Formula
   desc "Java server to share and edit geospatial data"
   homepage "https://geoserver.org/"
-  url "https://downloads.sourceforge.net/project/geoserver/GeoServer/3.0.1/geoserver-3.0.1-bin.zip"
-  sha256 "b978d100ec5fbfe49040c5a2915878f1bf4e8223fab829e63aa076d570db4915"
+  url "https://downloads.sourceforge.net/project/geoserver/GeoServer/3.0.2/geoserver-3.0.2-bin.zip"
+  sha256 "66520d9debefb7689b96c8b9b133430f0ebdb28e74ce58b2355d877b8e9a01bc"
   license "GPL-2.0-or-later"
 
   # GeoServer releases contain a large number of files for each version, so the
@@ -15,9 +15,10 @@ class Geoserver < Formula
   end
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/geoserver-3.0.1"
-    sha256 cellar: :any, x86_64_windows: "fe3dc0464b857c2201632318ac763e1baad565192960c015f587fcada79df953"
+    sha256 cellar: :any, x86_64_windows: "d5d75d33c8d34233ba28ebce214f3f950adcec9ef7550a2c874000a656f12b4f"
   end
+
+  deny_network_access!
 
   def install
     libexec.install Dir["*"]

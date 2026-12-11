@@ -1,8 +1,8 @@
 class DockerCompletion < Formula
   desc "Bash, Zsh and Fish completion for Docker"
   homepage "https://www.docker.com/"
-  url "https://github.com/docker/cli/archive/refs/tags/v29.10.0.tar.gz"
-  sha256 "7b955259e070e839586faff4957ce71484380f3aff5caf519470c1448f9e9192"
+  url "https://github.com/docker/cli/archive/refs/tags/v29.10.1.tar.gz"
+  sha256 "64701a1a4a2d3906f43809cd7b8636246e73432715d1fb279c35b18bca0e4b76"
   license "Apache-2.0"
   compatibility_version 1
   head "https://github.com/docker/cli.git", branch: "master"
@@ -12,7 +12,7 @@ class DockerCompletion < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "baee2e3cc9c876ce02c8380d5e2d3ded13e893f8f3f607997b36f65774ff5c5a"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "e44b401a1f47c73809d9b472731f85cb905c661d367643a1bb065353b8c42544"
   end
 
   deprecate! date: "2026-05-31", because: :deprecated_upstream, replacement_formula: "docker"
@@ -22,6 +22,8 @@ class DockerCompletion < Formula
   link_overwrite "etc/bash_completion.d/docker"
   link_overwrite "share/fish/vendor_completions.d/docker.fish"
   link_overwrite "share/zsh/site-functions/_docker"
+
+  deny_network_access!
 
   def install
     bash_completion.install "contrib/completion/bash/docker"

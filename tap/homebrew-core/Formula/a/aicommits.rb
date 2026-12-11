@@ -6,7 +6,7 @@ class Aicommits < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "75d02a2cec9d6dbccfb68fdebd8d8a4e212f21307a1aac5465680ae09303f33f"
+    sha256 cellar: :any, x86_64_windows: "299ffe08f8484d768b062c2f8e3b1ac627d17b4983aa417e45766438e6619b2e"
   end
 
   depends_on "node"

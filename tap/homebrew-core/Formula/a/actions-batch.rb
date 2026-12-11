@@ -7,7 +7,7 @@ class ActionsBatch < Formula
   head "https://github.com/alexellis/actions-batch.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "f734b3ae318dbd9d96a603475fdc46fe240a8a931f19c680e228dce0cd0bfbba"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "175346e69b57790cbb386826c14a70fc98cece014c202be4d1520fb9a54eb974"
   end
 
   depends_on "go" => :build

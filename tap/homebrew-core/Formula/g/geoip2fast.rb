@@ -9,10 +9,12 @@ class Geoip2fast < Formula
   head "https://github.com/rabuchaim/geoip2fast.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "acdf322cc978ad1a82336e0901df601050f83b3966805eb1d396afffb437b54d"
+    sha256 cellar: :any, x86_64_windows: "a531202c389944a823d0e170a9f979c72c40f3148b746a3e61aad4957466bfb3"
   end
 
   depends_on "python@3.15"
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

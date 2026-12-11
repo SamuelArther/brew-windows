@@ -5,9 +5,10 @@ class Darkhttpd < Formula
   sha256 "4fee9927e2d8bb0a302f0dd62f9ff1e075748fa9f5162c9481a7a58b41462b56"
   license "ISC"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/darkhttpd-1.17"
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "9e1286d406fa11224c2f1b4c9f6f8305c0c8f3a03fdf3e664e3448cf0edebe30"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "a38b66326c7de4894b340aac06b790a239b8ac40a8cd89e47c723b12988dc9d4"
   end
 
   def install

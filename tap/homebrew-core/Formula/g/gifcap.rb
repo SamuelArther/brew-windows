@@ -7,10 +7,12 @@ class Gifcap < Formula
   head "https://github.com/outlook/gifcap.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "6704d42ffe3e03ac2f47c27c3dff752b872368050b79b876e0e4b0c3d09e5518"
+    sha256 cellar: :any, x86_64_windows: "97860914ebc9d8e05ebf6b5f7f5a8117b15a77929d6061d640ef2e3fb1f0f291"
   end
 
   depends_on "ffmpeg"
+
+  deny_network_access!
 
   def install
     bin.install "gifcap"

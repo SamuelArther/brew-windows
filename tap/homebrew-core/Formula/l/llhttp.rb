@@ -7,10 +7,12 @@ class Llhttp < Formula
   compatibility_version 3
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "1c47727093c276a6b0fdddcde7ccf45cf3b3ce1f32c132cb3c950e9a456cb6d2"
+    sha256 cellar: :any, x86_64_windows: "319f83e0f03906edc05ba2192f78e5727c32d23c5349f81c0cf4bd1b1f20af01"
   end
 
   depends_on "cmake" => :build
+
+  deny_network_access!
 
   def install
     system "cmake", "-S", ".", "-B", "build", *std_cmake_args

@@ -6,10 +6,12 @@ class GulpCli < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "367f4a0939a89ec6dbcaa43db40a32f79ab0ce44a924e5b9dc0b486588a707a6"
+    sha256 cellar: :any, x86_64_windows: "584d46b90589860776445297134635d7f36f93bd15ee95c8d4bf736989ee8570"
   end
 
   depends_on "node"
+
+  allow_network_access! [:build, :test]
 
   def install
     system "npm", "install", *std_npm_args

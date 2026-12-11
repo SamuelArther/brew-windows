@@ -11,8 +11,10 @@ class Hyx < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "e1bcd6adbf686269b4a0aa56736383dc2622c3fe2229ffa95f559bd4d11d12b8"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "071cc17273b6592dd835d55dbf72b7482e488cc503de6f84a82098f1a2749990"
   end
+
+  deny_network_access!
 
   def install
     system "make"

@@ -11,10 +11,12 @@ class Gcviewer < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "5b24bdcbdb861ec3ff3a2d4f6d6a304a3d0b3e44576f26d2b9626a2ef0a0ed0b"
+    sha256 cellar: :any, x86_64_windows: "8bc299e025b3ea7e7b5b2930bce560a7e97a431b8bfaa0c39093813e42d14385"
   end
 
   depends_on "openjdk"
+
+  deny_network_access!
 
   def install
     libexec.install Dir["*"]

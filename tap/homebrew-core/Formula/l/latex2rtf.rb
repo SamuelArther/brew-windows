@@ -11,8 +11,7 @@ class Latex2rtf < Formula
   end
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/latex2rtf-2.3.18a"
-    sha256 cellar: :any, x86_64_windows: "a183550db52b17db1b9c832cd78966d4fc773825572155d9e1f333de625cccb0"
+    sha256 cellar: :any, x86_64_windows: "72a3376939ae86d739862277f8e74f52d6f7e6fa267e01fcc27438ff151af0c8"
   end
 
   head do
@@ -22,6 +21,8 @@ class Latex2rtf < Formula
       depends_on "texinfo" => :build
     end
   end
+
+  deny_network_access!
 
   def install
     touch "doc/latex2rtf.pdf" if build.head? # avoid texlive

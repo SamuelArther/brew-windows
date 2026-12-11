@@ -5,9 +5,10 @@ class Mon < Formula
   sha256 "978711a1d37ede3fc5a05c778a2365ee234b196a44b6c0c69078a6c459e686ac"
   license "MIT"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/mon-1.2.3"
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "875af5fe8d9c1300607c5a6229f9e7f6f948f73122df5b27bdab63c1e3c50c20"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "1de154d0f2ac2d4dccf755c03a8233c7f4f1b23d0985e2758aed4147dd1f8f29"
   end
 
   def install

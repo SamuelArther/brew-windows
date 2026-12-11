@@ -6,8 +6,10 @@ class Homeshick < Formula
   license "MIT"
   head "https://github.com/andsens/homeshick.git", branch: "master"
 
+  deny_network_access!
+
   bottle do
-    sha256 cellar: :any, x86_64_windows: "1cada82b363fa7ff45d252e67f0bcf356ebcc07f7fda12b6db0cdad11296a447"
+    sha256 cellar: :any, x86_64_windows: "82ba82fef1b1dd4fbddf89cdb6abc3f01dd003b7312f688c64f47f3c3af34fea"
   end
 
   def install

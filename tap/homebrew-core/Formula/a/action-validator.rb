@@ -8,7 +8,7 @@ class ActionValidator < Formula
   head "https://github.com/mpalmer/action-validator.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "e24fdab67e6ae07c1d9f272b77676ccfc4d2abaa25aaf9c2dae16148bcb9a582"
+    sha256 cellar: :any, x86_64_windows: "52124266c23a3a4090872ea24f0e87241816d51614f604d9690a486ea6541852"
   end
 
   depends_on "rust" => :build

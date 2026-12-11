@@ -12,7 +12,7 @@ class Abcmidi < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "0e1c91dd4af737d167a91f7e11c5caba5e1a1b0fb6694ca4d5533a3e435c6004"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "3b6c2832daf4b95d4271a71f1e87a95ed517ecedde6721db124079d93e6b0bf9"
   end
 
   deny_network_access!

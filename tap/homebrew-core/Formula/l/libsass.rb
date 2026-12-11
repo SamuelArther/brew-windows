@@ -14,7 +14,7 @@ class Libsass < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "fdc9b81e7701581820511f0470aaa81ff490b0360f3a49f0631550daaf675530"
+    sha256 cellar: :any, x86_64_windows: "24cc95c43d89cedab100e2e87052c799f741e8e6772295f7ec913ebc308df3fd"
   end
 
   deprecate! date: "2026-04-02", because: :repo_archived
@@ -23,6 +23,8 @@ class Libsass < Formula
   depends_on "autoconf" => :build
   depends_on "automake" => :build
   depends_on "libtool" => :build
+
+  deny_network_access!
 
   def install
     ENV.cxx11

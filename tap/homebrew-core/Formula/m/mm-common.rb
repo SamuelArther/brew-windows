@@ -6,12 +6,14 @@ class MmCommon < Formula
   license "GPL-2.0-or-later"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "d22fef901e6cb800d0ceba6e14ed01eefd595fbb66395190f3b9d2360251a402"
+    sha256 cellar: :any, x86_64_windows: "12d462302255f30036d1538387fee81f735aa915a8adaaffeb17b060ca109f58"
   end
 
   depends_on "meson" => :build
   depends_on "ninja" => :build
   depends_on "python@3.15"
+
+  deny_network_access!
 
   def install
     system "meson", "setup", "build", *std_meson_args

@@ -6,7 +6,7 @@ class Alexjs < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "b84a90a86dd4387e3511e8c26bba3b61c7805ba5b61bb7cd5aed8be57260d521"
+    sha256 cellar: :any, x86_64_windows: "a0662d498512f62e5250e042ceee83ed18b81872cd9869250ef6e0d2d32f43da"
   end
 
   depends_on "node"

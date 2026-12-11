@@ -8,7 +8,7 @@ class Mdformat < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "789a266d47a22c0d6ec2e72871dc566fb671eca37cf3f04314b38c76e949f81c"
+    sha256 cellar: :any, x86_64_windows: "262ecd4b4058d7267d38707ed53df42734195eece6192566df8a451e34e8da07"
   end
 
   depends_on "python@3.15"
@@ -22,6 +22,8 @@ class Mdformat < Formula
     url "https://files.pythonhosted.org/packages/d6/54/cfe61301667036ec958cb99bd3efefba235e65cdeb9c84d24a8293ba1d90/mdurl-0.1.2.tar.gz"
     sha256 "bb413d29f5eea38f31dd4754dd7377d4465116fb207585f97bf925588687c1ba"
   end
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

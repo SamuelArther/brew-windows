@@ -5,9 +5,10 @@ class Dehydrated < Formula
   sha256 "34d0e316dd86108cf302fddfe1c6d7b72c2fa98bed338ddd6c0155da2ec75a94"
   license "MIT"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/dehydrated-0.7.2"
-    sha256 cellar: :any, x86_64_windows: "4a69d94735cb9bbc6003bb50175610bf0eb04b66b232bcb843047e9ed191ebc5"
+    sha256 cellar: :any, x86_64_windows: "02b2da01cb7de785e2052119df3b99e0bbb21dae1c494043527ce05aa26ec4e4"
   end
 
   def install

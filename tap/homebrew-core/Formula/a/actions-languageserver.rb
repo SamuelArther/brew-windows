@@ -6,7 +6,7 @@ class ActionsLanguageserver < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "6642e7d36c67fee1cf5b86a748191ed7947d5a05931d30257cb2ccb917d5c48d"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "b62b83f56ab9dfce9d0b51ddf681b34c66c4f13e8e8b2de8cec44ad1c2073981"
   end
 
   depends_on "node"

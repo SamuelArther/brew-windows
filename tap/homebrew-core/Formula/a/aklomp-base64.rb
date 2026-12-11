@@ -7,7 +7,7 @@ class AklompBase64 < Formula
   compatibility_version 1
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "39a015f779ace79a9828dd0cdf50944f80035b9b4e661769f77863c3cdb855b2"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "a6553602df59fd1e6ee5e9796b13e853a195d4f03e08589a15767e546403d8cd"
   end
 
   depends_on "cmake" => :build

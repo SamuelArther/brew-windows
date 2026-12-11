@@ -7,11 +7,13 @@ class Nvimpager < Formula
   head "https://github.com/lucc/nvimpager.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "b7aad4d3b003820d1c1ab3a68c5f084077d1a28c1d411cade9ac170013004eed"
+    sha256 cellar: :any, x86_64_windows: "ef786025d4db9c5587a9000231748b976c8e22aef9408fac3e8a4b388abb7032"
   end
 
   depends_on "scdoc" => :build
   depends_on "neovim"
+
+  deny_network_access!
 
   def install
     system "make", "PREFIX=#{prefix}", "install"

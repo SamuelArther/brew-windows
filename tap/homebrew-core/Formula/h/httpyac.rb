@@ -6,7 +6,7 @@ class Httpyac < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "16a4af517db94224f1674256864cf3b3d34d46f5d28d37b0c7bbb709b47d043f"
+    sha256 cellar: :any, x86_64_windows: "6575d0f1a821031780338e96f7deea966e718a826f2b2f53257923d4899935c4"
   end
 
   depends_on "node"
@@ -14,6 +14,8 @@ class Httpyac < Formula
   on_linux do
     depends_on "xsel"
   end
+
+  allow_network_access! [:build, :test]
 
   def install
     system "npm", "install", *std_npm_args

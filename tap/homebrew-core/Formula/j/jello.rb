@@ -8,7 +8,7 @@ class Jello < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "51cd5494da4a6aadd22f0c2c4555a5d27b0ffe4c755f85bc104ca455a17ee397"
+    sha256 cellar: :any, x86_64_windows: "865ec6cbf5526ad3e18cf645ac290a8d021015993168cc14bd72839be2f1d51a"
   end
 
   depends_on "python@3.15"
@@ -17,6 +17,8 @@ class Jello < Formula
     url "https://files.pythonhosted.org/packages/49/2e/ced460408999b33da6b31b0021b0f37d329e202d4169aeb164493778f25b/pygments-2.21.0.tar.gz"
     sha256 "610ca751c9bc2492b38eb9a38a7fbc93edbbb2d7182edaf34e66ae493dee5c8c"
   end
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

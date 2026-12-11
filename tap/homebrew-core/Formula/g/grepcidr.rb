@@ -12,8 +12,10 @@ class Grepcidr < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "c297ef949fd4d42ee24d0d6251713769150e1ed74ba8b8f82d43e870e8311052"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "017c2eb92f8e64f3370856e60d3c99a872d775611adf5e19e23fc918c6ef71be"
   end
+
+  deny_network_access!
 
   def install
     system "make"

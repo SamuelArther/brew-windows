@@ -6,9 +6,10 @@ class Hr < Formula
   license "MIT"
   head "https://github.com/LuRsT/hr.git", branch: "master"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/hr-1.5"
-    sha256 cellar: :any, x86_64_windows: "db905bf7ba2de427385a2725ea15d3565b079ba4a6d003af1adb777afc03183f"
+    sha256 cellar: :any, x86_64_windows: "6cda5aac42d440ff0769e5d6f6e49f7c62e27e71e03b455bfb315388b5373030"
   end
 
   def install

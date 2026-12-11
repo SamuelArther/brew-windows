@@ -7,7 +7,7 @@ class Libheif < Formula
   compatibility_version 1
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "5cc76b1a5eb62f8301a4061e0225cabf6d395ff55b997f96f3c7ebe7f024ae31"
+    sha256 cellar: :any, x86_64_windows: "ba7634483e4c2879f38341827ec88b162d3591112319f7eeac2af99589bd572c"
   end
 
   depends_on "cmake" => :build
@@ -20,6 +20,8 @@ class Libheif < Formula
   depends_on "libtiff"
   depends_on "webp"
   depends_on "x265"
+
+  deny_network_access!
 
   def install
     args = %W[

@@ -6,10 +6,12 @@ class Htmlhint < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "e7b031814c9f42cc93b654908f6f35c7b7e56257251b5619e676422896679e2e"
+    sha256 cellar: :any, x86_64_windows: "7868eef90d4903a20daa102d836d242158c00f873a0ccca00725593f72483e3b"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

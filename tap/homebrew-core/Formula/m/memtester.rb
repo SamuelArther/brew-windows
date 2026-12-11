@@ -13,8 +13,10 @@ class Memtester < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "8537671e514e4c57585dd1e54ec32a6651c49c85156a5394140e619d3652adfb"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "806bf26bb6a45043ba8bb906ee357da99b442767db4dfdcbd8afd75bef48dba7"
   end
+
+  deny_network_access!
 
   def install
     inreplace "Makefile" do |s|

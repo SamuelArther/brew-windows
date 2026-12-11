@@ -5,9 +5,10 @@ class H2c < Formula
   sha256 "1c5e4d76131abb5151c89cc54945256509dad9d12cab36205aa5bcd7f8a311af"
   license "MIT"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/h2c-1.0"
-    sha256 cellar: :any, x86_64_windows: "755e71a7e316dc88a55e58c08cd2028bdd755e48fc92e90b32544b6aa2b716a0"
+    sha256 cellar: :any, x86_64_windows: "2f378cda783d63caec8ab0cb097c9c8c21622d241ffa1f5651d5e147c916c40c"
   end
 
   def install

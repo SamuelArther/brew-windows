@@ -12,8 +12,10 @@ class Mysqltuner < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "a3b2063746a8805b941c7cd1ef2b0918e37c5d4ad9a328d43328dc6212551d7b"
+    sha256 cellar: :any, x86_64_windows: "eadb743f30ef51c9b671b72a3c9a5458d1230a92d6b674a84b7124d10097f91b"
   end
+
+  deny_network_access!
 
   def install
     bin.install "mysqltuner.pl" => "mysqltuner"

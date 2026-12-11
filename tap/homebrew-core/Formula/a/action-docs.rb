@@ -6,7 +6,7 @@ class ActionDocs < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "3b2ef7f0c2ecf730c833deaefdb62dd2d124c41247673eb0e544c9bd0317d3fb"
+    sha256 cellar: :any, x86_64_windows: "d5573b52b0f15836378469956cfc4011735a260f5e6f1f6c4f7f7f8d43e09df1"
   end
 
   depends_on "node"

@@ -1,13 +1,13 @@
 class AzureDev < Formula
   desc "Developer CLI that provides commands for working with Azure resources"
   homepage "https://aka.ms/azd"
-  url "https://github.com/Azure/azure-dev/archive/refs/tags/azure-dev-cli_1.40.1.tar.gz"
-  sha256 "9235659c0648b7a85b8fd3b67872128973521b6582cd702261ef12c3dc437ad0"
+  url "https://github.com/Azure/azure-dev/archive/refs/tags/azure-dev-cli_1.40.2.tar.gz"
+  sha256 "44a83d2bd004941e6e82aa1ce02b275cebc4d190b958e6e65220383f2e5435fb"
   license "MIT"
   head "https://github.com/Azure/azure-dev.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "9275cb3608513fc3af121ae7081ec9f25f594d21a5008080a2a94d898317956f"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "a07be13165d3faa686e0f7772fa6656c74bededf1c4608a9309ac0d2d14538e0"
   end
 
   depends_on "go" => :build

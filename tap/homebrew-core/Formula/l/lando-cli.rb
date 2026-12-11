@@ -12,10 +12,12 @@ class LandoCli < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "2f49ec2cc4d1ec665a061b710815ba1cca92d19985a3e88680b77fac73345841"
+    sha256 cellar: :any, x86_64_windows: "47e0365268fedf8556ae04b9a117d6b5f3c5bbc5b0f622fb6e13a75a5c2d38d5"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

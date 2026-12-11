@@ -5,9 +5,10 @@ class Desk < Formula
   sha256 "620bfba5b285d4d445e3ff9e399864063d7b0e500ef9c70d887fb7b157576c45"
   license "MIT"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/desk-0.6.0"
-    sha256 cellar: :any, x86_64_windows: "be98d5ae04465c99d9464b3129186fda45f9c10e49bbe9c1251333dd73ace0f8"
+    sha256 cellar: :any, x86_64_windows: "0d55496c0fd3b5fde1fd1ea70d6ef67219c099fc1e6dcc90ec44ebcbff4f8f8e"
   end
 
   def install

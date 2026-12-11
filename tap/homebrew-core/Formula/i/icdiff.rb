@@ -9,10 +9,12 @@ class Icdiff < Formula
   head "https://github.com/jeffkaufman/icdiff.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "58428c40d18d21c88d83707e8b715243632b8b7c0c1f8a30eb5b7fb94ae60deb"
+    sha256 cellar: :any, x86_64_windows: "d6a9e1723573122374c8bc0ccb3915e427fe5df92581723e6c223463a18f679c"
   end
 
   uses_from_macos "python"
+
+  deny_network_access!
 
   def install
     rewrite_shebang detected_python_shebang(use_python_from_path: true), "icdiff"

@@ -19,12 +19,14 @@ class Objconv < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "77e04ee9a0af34f4fa18df3c63d20d18ab541c135c2e1c731783b436467bf2c5"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "934f0fd9c4c0c9391c48169ecbcccb467b6e1995d2c50cd1c0453214e34b31cb"
   end
 
   no_autobump! because: :incompatible_version_format
 
   uses_from_macos "unzip" => :build
+
+  deny_network_access!
 
   def install
     system "unzip", "source"

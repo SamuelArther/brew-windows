@@ -6,10 +6,12 @@ class Graphqlviz < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "005282225b4b10bc81bdb9ead2e7b14e05e11e348606aab7c3804782f41dfeb4"
+    sha256 cellar: :any, x86_64_windows: "c555bc4995efdf3367dd10d72d4beaf18e52ebd3d9d09c36331c91071131230d"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

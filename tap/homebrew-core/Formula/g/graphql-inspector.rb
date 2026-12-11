@@ -6,10 +6,12 @@ class GraphqlInspector < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "ba30104742c9ee01cbf7b67f3923d62d3d6055c3ee9f3d7fa9d31ce601e8366c"
+    sha256 cellar: :any, x86_64_windows: "60bf956253b8891c808e5987beb998ae175f9755f62f1d2c150ed0a819ff8fdd"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

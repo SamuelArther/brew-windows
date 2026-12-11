@@ -9,7 +9,7 @@ class Fierce < Formula
   head "https://github.com/mschwager/fierce.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "f22431d621ab68db07f6a1c94ddead1e6a0f7ab045e61f3628b93d78657f0469"
+    sha256 cellar: :any, x86_64_windows: "90b1d3952dd58b1ac176fd5edd2fb0e2188a49fc4473d99659f9acbc7bda7d94"
   end
 
   depends_on "python@3.15"
@@ -20,6 +20,8 @@ class Fierce < Formula
     url "https://files.pythonhosted.org/packages/ec/c5/14bcd63cb6d06092a004793399ec395405edf97c2301dfdc146dfbd5beed/dnspython-1.16.0.zip"
     sha256 "36c5e8e38d4369a08b6780b7f27d790a292b2b08eea01607865bf0936c558e01"
   end
+
+  allow_network_access! [:build, :test]
 
   def install
     virtualenv_install_with_resources

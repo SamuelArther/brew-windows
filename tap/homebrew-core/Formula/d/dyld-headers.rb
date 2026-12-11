@@ -5,12 +5,13 @@ class DyldHeaders < Formula
   sha256 "509c8b081153a7b9ff08d6ddf0a681c0ab5190e1e336ef2e9748b801bdb9c59e"
   license "APSL-2.0"
 
-  bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/dyld-headers-1378"
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "3256c169b2839271b9e6f7a90c4262c63659a9c17b3be81dc5775af8ceee1268"
-  end
-
   keg_only :provided_by_macos
+
+  deny_network_access!
+
+  bottle do
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "13816c989231d0db13c92eed07468734871ee563f7e332e60fe33c6d719bfd15"
+  end
 
   def install
     include.install Dir["include/*"]

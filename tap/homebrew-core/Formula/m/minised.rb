@@ -11,9 +11,10 @@ class Minised < Formula
   end
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/minised-1.16"
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "e18c9658f0375ba8f23df4f877b8024026be1137038b6b1c575332870bb7a4d8"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "e6a8bbbd034676a243af9ab863a4c4ada0de519e38c7c06f88d1ec30a42f3ce6"
   end
+
+  deny_network_access!
 
   def install
     system "make"

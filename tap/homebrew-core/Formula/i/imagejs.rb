@@ -12,9 +12,10 @@ class Imagejs < Formula
   end
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/imagejs-0.7.2"
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "5932c3c3a34da84e7b4063bfb8c61fb1061c377e6e36f607bbbc63e189378b7d"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "72211bd418c74941f220f2d87d06486e8fa128e3a69c54c2b3b3cb7a93032c97"
   end
+
+  deny_network_access!
 
   def install
     system "make"

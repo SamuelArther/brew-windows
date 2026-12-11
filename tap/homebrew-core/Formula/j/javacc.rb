@@ -12,11 +12,13 @@ class Javacc < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "c803e45ac8cd0503b63af7cf3226845d48af4dc6610e3f24a8f1f4a05a360882"
+    sha256 cellar: :any, x86_64_windows: "e13614120b63c78fdfd8f766c43495cde3354a6e4b45e52b698a5c07039ba990"
   end
 
   depends_on "ant" => :build
   depends_on "openjdk"
+
+  deny_network_access!
 
   def install
     system "ant"

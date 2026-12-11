@@ -6,10 +6,12 @@ class Htmlcompressor < Formula
   license "Apache-2.0"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "4d562b2d310acc46cf996c56c4b489e1396488c395f82257815a3eb855feecef"
+    sha256 cellar: :any, x86_64_windows: "fbcd125c5ea7872904ef9a2fb4c2416c92b1ff7d9d0229ad9434baf7b827f386"
   end
 
   depends_on "openjdk"
+
+  deny_network_access!
 
   def install
     libexec.install "htmlcompressor-#{version}.jar"

@@ -10,7 +10,7 @@ class AmazonEcsCli < Formula
   disable! date: "2026-12-25", because: :repo_archived
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "e295426244f2317ffe6bc8244f4798e12bc0881f2ff3cf3fe6ae231ee579178f"
+    sha256 cellar: :any, x86_64_windows: "1d7dc4cebdc0fafbdcef91d2591bc2ba1d66b0264c17f9b23ce9622f6615b0e5"
   end
 
   depends_on "go" => :build

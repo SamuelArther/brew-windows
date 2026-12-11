@@ -12,8 +12,7 @@ class Docbook < Formula
   end
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/docbook-5.2.1"
-    sha256 cellar: :any, x86_64_windows: "3c2956fee6b79b64a2513e8f804139de9e63c1dddf0cb83ab0d878390ef25530"
+    sha256 cellar: :any, x86_64_windows: "02e9878d80390a2378bf1509d18607cf5ef6414468fa53c05939a0a652d554e3"
   end
 
   no_autobump! because: "new version should be added as a new resource"
@@ -71,6 +70,8 @@ class Docbook < Formula
     sha256 "c2ae23cd2b45f472d8e47c1966f5886a43a23471b066ecca6bc3a107e63e8021"
   end
 
+  deny_network_access!
+
   def install
     resources.each do |version|
       version.stage do |_r|
@@ -97,6 +98,7 @@ class Docbook < Formula
     end
 
     (etc/"xml").mkpath
+    resource_names = resources.map(&:name).join(" ")
     (libexec/"post-install").write <<~SH
       #!/bin/sh
       set -e
@@ -104,7 +106,7 @@ class Docbook < Formula
       export XML_CATALOG_FILES="$catalog"
       xmlcatalog="$(command -v xmlcatalog)"
       [ -f "$catalog" ] || "$xmlcatalog" --noout --create "$catalog"
-      for version in #{resources.map(&:name).join(" ")}; do
+      for version in #{resource_names}; do
         entry="file://#{opt_prefix}/docbook/xml/$version/catalog.xml"
         "$xmlcatalog" --noout --del "$entry" "$catalog"
         "$xmlcatalog" --noout --add nextCatalog "" "$entry" "$catalog"

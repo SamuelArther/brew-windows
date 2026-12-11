@@ -11,11 +11,13 @@ class Micronaut < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "2f31b37634ee84110a771dd549a4ce55a16fa9233101ca271a7efcdc33f0619b"
+    sha256 cellar: :any, x86_64_windows: "5059fe400e21d5d697f69c17e560f866e74f06403688b204c2641441e997800d"
   end
 
   depends_on "gradle" => :build
   depends_on "openjdk@25"
+
+  allow_network_access! :build
 
   def install
     ENV["JAVA_HOME"] = Language::Java.java_home("25")
