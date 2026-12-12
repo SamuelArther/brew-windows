@@ -5,8 +5,10 @@ class Ttf2eot < Formula
   sha256 "f363c4f2841b6d0b0545b30462e3c202c687d002da3d5dec7e2b827a032a3a65"
   license any_of: ["LGPL-2.0-or-later", "BSD-2-Clause"]
 
+  deny_network_access!
+
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "ae8098e1474ea98e848398bcf27b180b13bb65de33dc505169e82a1cafa86ae3"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "57138f09a567a5ff4a1b33afa2eb3da5171630f6e71afa922d37a481978c73b3"
   end
 
   def install

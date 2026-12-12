@@ -1,13 +1,23 @@
 class Rammap < Formula
   desc "Extensible and performant aligner and read mapper"
   homepage "https://github.com/jwanglab/rammap"
-  url "https://github.com/jwanglab/rammap/archive/refs/tags/v1.2.0.tar.gz"
-  sha256 "66d96ba52cd4ed6f1365aa3f1b1e736aeccbbcab71b8b590d3b7cc997b1a7fbd"
   license "MIT"
   head "https://github.com/jwanglab/rammap.git", branch: "main"
 
+  stable do
+    url "https://github.com/jwanglab/rammap/archive/refs/tags/v1.3.0.tar.gz"
+    sha256 "9eae7f0eb07cbdb668cf2520e28dc49426070eceb5c3bf2e75e4efc89b078559"
+
+    patch do
+      url "https://github.com/jwanglab/rammap/commit/f6fecb920b429f77e7bab5c5d8a91116160f9247.patch?full_index=1"
+      sha256 "139ef59944fcbca6901c176545f29dd816d077c24f6ac4f50254074ecfbc3e1f"
+      type :backport
+      resolves "https://github.com/jwanglab/rammap/pull/21"
+    end
+  end
+
   bottle do
-    sha256 cellar: :any, x86_64_windows: "8f74cbdbe74b505156bc8e911e97ca6ac8108ef38e9a0417ebd424a4d2410d78"
+    sha256 cellar: :any, x86_64_windows: "b58e3bf7946e40abc62d3051546931c4d8d9dc79a46c8d97ca4f5d1369d090ed"
   end
 
   depends_on "rust" => :build
@@ -29,11 +39,13 @@ class Rammap < Formula
       seed = ((seed * 1_103_515_245) + 12_345) % (2**31)
       "ACGT"[(seed >> 16) % 4]
     end.join
-    (testpath/"ref.fa").write ">chr1\n#{reference.scan(/.{1,60}/).join("\n")}\n"
+    wrapped_reference = reference.scan(/.{1,60}/).join("\n")
+    (testpath/"ref.fa").write ">chr1\n#{wrapped_reference}\n"
 
     # A read lifted verbatim out of the reference, so it must align exactly.
     read = reference[300, 200]
-    (testpath/"reads.fq").write "@read1\n#{read}\n+\n#{"I" * read.length}\n"
+    quality = "I" * read.length
+    (testpath/"reads.fq").write "@read1\n#{read}\n+\n#{quality}\n"
 
     paf = shell_output("#{bin}/rammap -x map-ont ref.fa reads.fq 2>/dev/null")
     fields = paf.lines.first.chomp.split("\t")

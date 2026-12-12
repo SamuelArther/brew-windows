@@ -9,7 +9,7 @@ class Twtxt < Formula
   revision 12
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "bb8f1496be115c354fb37c2e87c7b426d793176d3d75babc378cbc640453755b"
+    sha256 cellar: :any, x86_64_windows: "9102d9aa72e39eb732a3cd9bafdd2c1fab93a74cb78cf87cf63910db6d04b4c2"
   end
 
   depends_on "python@3.15"
@@ -86,6 +86,8 @@ class Twtxt < Formula
     type :backport
     resolves "https://github.com/buckket/twtxt/pull/178"
   end
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

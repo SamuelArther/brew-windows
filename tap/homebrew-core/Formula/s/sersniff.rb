@@ -11,9 +11,10 @@ class Sersniff < Formula
   end
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/sersniff-0.0.5"
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "0baeb4b140a8ad4c6e124f1b418a749dd5adf8fead4f3c5c901bb8eb1af7660f"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "0dc4f9adffc493cc2169c8b7655fa6b41f46de77a632d09c92c1741a4056842e"
   end
+
+  deny_network_access!
 
   def install
     system "make"

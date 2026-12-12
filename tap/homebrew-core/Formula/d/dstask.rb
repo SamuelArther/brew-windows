@@ -1,13 +1,13 @@
 class Dstask < Formula
   desc "Git-powered personal task tracker"
   homepage "https://github.com/naggie/dstask"
-  url "https://github.com/naggie/dstask/archive/refs/tags/v1.1.0.tar.gz"
-  sha256 "71ae06f8f2e02ccbccd69f59f84c4036242e3d26ab14d001d68ce7f6a33881ba"
+  url "https://github.com/naggie/dstask/archive/refs/tags/v1.2.0.tar.gz"
+  sha256 "b3128e88b4d55ff335e6ca61e04034c04fc7734952283bb66f74641b455c3c2a"
   license "MIT"
   head "https://github.com/naggie/dstask.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "5fb682520d3d8c4a65e96928d4b2eec574ef31634aba7dbfc6c3fedea9bac511"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "6f07f07769458db10bd995ce7b1c592953459da04bee3662c70ee1ecdfdcb66e"
   end
 
   depends_on "go" => :build

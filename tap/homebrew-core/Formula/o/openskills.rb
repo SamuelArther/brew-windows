@@ -10,10 +10,12 @@ class Openskills < Formula
   disable! date: "2027-10-30", because: :unmaintained
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "77688ae1f3794eb125b4fb9f59e7904d180deff9376e5bd191622901f9ab8456"
+    sha256 cellar: :any, x86_64_windows: "f838d6545d4edc4402416cf294542bb13d131e1c63cfcdf8eab279cb442bc34b"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

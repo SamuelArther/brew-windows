@@ -13,10 +13,12 @@ class Sf < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "0b93908e9a47433951134c1e31c137c3bc2aa85a3879255e4bf3fc5e3f5f505b"
+    sha256 cellar: :any, x86_64_windows: "d558d7e9e810758d9d5453bd6d1e17ded05da5eec0baad9f27af523504e225df"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

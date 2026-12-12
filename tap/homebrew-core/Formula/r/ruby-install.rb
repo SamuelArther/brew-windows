@@ -7,10 +7,12 @@ class RubyInstall < Formula
   head "https://github.com/postmodern/ruby-install.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "45630f5e631bcee2a615c51289fab3335dd2051d9a24e0fe064aab3ae18d7d53"
+    sha256 cellar: :any, x86_64_windows: "d73bba34e50d77c1dfe67052d9f1924e824594e4e155c7bf6a19f8f426e8d8d9"
   end
 
   depends_on "xz"
+
+  deny_network_access!
 
   def install
     system "make", "install", "PREFIX=#{prefix}"

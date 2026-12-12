@@ -12,11 +12,13 @@ class SpiceProtocol < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "230c390e9701b0fe97a7947d3726e7055a2e73bf716699cac2d9827c97c9ba4e"
+    sha256 cellar: :any, x86_64_windows: "41ce7af1fa920365c577c373d2e2513cd7e492f25d97e6d6ddf2521a56e0db1c"
   end
 
   depends_on "meson" => :build
   depends_on "ninja" => :build
+
+  deny_network_access!
 
   def install
     system "meson", "setup", "build", *std_meson_args

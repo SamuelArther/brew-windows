@@ -5,9 +5,10 @@ class Sec < Formula
   sha256 "77fd945980d15ca07f94a9cad6484677f5d3fe8ded5da12ec2c0c444ae7b0994"
   license "GPL-2.0-or-later"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/sec-2.9.4"
-    sha256 cellar: :any, x86_64_windows: "5d5f67d0bc6e85efe3b4a47e04b79614ab2599eeb7ce7c9179f2ef9237bc45d3"
+    sha256 cellar: :any, x86_64_windows: "a8811fa8678ce7c18c371be2ba19d9003488591eda43782dffea973ba6e39b55"
   end
 
   def install

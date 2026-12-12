@@ -11,12 +11,14 @@ class Rhino < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "3fb66744bb178942e78eeb74f98749f00bd134abb4b46208f789102d8837ff9a"
+    sha256 cellar: :any, x86_64_windows: "db1b4ef1b46bd548f3a56d4c4713c80ce7723efac4e2f4c189045d34874adfc1"
   end
 
   depends_on "openjdk@21"
 
   conflicts_with "nut", because: "both install `rhino` binaries"
+
+  deny_network_access!
 
   def install
     libexec.install "rhino-all-#{version}.jar" => "rhino.jar"

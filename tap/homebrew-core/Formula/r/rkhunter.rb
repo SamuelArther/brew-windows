@@ -5,9 +5,10 @@ class Rkhunter < Formula
   sha256 "f750aa3e22f839b637a073647510d7aa3adf7496e21f3c875b7a368c71d37487"
   license "GPL-2.0-or-later"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/rkhunter-1.4.6"
-    sha256 cellar: :any, x86_64_windows: "468842d6a2b1de399db9f0bac9af0218b3c2db4a877843f04bc98c358d2a29bb"
+    sha256 cellar: :any, x86_64_windows: "f549f1424a691c78e7b1d6fea512d510c4670d9f1ab5a83c124728d1356572bf"
   end
 
   def install

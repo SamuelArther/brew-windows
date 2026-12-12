@@ -6,8 +6,10 @@ class Sbtenv < Formula
   license "MIT"
   head "https://github.com/sbtenv/sbtenv.git", branch: "master"
 
+  deny_network_access!
+
   bottle do
-    sha256 cellar: :any, x86_64_windows: "595bd42ac1124303e0608021e46ebf5b64cd2579cadfe3de3c4e37bc33817d7e"
+    sha256 cellar: :any, x86_64_windows: "351432b0745c7892ab153e7bbafd0f382335b3582c277d8830ec85f4dcfeab84"
   end
 
   def install

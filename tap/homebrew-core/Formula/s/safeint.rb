@@ -17,8 +17,10 @@ class Safeint < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "bf969c6c4ee15576176f19f918c67016e42f4864ae85d4f86418120ee2053e1a"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "dc57e654764256faacc89e3f9d596606e5163724e7fc646b48382ac21402ceb4"
   end
+
+  deny_network_access!
 
   def install
     include.install %w[

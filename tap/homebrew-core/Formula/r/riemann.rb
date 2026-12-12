@@ -6,10 +6,12 @@ class Riemann < Formula
   license "EPL-1.0"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "4f560e0439755bffecdabbca077f2a670089e475517c5fd57b8ed565bea6d6c4"
+    sha256 cellar: :any, x86_64_windows: "49e4edbe725d55752ab17c868241fca8771d7ec962ca00763c9af543ec1696d1"
   end
 
   depends_on "openjdk"
+
+  deny_network_access!
 
   def install
     inreplace "bin/riemann", "$top/etc", etc

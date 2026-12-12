@@ -8,7 +8,7 @@ class RobotFrameworkRobocop < Formula
   license "Apache-2.0"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "78cebc73f77ad73668fc78b404cbf621b52c93c0ba7673f9e2750568ffb7e90b"
+    sha256 cellar: :any, x86_64_windows: "64c67b20d3745bde4ef58a6b77e6f322300020b7fe9592edda9909f31ed861f2"
   end
 
   depends_on "pydantic" => :no_linkage
@@ -85,6 +85,8 @@ class RobotFrameworkRobocop < Formula
     url "https://files.pythonhosted.org/packages/f4/8f/4583099c74623e04610d9df01ff58a9217935e88fdbd4b14167ebe99c134/typer-0.29.3.tar.gz"
     sha256 "8189a53bb9684dc551e0b61e71904b323214884f2eb14bfe71aa859ae980d10a"
   end
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

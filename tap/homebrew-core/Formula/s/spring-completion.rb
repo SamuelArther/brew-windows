@@ -6,8 +6,10 @@ class SpringCompletion < Formula
   license "Unlicense"
   head "https://github.com/jacaetevha/spring_bash_completion.git", branch: "master"
 
+  deny_network_access!
+
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "923a13d46efc0d9dd30db3db07b4648c163f0342cad9e614e27570666762d580"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "fce4f4e5fe907e22105762e12d49bb0c57e60797a74e6255d16cafc7cd074d93"
   end
 
   def install

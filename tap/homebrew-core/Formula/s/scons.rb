@@ -9,10 +9,12 @@ class Scons < Formula
   compatibility_version 1
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "11f01d1931f18693520ea53c405d1cf439f884565cb07edc16df43bd3b5cc2fa"
+    sha256 cellar: :any, x86_64_windows: "95492bec8b75c81ca14af80f2dc2bda1e1d9624c058fbadf366f8218947fbb63"
   end
 
   depends_on "python@3.15"
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

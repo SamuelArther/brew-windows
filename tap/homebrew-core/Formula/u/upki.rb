@@ -1,13 +1,13 @@
 class Upki < Formula
   desc "Implements platform-independent browser-grade certificate infrastructure"
   homepage "https://github.com/rustls/upki"
-  url "https://github.com/rustls/upki/archive/refs/tags/v1.0.3.tar.gz"
-  sha256 "427d7d3692ad2ec66b28941dbd8a00b36928ec500b0e35d15d047d2469b721b5"
+  url "https://github.com/rustls/upki/archive/refs/tags/v1.0.5.tar.gz"
+  sha256 "94031325cf49a06a7e7be64473a3a35db93e5809eee86f7109998380897bdba2"
   license any_of: ["Apache-2.0", "MIT"]
   head "https://github.com/rustls/upki.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "2124652d4f5f92f9f2d936d3c8bce0d643693285e55c58ce60de35fc169c2a57"
+    sha256 cellar: :any, x86_64_windows: "e47563896a964e8f1bd1d29bc57fab04b3c94a2021f448ff4b8b9fc6bd326f6e"
   end
 
   depends_on "rust" => :build

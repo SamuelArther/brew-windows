@@ -6,10 +6,12 @@ class Savana < Formula
   license "LGPL-3.0-or-later"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "086ebf0e36fa5dcd17953ef27fe63109f917c05e9167406a06c6344a2d229a76"
+    sha256 cellar: :any, x86_64_windows: "e5b0d3c51e7631e2509a8a6eb31a5a6bed126682b6de48fab34ccff3c2121a03"
   end
 
   depends_on "openjdk"
+
+  deny_network_access!
 
   def install
     # Remove Windows files

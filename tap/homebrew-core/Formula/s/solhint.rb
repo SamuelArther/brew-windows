@@ -6,10 +6,12 @@ class Solhint < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "74706db52336788922b00793b42b950e3f7adecf51d58841c2eb4a68ddca38dc"
+    sha256 cellar: :any, x86_64_windows: "eaf5edb0e142d7ca7552e2e61e186913061b7330edbb3f7544229e1b14ac585a"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

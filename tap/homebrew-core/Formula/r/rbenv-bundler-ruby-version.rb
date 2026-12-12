@@ -8,10 +8,12 @@ class RbenvBundlerRubyVersion < Formula
   head "https://github.com/aripollak/rbenv-bundler-ruby-version.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "4100a118ef651ab8911151b5d34d054bf6c51e3a3388c0cdb2a5ef9f2cffac18"
+    sha256 cellar: :any, x86_64_windows: "80e66c621ffa28b2a440df285f108faa488f7a54193299f5cf26dd8a23449d2f"
   end
 
   depends_on "rbenv"
+
+  deny_network_access!
 
   def install
     prefix.install Dir["*"]

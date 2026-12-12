@@ -9,7 +9,7 @@ class Opendoor < Formula
   revision 1
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "c904156a5ef1542df41c3e75bd60c17c5113b5f85c9f1433d6e2d4e90be781a9"
+    sha256 cellar: :any, x86_64_windows: "02f8b72acfe982aa05c5c3f486989aeec95fea5e43d717cc1410e4e307b212ec"
   end
 
   depends_on "python@3.15"
@@ -44,6 +44,8 @@ class Opendoor < Formula
     type :unofficial
     resolves "https://github.com/stanislav-web/OpenDoor/pull/135"
   end
+
+  allow_network_access! [:build, :test]
 
   def install
     venv = virtualenv_install_with_resources

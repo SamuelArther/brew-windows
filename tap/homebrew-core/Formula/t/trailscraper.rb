@@ -10,7 +10,7 @@ class Trailscraper < Formula
   head "https://github.com/flosell/trailscraper.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "75d00f9faea04038a980ed6e66382be76fcf04e27d4e18f00ad0c469e0b4d3d1"
+    sha256 cellar: :any, x86_64_windows: "3f4383836bd19c264ffb60dbbe68286cb3abb829689b24947f7c2ad65d2c3fdd"
   end
 
   depends_on "python@3.15"
@@ -84,6 +84,8 @@ class Trailscraper < Formula
     url "https://files.pythonhosted.org/packages/e3/05/b17359e1cefb4f909b5e40b1b90a496d987258916dbbf88e842c729f510e/urllib3-2.8.0.tar.gz"
     sha256 "63bf2ead4c879426ebf22ef2a781eeb4aa3b4ae798a0435506f8687fd5bb9b63"
   end
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

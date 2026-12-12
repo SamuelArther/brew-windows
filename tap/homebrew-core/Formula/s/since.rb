@@ -13,8 +13,10 @@ class Since < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "73c6b733cd0d191f38c026c04905cc1dce5599aad23b2a885a8651720bfb347b"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "249875e4617e63013665fd0ae5385cace239e55a4ca38183a7a14d530e41b135"
   end
+
+  deny_network_access!
 
   def install
     bin.mkpath

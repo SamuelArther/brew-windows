@@ -9,7 +9,7 @@ class ReorderPythonImports < Formula
   head "https://github.com/asottile/reorder-python-imports.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "efa627885ef208aeae8faed26de26b685044210eb9c4bcd91c27aaf6e8de6e4b"
+    sha256 cellar: :any, x86_64_windows: "d8e8c9edbb50b3bfe9ce12fae86aaeaa5f06b6b318e0fb0f705269452f5fa729"
   end
 
   depends_on "python@3.15"
@@ -18,6 +18,8 @@ class ReorderPythonImports < Formula
     url "https://files.pythonhosted.org/packages/b5/ac/1223bc31ef2947227fe8c705efd005e6d06170cff33db3ccaef34ab98b69/classify_imports-4.5.0.tar.gz"
     sha256 "83af69ba9d4d05dd15146848d7b2cfa900a8f5cc81f26693688af73e8b199497"
   end
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

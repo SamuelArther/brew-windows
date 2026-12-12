@@ -5,9 +5,10 @@ class Ripmime < Formula
   sha256 "6d551d6b65b4da6c6b8dfd05be8141026cc760ca1fb8a707b7bf96c199c9f52d"
   license "BSD-3-Clause"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/ripmime-1.4.1.0"
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "5fe570e3e1f116689bd537d33841d732791b4d290a6828ab37576b051fde5b1e"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "15e8f15facdb5884d6c0aa906db7f36514439db52de2fe0bd748b4cb6849bfb2"
   end
 
   def install

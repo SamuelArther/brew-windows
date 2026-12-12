@@ -23,12 +23,14 @@ class Saxon < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "bd5136d9d5c39feeb672ca880b9b3c49c617430bb58acf9c639abb3a1669b601"
+    sha256 cellar: :any, x86_64_windows: "0cf56571c75b23e466095731081d361921758116b84c66ec8f428fce291b2525"
   end
 
   no_autobump! because: :incompatible_version_format
 
   depends_on "openjdk"
+
+  deny_network_access!
 
   def install
     libexec.install Dir["*.jar", "doc", "lib", "notices"]

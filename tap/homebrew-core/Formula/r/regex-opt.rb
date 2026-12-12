@@ -11,8 +11,10 @@ class RegexOpt < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "96588b245aad6fadcfb477754327ee7808298097876045071f5c1f3938f616a6"
+    sha256 cellar: :any, x86_64_windows: "cebbc1bbadf549ddfc6aa423c4d9c847445c16b9c0a943a1755ae72799317d6e"
   end
+
+  deny_network_access!
 
   def install
     system "make", "CC=#{ENV.cc}", "CXX=#{ENV.cxx}"

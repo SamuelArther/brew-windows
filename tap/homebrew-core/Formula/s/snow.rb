@@ -12,11 +12,12 @@ class Snow < Formula
   end
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/snow-20130616"
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "a6a3285245e8a30915e93eaf3de50931ac204cdf9a8824f4c5edefc7744369f8"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "3ae74817e345eeb1b28209ba1f27ec1725243ef1fdd762104bb56e76c057e6fd"
   end
 
   conflicts_with "snowflake-cli", because: "both install `snow` binaries"
+
+  deny_network_access!
 
   def install
     # main.c:180:10: error: call to undeclared library function 'strcmp' with type 'int (const char *, const char *)'

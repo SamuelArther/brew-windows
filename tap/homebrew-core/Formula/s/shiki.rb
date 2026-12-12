@@ -6,10 +6,12 @@ class Shiki < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "c1579b6a9b1ad6089ffc4a2b5fef0863f76d8759b52190e25b623b25681befe6"
+    sha256 cellar: :any, x86_64_windows: "7510f7c027a82b26266b5e1fe984610363870659bba59a53cf63b406b704de80"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

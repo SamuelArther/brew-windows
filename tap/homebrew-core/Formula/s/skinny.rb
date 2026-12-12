@@ -6,10 +6,12 @@ class Skinny < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "112c0f91e5d48d35227d1170dc243c11c705eaa5e5ea6f46679dc62e5210ca9c"
+    sha256 cellar: :any, x86_64_windows: "faa297105cd026228244b8f62b3636bc3ae98fc7e3f3085ccb58c42ac82250ad"
   end
 
   depends_on "openjdk"
+
+  deny_network_access!
 
   def install
     inreplace %w[skinny skinny-blank-app/skinny], "/usr/local", HOMEBREW_PREFIX

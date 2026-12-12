@@ -6,9 +6,10 @@ class Trimal < Formula
   license "GPL-3.0-only"
   head "https://github.com/inab/trimal.git", branch: "trimAl"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/trimal-1.5.1"
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "ce248965391f7a9d7f89e95bdacdd06fdb9f8b4dcf511e1b9b6e8bf5e23aeb51"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "c558f7bc15ae9854cf8f76d0b161d5cabe56140f6fbc96346958b3a65a933a24"
   end
 
   def install

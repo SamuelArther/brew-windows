@@ -6,9 +6,10 @@ class Slugify < Formula
   license "MIT"
   head "https://github.com/JabberLabs/slugify.git", branch: "master"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/slugify-1.0.1"
-    sha256 cellar: :any, x86_64_windows: "a1a74e663a5d2fc2cccd378ebee93949b05d61d665931b6985de21abbabc4a15"
+    sha256 cellar: :any, x86_64_windows: "04e956046120174e267049cf5548d53bc328dffc3be97ba8174977b99daa975b"
   end
 
   def install

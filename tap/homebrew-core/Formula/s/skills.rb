@@ -6,10 +6,12 @@ class Skills < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "d617d804a7079dcce6c88bc7f9b06428456d1fa1569e9e1256a22e509add7c0a"
+    sha256 cellar: :any, x86_64_windows: "edc79f2e0b1c8d9e1e88db8348d1e97bcd8f78d3baab27c5bd1ed6da3b93f965"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

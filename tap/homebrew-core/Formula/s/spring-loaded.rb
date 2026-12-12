@@ -7,10 +7,12 @@ class SpringLoaded < Formula
   license "Apache-2.0"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "83c64ffb820de06c058379d3e370292a1d13a3bbd97003385d11bee6a42efc3a"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "ed3feb5ff1b2124ca6ed0ec20092a472513a37c3362fea416ddd5a56ad744404"
   end
 
   depends_on "openjdk" => :test
+
+  deny_network_access!
 
   def install
     (share/"java").install "springloaded-#{version}.RELEASE.jar" => "springloaded.jar"

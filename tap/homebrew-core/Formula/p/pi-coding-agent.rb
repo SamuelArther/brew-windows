@@ -1,12 +1,12 @@
 class PiCodingAgent < Formula
   desc "AI agent toolkit"
   homepage "https://pi.dev/"
-  url "https://registry.npmjs.org/@earendil-works/pi-coding-agent/-/pi-coding-agent-1.8.0.tgz"
-  sha256 "32b0ba6dc151a4ca3ef46384e7a62835df5a785f74f81ba0cf11d7be2a5db6bc"
+  url "https://registry.npmjs.org/@earendil-works/pi-coding-agent/-/pi-coding-agent-1.9.1.tgz"
+  sha256 "35f8dcc9b9b33cdde3411fa2ce8068a9914217a3445a5fbb33d825e68e4f3aa4"
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "87da784cddbf02a51c6aab9f697c679d96c3c52d84e835aef6276e802176ad66"
+    sha256 cellar: :any, x86_64_windows: "2254ebb365e4626cbe34978150505b513990c21adccbbb88174625d20fc441b4"
   end
 
   depends_on "node"
@@ -14,6 +14,8 @@ class PiCodingAgent < Formula
   on_linux do
     depends_on "libxcb"
   end
+
+  allow_network_access! [:build, :test]
 
   def install
     system "npm", "install", *std_npm_args

@@ -9,10 +9,12 @@ class Sshuttle < Formula
   head "https://github.com/sshuttle/sshuttle.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "58620f3eb18756b7b0654610be39cb599147bf2f5f16c994d544843bc7e44a59"
+    sha256 cellar: :any, x86_64_windows: "499979161bd8f62d9f752ce0848570b996aadb218482e481392fa8076ac66ccc"
   end
 
   depends_on "python@3.15"
+
+  allow_network_access! :build
 
   def install
     # Building the docs requires installing

@@ -6,10 +6,12 @@ class Stepci < Formula
   license "MPL-2.0"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "f90607ed67daa368e9af4f6db541326f04326813c7fc4371a0ff9e3dd01551fa"
+    sha256 cellar: :any, x86_64_windows: "9919f5982b32cbc5ddbb315e5b1fe9cb71fce328b936b522ef1b03561302cc2d"
   end
 
   depends_on "node"
+
+  allow_network_access! [:build, :test]
 
   def install
     system "npm", "install", *std_npm_args

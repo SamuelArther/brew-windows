@@ -6,7 +6,7 @@ class Rolldice < Formula
   license "GPL-2.0-only"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "2e8dcf721e3267e12f9ccff504eb1f04bb80633553fe75f55afd046e7459949c"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "513dd6b3c006826dd74d3ec02e41d06a24f086959073762cbf3928d0e52a400c"
   end
 
   uses_from_macos "libedit" # readline's license is incompatible with GPL-2.0-only
@@ -18,6 +18,8 @@ class Rolldice < Formula
     type :unofficial
     resolves "https://github.com/sstrickl/rolldice/pull/25"
   end
+
+  deny_network_access!
 
   def install
     unless OS.mac?

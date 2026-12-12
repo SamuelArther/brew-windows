@@ -6,10 +6,12 @@ class SqlFormatter < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "f34dac61b8f7e429fcf2ce780b7fa0a9f6f1f7a479b9bf5c52ffb513856a2017"
+    sha256 cellar: :any, x86_64_windows: "703b10902d5475e2f1171d1e485170cf17eb9e1817a56acf0d338236eeee8717"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     ENV["NPM_CONFIG_FORCE"] = "1"

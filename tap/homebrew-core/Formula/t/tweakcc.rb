@@ -6,10 +6,12 @@ class Tweakcc < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "a6b3dd50627a5a34f6f436ce8fae09df18ef38dbe7480be06de6de04a6468f27"
+    sha256 cellar: :any, x86_64_windows: "18250d3b0fea3a2b611f9a4ced0ed202128444d867b70ff690d1e6124bd11345"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

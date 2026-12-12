@@ -1,12 +1,12 @@
 class Tele < Formula
   desc "Telegram client for the terminal: a keyboard-first TUI and a CLI"
   homepage "https://github.com/sorokin-vladimir/tele"
-  url "https://github.com/sorokin-vladimir/tele/archive/refs/tags/v2.1.6.tar.gz"
-  sha256 "17046f33991b2226ecad8e55713996cb9d5ab08585cc502868b48282b7d29a29"
+  url "https://github.com/sorokin-vladimir/tele/archive/refs/tags/v2.1.7.tar.gz"
+  sha256 "0822c5728bebbad962fff211ecc0b4c33f491a8cf83636fa18b5005df18f2068"
   license "GPL-3.0-only"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "bdbd5609e0daf204cc67a7729058164e6f3b01a1ccc2d3d168792f5b1b5a4598"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "39309bb2e0e5fbb3f6171c7d81cba3848dd6eb252a61592adec16f038055b04d"
   end
 
   depends_on "go" => :build

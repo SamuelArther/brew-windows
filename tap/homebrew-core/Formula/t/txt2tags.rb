@@ -8,10 +8,12 @@ class Txt2tags < Formula
   license "GPL-2.0-or-later"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "2261d7851f6007d0db2941104d62ff3c4a49711b14329b13cd79d0ab95e97d18"
+    sha256 cellar: :any, x86_64_windows: "439f656e94e6819f63323c33263ed285c82b04cd909fb2fae05c1400c9fabd0d"
   end
 
   depends_on "python@3.15"
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

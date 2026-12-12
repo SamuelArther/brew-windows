@@ -6,8 +6,10 @@ class Scalaenv < Formula
   license "MIT"
   head "https://github.com/scalaenv/scalaenv.git", branch: "master"
 
+  deny_network_access!
+
   bottle do
-    sha256 cellar: :any, x86_64_windows: "492bb4d0953e8678003dcc80a91b550cba19d6d803d11b8346243607139453e7"
+    sha256 cellar: :any, x86_64_windows: "89a595b8c6c98d75afbafc69c26cde6162e6281f9dc8c8c92ec5a617b3e29e3a"
   end
 
   def install

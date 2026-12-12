@@ -5,9 +5,10 @@ class Prettyping < Formula
   sha256 "e8484492e3c704b2460a00b0e417a07ad7112b5f4ad9a211931ee031fe64b4b6"
   license "MIT"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/prettyping-1.1.0"
-    sha256 cellar: :any, x86_64_windows: "4b0ad00c2bf15e404311f60c412f86688ee0994e6fe5c5efd743305242b12aec"
+    sha256 cellar: :any, x86_64_windows: "619110bd6564873c139af16527cb553005f2bb5c50ac02a348d276b754050a8a"
   end
 
   def install

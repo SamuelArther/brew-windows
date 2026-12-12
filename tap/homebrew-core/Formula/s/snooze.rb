@@ -5,9 +5,10 @@ class Snooze < Formula
   sha256 "3a4a2f3f00d42e30647d9af79c8e417990ced6c3f0565474b1ca717938b1e2ab"
   license :public_domain
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/snooze-0.6"
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "b2a8f2114bff739d0c5ac543bbfb9ff152a5448233882ae3d20bd0c4d9863603"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "7cb54cb89b7d5cebd675317ec09079e4080e7966adaa24bccb06b66376a296b1"
   end
 
   def install

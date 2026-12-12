@@ -6,9 +6,10 @@ class SonarCompletion < Formula
   license "Apache-2.0"
   head "https://github.com/a1dutch/sonarqube-bash-completion.git", branch: "master"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/sonar-completion-1.1"
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "9b32e1a0df4853ab47ba7b0082e2f23023759b0d764ac0d6d8c94f8a0514793e"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "c19471d1fc9f2fa0b383dc8f7b523914da9bd5abef83855733b1189bd94a9ccf"
   end
 
   def install

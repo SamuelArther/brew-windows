@@ -1,13 +1,13 @@
 class Stencil < Formula
   desc "Modern living-template engine for evolving repositories"
   homepage "https://stencil.rgst.io"
-  url "https://git.rgst.io/rgst-io/stencil/archive/v3.0.2.tar.gz"
-  sha256 "e9898dd678cd949c8108c4d1bb2ae00fbe1cba64c7b936c9a0fe25e4c9f0680d"
+  url "https://git.rgst.io/rgst-io/stencil/archive/v3.1.0.tar.gz"
+  sha256 "f28734a248160656d1b102b996035a827004ce77eb47b161862b577449978c0f"
   license "Apache-2.0"
   head "https://git.rgst.io/rgst-io/stencil.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "c2c2a28238c414f809e090097bf9ffc2cba8a2217fe4658ef05e1df09c8289d9"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "71e7f689609e9c28be4ed9c7557e006ad745873f32e144cb999748330c44f12e"
   end
 
   depends_on "go" => :build

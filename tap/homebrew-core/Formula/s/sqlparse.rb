@@ -8,10 +8,12 @@ class Sqlparse < Formula
   license "BSD-3-Clause"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "0e2302cbcbfabd25d06939388699dff37b3d2be1032262be7845914a463c3d01"
+    sha256 cellar: :any, x86_64_windows: "261ca124494559614679662e38ad7a4d2f068c2dbd49eaae1d7fbebf915e9a2a"
   end
 
   depends_on "python@3.15"
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

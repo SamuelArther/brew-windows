@@ -7,13 +7,14 @@ class TtyClock < Formula
   head "https://github.com/xorg62/tty-clock.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/tty-clock-2.3"
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "2a18170b94479b0d0f6b1a722bbc5c12f26d5f58127f318648bd3b280c1a6352"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "b3eb81bdfdbe0f8fb3e16ac50bc2d10e461c709d8b43c06132cf9687905b825e"
   end
 
   depends_on "pkgconf" => :build
 
   uses_from_macos "ncurses"
+
+  deny_network_access!
 
   def install
     ENV.append "LDFLAGS", "-lncurses"

@@ -6,10 +6,12 @@ class Shadcn < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "dc1dec8f70aac861744139b347f32ef2431600436bf510a81fbf5e694980190b"
+    sha256 cellar: :any, x86_64_windows: "44f92b5afc8563225d6fc2251ed7e672d7e214639098779654533821b6813ab3"
   end
 
   depends_on "node"
+
+  allow_network_access! [:build, :test]
 
   def install
     system "npm", "install", *std_npm_args

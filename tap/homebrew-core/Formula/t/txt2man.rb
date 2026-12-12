@@ -11,10 +11,12 @@ class Txt2man < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "401912ac06c520962e91b0104b131c808bf6dec944030931fa52df7c01329e32"
+    sha256 cellar: :any, x86_64_windows: "a9e082322d851cef20623e88a950b90f55533d73663cc657db49c9e78aea2158"
   end
 
   depends_on "gawk"
+
+  deny_network_access!
 
   def install
     system "make", "install", "prefix=#{prefix}"

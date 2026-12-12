@@ -1,15 +1,15 @@
 class Nvm < Formula
   desc "Manage multiple Node.js versions"
   homepage "https://github.com/nvm-sh/nvm"
-  url "https://github.com/nvm-sh/nvm/archive/refs/tags/v0.41.0.tar.gz"
-  sha256 "532560c9ecc6ef484279fcc1c600e9346537bc7913b891ffd0ec0caca5072694"
+  url "https://github.com/nvm-sh/nvm/archive/refs/tags/v0.42.0.tar.gz"
+  sha256 "aa3cfce7e2e7f408da315c25b4558be540b1f7372e3894f342be853a1f7e3b4d"
   license "MIT"
   head "https://github.com/nvm-sh/nvm.git", branch: "master"
 
   deny_network_access!
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "ff938973995f8ccb5e104b7ef896940dfc85224ee86c7baa9b96188b0ce17828"
+    sha256 cellar: :any, x86_64_windows: "895bf6c5aff2c516a1ccd11e89ec564033118cca55bf19d1a947fdee4cb34100"
   end
 
   def install

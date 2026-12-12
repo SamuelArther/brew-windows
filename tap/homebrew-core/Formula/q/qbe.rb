@@ -12,9 +12,10 @@ class Qbe < Formula
   end
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/qbe-1.3"
-    sha256 cellar: :any, x86_64_windows: "12ff5d87c95f41871b7112c19bc18763bea91360042b3792c7710a62c26aa2ad"
+    sha256 cellar: :any, x86_64_windows: "78e3ecdd5de4d031e66119c6ab22febedddf71a337d3c3665c99b5151bb4b156"
   end
+
+  deny_network_access!
 
   def install
     system "make", "PREFIX=#{prefix}"

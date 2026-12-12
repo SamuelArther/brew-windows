@@ -6,10 +6,12 @@ class Tpm < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "58e4c0142f7d3aa63780bbc86509f744eec0ede60e3136f11938945fd2c8190f"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "9e0523a62546f0c36804ba5a8b2d820bc141b7b7d75e1b93a06a1d1ee7712d22"
   end
 
   depends_on "tmux"
+
+  deny_network_access!
 
   def install
     pkgshare.install Dir["*"]

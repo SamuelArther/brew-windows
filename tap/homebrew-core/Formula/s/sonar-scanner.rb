@@ -7,10 +7,12 @@ class SonarScanner < Formula
   head "https://github.com/SonarSource/sonar-scanner-cli.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "7e8b317748655aeddce16b029f2230d8a9299da2c514fc04617377c8a52376c6"
+    sha256 cellar: :any, x86_64_windows: "15a6ca47d395f869460c7609d53a14c7e742448c60e67daaeeea27cebebf90d6"
   end
 
   depends_on "openjdk"
+
+  deny_network_access!
 
   def install
     rm_r(Dir["bin/*.bat"])

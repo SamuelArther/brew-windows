@@ -9,7 +9,7 @@ class Remarshal < Formula
   head "https://github.com/remarshal-project/remarshal.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "93b6e0ea17d4059ffbbafc6c9c3da888261cc94bfa8e5a2a1576092fc25b7cb9"
+    sha256 cellar: :any, x86_64_windows: "116b5d0de9034048070962cd31f77999dfc83aef2f90bc6b49b85da884a8dc21"
   end
 
   depends_on "python@3.15"
@@ -57,6 +57,8 @@ class Remarshal < Formula
     url "https://files.pythonhosted.org/packages/36/9d/a40411a475e7d4838994b7f6bcc6bfca9acc5b119ce3a7503608c4428b49/u-msgpack-python-2.8.0.tar.gz"
     sha256 "b801a83d6ed75e6df41e44518b4f2a9c221dc2da4bcd5380e3a0feda520bc61a"
   end
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

@@ -11,10 +11,12 @@ class OrcTools < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "f4608d25d1fb4f91a04ddad8f6ed52822b1fd9d7baacbcd33a560b7f405e81b5"
+    sha256 cellar: :any, x86_64_windows: "e086eae30b3d7032009c15b921859a9397f07bb8a3ce732df7a6660947fbd297"
   end
 
   depends_on "openjdk"
+
+  deny_network_access!
 
   def install
     libexec.install "orc-tools-#{version}-uber.jar"

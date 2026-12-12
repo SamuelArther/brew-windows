@@ -11,11 +11,10 @@ class Cf < Formula
   end
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/cf-1.2.8"
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "4c6b606816fdd6542afe26fcd47c655ddcd066023486b516d785dadb1f4d8fa8"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "a14f14b390e79133019482878a68a94c8df5b745c242a8a17d5988d9cb4fa956"
   end
 
-  conflicts_with "cloudfoundry-cli", because: "both install `cf` binaries"
+  conflicts_with "cloudflare-cli", "cloudfoundry-cli", because: "both install `cf` binaries"
 
   deny_network_access!
 

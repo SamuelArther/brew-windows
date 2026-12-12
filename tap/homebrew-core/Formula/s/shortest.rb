@@ -6,10 +6,12 @@ class Shortest < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "b5094f5558ee8bf662037afdd9a3ee8e83836aa6606eb6a50dc12193a6866f79"
+    sha256 cellar: :any, x86_64_windows: "53d966d0d272c81ad7eb6a7139a4aab78e4b79d1dd60198b713bc262c222b7f2"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

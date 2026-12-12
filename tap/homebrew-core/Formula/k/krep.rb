@@ -1,14 +1,14 @@
 class Krep < Formula
   desc "High-Performance String Search Utility"
   homepage "https://github.com/davidesantangelo/krep"
-  url "https://github.com/davidesantangelo/krep/archive/refs/tags/v3.1.0.tar.gz"
-  sha256 "536342ce821bfaa4afc37c19d96cc54a37755a866b6564dc825be7a0a242a068"
+  url "https://github.com/davidesantangelo/krep/archive/refs/tags/v4.0.0.tar.gz"
+  sha256 "475b6e831c3288544e2fc116011c9d951bf97559a41d3caf7eb9d014488d305d"
   license "BSD-2-Clause"
 
   deny_network_access!
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "c0353a2ab3fdf22802ceae996e25f5a70a87bd36b4af94f3952950f238996f0b"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "4aa42745a01ccfd32187c1d476a7b218a262cf0384f977b1cb44de7695d8b8ac"
   end
 
   def install

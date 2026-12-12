@@ -14,7 +14,7 @@ class SpeedtestCli < Formula
   disable! date: "2027-01-18", because: :unmaintained
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "545f988d7becca97ac0e6167342aaa2f3cd74e14acfc72318efdd38fedab0d5f"
+    sha256 cellar: :any, x86_64_windows: "cffe8a7443b20265b3199dbfdb71aaed2d08496ecb79ff205497de67fa8bc65c"
   end
 
   depends_on "python@3.15"
@@ -37,6 +37,8 @@ class SpeedtestCli < Formula
     type :unofficial
     resolves "https://github.com/sivel/speedtest-cli/pull/808"
   end
+
+  deny_network_access!
 
   def install
     rewrite_shebang detected_python_shebang, "speedtest.py"

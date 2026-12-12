@@ -6,8 +6,10 @@ class RsyncTimeBackup < Formula
   license "MIT"
   head "https://github.com/laurent22/rsync-time-backup.git", branch: "master"
 
+  deny_network_access!
+
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "c3ccddf3376b5a90d964ddd03de93afdd33dce31276544041497ec26a39c471b"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "c41d1413a383f7978803af5c5df09290999b320a59afb0a91d0851494d0c02e2"
   end
 
   def install

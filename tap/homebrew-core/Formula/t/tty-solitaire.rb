@@ -6,11 +6,12 @@ class TtySolitaire < Formula
   license "MIT"
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/tty-solitaire-1.4.1"
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "57be6a152059cac7bde94539cdd9eebd9e4b2abfde13736d2c90e64187a24c8e"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "71adedb9c084831512c4dc9b388c1d6dea92ffba69e061d923d8ade204565128"
   end
 
   uses_from_macos "ncurses"
+
+  deny_network_access!
 
   def install
     system "make"

@@ -6,10 +6,12 @@ class Preevy < Formula
   license "Apache-2.0"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "e89f77873261e31aa3df82ba5518ce032022ba68ee3af9d0984ff301b72045e9"
+    sha256 cellar: :any, x86_64_windows: "76688e97402e9d7eff3c9e5717c49fdeaba060f8fcb3450885da754db319aaa2"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

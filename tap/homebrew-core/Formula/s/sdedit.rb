@@ -12,10 +12,12 @@ class Sdedit < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "21430329ad27b3c121d0dedbe1d9ec6fb4b18ab196be63b64c88abebdb2bde31"
+    sha256 cellar: :any, x86_64_windows: "a821157eb0c3b8f6e73d3549e889c7caa167d7046de81735eb2217f6c5102461"
   end
 
   depends_on "openjdk"
+
+  deny_network_access!
 
   def install
     libexec.install "sdedit-#{version}.jar"

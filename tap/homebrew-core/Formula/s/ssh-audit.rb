@@ -9,10 +9,12 @@ class SshAudit < Formula
   head "https://github.com/jtesta/ssh-audit.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "6ad09d7f50175e9fc53fbebdf251241a36d86c64baca1c966c7410e822980c6b"
+    sha256 cellar: :any, x86_64_windows: "af87351f981ba0917ab7c32c52bef38c8e5b3f4866382412712acb0f5fd4ef66"
   end
 
   depends_on "python@3.15"
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

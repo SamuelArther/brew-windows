@@ -11,7 +11,7 @@ class Scour < Formula
   head "https://github.com/scour-project/scour.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "40116797e77f0209d98a975600221269582ac33d433c6e305474d37c844a83aa"
+    sha256 cellar: :any, x86_64_windows: "454c8f9137c7352a90eadca850a95ac3f13abdfd2ad481d2ad81567614d7583f"
   end
 
   depends_on "python@3.15"
@@ -20,6 +20,8 @@ class Scour < Formula
     url "https://files.pythonhosted.org/packages/94/e7/b2c673351809dca68a0e064b6af791aa332cf192da575fd474ed7d6f16a2/six-1.17.0.tar.gz"
     sha256 "ff70335d468e7eb6ec65b95b99d3a2836546063f63acc5171de367e834932a81"
   end
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

@@ -1,13 +1,13 @@
 class StarlarkRust < Formula
   desc "Rust implementation of the Starlark language"
-  homepage "https://github.com/facebook/starlark-rust"
-  url "https://static.crates.io/crates/starlark_bin/starlark_bin-0.14.0.crate"
-  sha256 "0c33c0ca1ebd9da2f735029e3815a49a593273567315a0e5b22dff4d2899f196"
+  homepage "https://github.com/meta/starlark-rust"
+  url "https://static.crates.io/crates/starlark_bin/starlark_bin-0.14.2.crate"
+  sha256 "8da629094ce8ae2ce370cbc0842981417eb2d5c146e49951441c7f6926e4a827"
   license "Apache-2.0"
-  head "https://github.com/facebook/starlark-rust.git", branch: "main"
+  head "https://github.com/meta/starlark-rust.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "deb7d902f298dff0c33bca8e34aae3d2e16992791a5b4158f3e1b76372725644"
+    sha256 cellar: :any, x86_64_windows: "90ccf4911a3db24c9eb3700e99c16d47d27abf60e7b6cca157d64b8c47d5ac6c"
   end
 
   depends_on "rust" => :build

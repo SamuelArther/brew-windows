@@ -6,9 +6,10 @@ class Shpotify < Formula
   license "MIT"
   head "https://github.com/hnarayanan/shpotify.git", branch: "main"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/shpotify-2.1"
-    sha256 cellar: :any, x86_64_windows: "0353ed446ba32f9943376b8520a8688b22b9be708c08ac2fdbf1a2d84304a058"
+    sha256 cellar: :any, x86_64_windows: "e5004727ddaabcabab85ddfaae49518e63d7285750a74f78fefcb4c088675d74"
   end
 
   def install

@@ -18,9 +18,10 @@ class Speedread < Formula
     end
   end
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/speedread-1.0"
-    sha256 cellar: :any, x86_64_windows: "f620bdf500979c13f448aaac2100eb79be020af04fd5d0ac83c7fbd226c0a3ce"
+    sha256 cellar: :any, x86_64_windows: "e80086ba4f4f1f82c21b5f0cb318794363901ad862dd3313d5d4a886973e29c5"
   end
 
   def install

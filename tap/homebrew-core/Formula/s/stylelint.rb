@@ -6,10 +6,12 @@ class Stylelint < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "be5c26b6a217d6db245555ae0bef60d1ff679cba551598a676bcbb742f282844"
+    sha256 cellar: :any, x86_64_windows: "21c15df1f3b7ba2b0b6ad0b64b1bb69fe2fdf50c0b69e8a0d355bd5702f684e8"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

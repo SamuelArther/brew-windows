@@ -6,10 +6,12 @@ class ReadwiseCli < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "6f2f6f43095b801e5ffbc6ac534993232deebcae58c619aa74d0036ae67d975c"
+    sha256 cellar: :any, x86_64_windows: "4ab782ee848db79e25643e8166465265a7f5230d4ebc9980a3c50cc0cc797d67"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

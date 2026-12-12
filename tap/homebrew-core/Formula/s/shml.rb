@@ -5,8 +5,10 @@ class Shml < Formula
   sha256 "0f0634fe5dd043f5ff52946151584a59b5826acbb268c9d884a166c3196b8f4f"
   license "MIT"
 
+  deny_network_access!
+
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "6a61d7faeeedf922e01dd129d6815bf6e48387332ecd5d6aacf054b1024cb3a3"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "7ef5e0aab30575cd9b9ba36d00beb568b4358a4aa1fd69c2c276c793f8a07c46"
   end
 
   def install

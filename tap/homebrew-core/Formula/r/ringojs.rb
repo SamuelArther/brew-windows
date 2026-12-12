@@ -11,10 +11,12 @@ class Ringojs < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "18016e13e7e3ead2e463f6a983d99a49551d38fbe3ea91dab3ef6600232d6d01"
+    sha256 cellar: :any, x86_64_windows: "de61229649ef1945f310d12175e421d6e2f0440e967a8727b03b66ae58f6fff0"
   end
 
   depends_on "openjdk"
+
+  deny_network_access!
 
   def install
     rm Dir["bin/*.cmd"]

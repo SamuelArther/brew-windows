@@ -1,15 +1,17 @@
 class SupabaseMcpServer < Formula
   desc "MCP Server for Supabase"
   homepage "https://supabase.com/docs/guides/getting-started/mcp"
-  url "https://registry.npmjs.org/@supabase/mcp-server-supabase/-/mcp-server-supabase-0.20.0.tgz"
-  sha256 "e407ea2afcbac2ed11cd71231214d18edda075623bac8a0092cb60d225bd4678"
+  url "https://registry.npmjs.org/@supabase/mcp-server-supabase/-/mcp-server-supabase-0.21.0.tgz"
+  sha256 "68fceccc5fda639df7b1ad79354d0978f063c3115dbf21b7f064245b6ad88785"
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "eb701b998af20013139abf69fcbe718dcb23f759b0f3163b0e8bd5dd320b543f"
+    sha256 cellar: :any, x86_64_windows: "eedcb6f88190a56f30a130c04f337eb762cf0677514f20f0aa752c2a8b9b23c0"
   end
 
   depends_on "node"
+
+  allow_network_access! [:build, :test]
 
   def install
     system "npm", "install", *std_npm_args

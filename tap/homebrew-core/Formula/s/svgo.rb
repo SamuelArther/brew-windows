@@ -6,10 +6,12 @@ class Svgo < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "27c95a1e4fd4b9727afc708bd1d96124109e2316bbc44dc7a9c2e1b89f4fee8d"
+    sha256 cellar: :any, x86_64_windows: "efbb318a37852d2a861d0e86c2000a470b22f1a5f4686200fb18baacdfbec71e"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

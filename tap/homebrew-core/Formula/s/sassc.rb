@@ -11,7 +11,7 @@ class Sassc < Formula
   disable! date: "2027-04-02", because: :repo_archived
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "0a7ceeb0bd9ae1dd83c92911bfa7959cd23738b2828072ba8b5df30e5a710f71"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "de977d1d91be01454d0c60df352addf5cfbc06b3f6dc245232dae468bc7b6b1d"
   end
 
   depends_on "autoconf" => :build
@@ -19,6 +19,8 @@ class Sassc < Formula
   depends_on "libtool" => :build
   depends_on "pkgconf" => :build
   depends_on "libsass"
+
+  deny_network_access!
 
   def install
     system "autoreconf", "--force", "--install", "--verbose"

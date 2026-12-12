@@ -17,9 +17,10 @@ class RustcCompletion < Formula
     end
   end
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/rustc-completion-0.12.1"
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "6975696a5fb9b85fd7c2f663874062164420055774a2f378896892b42c319fb8"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "5b1ea31ca42ccf73e911919ea00502c087ecd69fe17776b4f9aa6ff9bf1421b6"
   end
 
   def install

@@ -8,10 +8,12 @@ class Repren < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "9bab99b8f9757a87fe81a7f241cd119ddbee2e1c470753e43ef508f9597628b0"
+    sha256 cellar: :any, x86_64_windows: "cbb480d8b536d059e5dd5a06a97057e87bfe0b25dab88d968da8336a723ca434"
   end
 
   depends_on "python@3.15"
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

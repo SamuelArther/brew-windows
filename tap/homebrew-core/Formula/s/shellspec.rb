@@ -6,8 +6,10 @@ class Shellspec < Formula
   license "MIT"
   head "https://github.com/shellspec/shellspec.git", branch: "master"
 
+  deny_network_access!
+
   bottle do
-    sha256 cellar: :any, x86_64_windows: "d32dbbc99832c83199829ee64fdb6d8311cf598669e3f7e3b0602a616e80c92d"
+    sha256 cellar: :any, x86_64_windows: "a8f88938c29c9f40589e74ac9b30e3bd2defc9af00efcbce227ce95e2c620a65"
   end
 
   def install

@@ -1,13 +1,13 @@
 class Dasel < Formula
   desc "JSON, YAML, TOML, XML, and CSV query and modification tool"
   homepage "https://daseldocs.tomwright.me"
-  url "https://github.com/TomWright/dasel/archive/refs/tags/v3.12.0.tar.gz"
-  sha256 "1564a6a5b7c8c83a25ba9b54a6f2785de9f082f8e3e56beb581dfbb1573fc63a"
+  url "https://github.com/TomWright/dasel/archive/refs/tags/v3.12.1.tar.gz"
+  sha256 "3f0357137f49afa6239a153082491042f8b196023b6c726bd496f7f45ce62402"
   license "MIT"
   head "https://github.com/TomWright/dasel.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "0914d788a4d8e0e169ec7795fa484f3137c6a739370e16329715726501981f9c"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "0ad36c60b873bcf9edb2f0f5cc35ce3c5c9586d1ce318644f8c5ceac2b538bb3"
   end
 
   depends_on "go" => :build

@@ -1,0 +1,942 @@
+[
+  {
+    "name": "asc",
+    "status": "ok",
+    "seconds": 153
+  },
+  {
+    "name": "babel",
+    "status": "ok",
+    "seconds": 23
+  },
+  {
+    "name": "cargo-binstall",
+    "status": "build",
+    "seconds": 122
+  },
+  {
+    "name": "cf",
+    "status": "ok",
+    "seconds": 17
+  },
+  {
+    "name": "chroma",
+    "status": "ok",
+    "seconds": 11
+  },
+  {
+    "name": "cloudflare-cli",
+    "status": "build",
+    "seconds": 28
+  },
+  {
+    "name": "codex-acp",
+    "status": "ok",
+    "seconds": 88
+  },
+  {
+    "name": "conda-zsh-completion",
+    "status": "ok",
+    "seconds": 26
+  },
+  {
+    "name": "dasel",
+    "status": "ok",
+    "seconds": 24
+  },
+  {
+    "name": "deepline",
+    "status": "ok",
+    "seconds": 75
+  },
+  {
+    "name": "dolt",
+    "status": "build",
+    "seconds": 10
+  },
+  {
+    "name": "dstask",
+    "status": "ok",
+    "seconds": 11
+  },
+  {
+    "name": "ente-cli",
+    "status": "build",
+    "seconds": 208
+  },
+  {
+    "name": "eslint",
+    "status": "ok",
+    "seconds": 26
+  },
+  {
+    "name": "evtx",
+    "status": "ok",
+    "seconds": 93
+  },
+  {
+    "name": "exploitdb",
+    "status": "ok",
+    "seconds": 162
+  },
+  {
+    "name": "fabric-ai",
+    "status": "ok",
+    "seconds": 247
+  },
+  {
+    "name": "fdupes",
+    "status": "ok",
+    "seconds": 33
+  },
+  {
+    "name": "fern-api",
+    "status": "ok",
+    "seconds": 34
+  },
+  {
+    "name": "isort",
+    "status": "ok",
+    "seconds": 557
+  },
+  {
+    "name": "jbang",
+    "status": "test",
+    "seconds": 12
+  },
+  {
+    "name": "ki",
+    "status": "ok",
+    "seconds": 223
+  },
+  {
+    "name": "krep",
+    "status": "ok",
+    "seconds": 12
+  },
+  {
+    "name": "lego",
+    "status": "ok",
+    "seconds": 142
+  },
+  {
+    "name": "libmpdclient",
+    "status": "build",
+    "seconds": 11
+  },
+  {
+    "name": "mac",
+    "status": "ok",
+    "seconds": 33
+  },
+  {
+    "name": "mddog",
+    "status": "build",
+    "seconds": 230
+  },
+  {
+    "name": "micronaut",
+    "status": "ok",
+    "seconds": 230
+  },
+  {
+    "name": "mihomo",
+    "status": "ok",
+    "seconds": 133
+  },
+  {
+    "name": "mongosh",
+    "status": "ok",
+    "seconds": 175
+  },
+  {
+    "name": "mq",
+    "status": "ok",
+    "seconds": 607
+  },
+  {
+    "name": "n8n-mcp",
+    "status": "ok",
+    "seconds": 86
+  },
+  {
+    "name": "notion-mcp-server",
+    "status": "ok",
+    "seconds": 87
+  },
+  {
+    "name": "npq",
+    "status": "ok",
+    "seconds": 35
+  },
+  {
+    "name": "nvm",
+    "status": "ok",
+    "seconds": 8
+  },
+  {
+    "name": "open-code-review",
+    "status": "ok",
+    "seconds": 120
+  },
+  {
+    "name": "opendoor",
+    "status": "ok",
+    "seconds": 120
+  },
+  {
+    "name": "openfast",
+    "status": "ok",
+    "seconds": 623
+  },
+  {
+    "name": "openskills",
+    "status": "ok",
+    "seconds": 12
+  },
+  {
+    "name": "openspec",
+    "status": "build",
+    "seconds": 34
+  },
+  {
+    "name": "orc-tools",
+    "status": "ok",
+    "seconds": 10
+  },
+  {
+    "name": "ovsx",
+    "status": "ok",
+    "seconds": 101
+  },
+  {
+    "name": "pi-coding-agent",
+    "status": "ok",
+    "seconds": 247
+  },
+  {
+    "name": "playwright-cli",
+    "status": "ok",
+    "seconds": 12
+  },
+  {
+    "name": "playwright-mcp",
+    "status": "ok",
+    "seconds": 10
+  },
+  {
+    "name": "preevy",
+    "status": "ok",
+    "seconds": 515
+  },
+  {
+    "name": "prestd",
+    "status": "ok",
+    "seconds": 55
+  },
+  {
+    "name": "prettyping",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "principalmapper",
+    "status": "ok",
+    "seconds": 110
+  },
+  {
+    "name": "prism-cli",
+    "status": "test",
+    "seconds": 65
+  },
+  {
+    "name": "procyon-decompiler",
+    "status": "test",
+    "seconds": 8
+  },
+  {
+    "name": "pscale",
+    "status": "build",
+    "seconds": 30
+  },
+  {
+    "name": "qbe",
+    "status": "ok",
+    "seconds": 8
+  },
+  {
+    "name": "rails-completion",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "rake-completion",
+    "status": "ok",
+    "seconds": 4
+  },
+  {
+    "name": "rammap",
+    "status": "ok",
+    "seconds": 174
+  },
+  {
+    "name": "rapidyaml",
+    "status": "ok",
+    "seconds": 16
+  },
+  {
+    "name": "ratarmount",
+    "status": "build",
+    "seconds": 28
+  },
+  {
+    "name": "rbenv-bundler-ruby-version",
+    "status": "ok",
+    "seconds": 26
+  },
+  {
+    "name": "react-native-cli",
+    "status": "ok",
+    "seconds": 84
+  },
+  {
+    "name": "readwise-cli",
+    "status": "ok",
+    "seconds": 39
+  },
+  {
+    "name": "recoverpy",
+    "status": "test",
+    "seconds": 60
+  },
+  {
+    "name": "redocly-cli",
+    "status": "ok",
+    "seconds": 23
+  },
+  {
+    "name": "regex-opt",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "release-it",
+    "status": "ok",
+    "seconds": 32
+  },
+  {
+    "name": "remarshal",
+    "status": "ok",
+    "seconds": 83
+  },
+  {
+    "name": "reorder-python-imports",
+    "status": "ok",
+    "seconds": 19
+  },
+  {
+    "name": "repomix",
+    "status": "ok",
+    "seconds": 78
+  },
+  {
+    "name": "repren",
+    "status": "ok",
+    "seconds": 51
+  },
+  {
+    "name": "resterm",
+    "status": "ok",
+    "seconds": 174
+  },
+  {
+    "name": "restview",
+    "status": "test",
+    "seconds": 62
+  },
+  {
+    "name": "rfcstrip",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "rhino",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "riemann",
+    "status": "ok",
+    "seconds": 14
+  },
+  {
+    "name": "rig",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "ringojs",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "ripmime",
+    "status": "ok",
+    "seconds": 8
+  },
+  {
+    "name": "rkhunter",
+    "status": "ok",
+    "seconds": 8
+  },
+  {
+    "name": "rmate",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "robot-framework-robocop",
+    "status": "ok",
+    "seconds": 166
+  },
+  {
+    "name": "rolesanywhere-credential-helper",
+    "status": "build",
+    "seconds": 38
+  },
+  {
+    "name": "rolldice",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "rollup",
+    "status": "ok",
+    "seconds": 16
+  },
+  {
+    "name": "rst-lint",
+    "status": "ok",
+    "seconds": 22
+  },
+  {
+    "name": "rsync-time-backup",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "ruby-completion",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "ruby-install",
+    "status": "ok",
+    "seconds": 17
+  },
+  {
+    "name": "rulesync",
+    "status": "ok",
+    "seconds": 140
+  },
+  {
+    "name": "rustc-completion",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "s4cmd",
+    "status": "ok",
+    "seconds": 118
+  },
+  {
+    "name": "saf-cli",
+    "status": "ok",
+    "seconds": 307
+  },
+  {
+    "name": "safeint",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "sanity",
+    "status": "ok",
+    "seconds": 460
+  },
+  {
+    "name": "sassc",
+    "status": "ok",
+    "seconds": 52
+  },
+  {
+    "name": "savana",
+    "status": "ok",
+    "seconds": 10
+  },
+  {
+    "name": "saxon",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "sbtenv",
+    "status": "ok",
+    "seconds": 8
+  },
+  {
+    "name": "scalaenv",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "scalastyle",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "scons",
+    "status": "ok",
+    "seconds": 40
+  },
+  {
+    "name": "scour",
+    "status": "ok",
+    "seconds": 22
+  },
+  {
+    "name": "sdedit",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "sec",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "selecta",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "semtag",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "semver",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "sendemail",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "seqtk",
+    "status": "ok",
+    "seconds": 8
+  },
+  {
+    "name": "serialize",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "sersniff",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "setconf",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "sf",
+    "status": "ok",
+    "seconds": 690
+  },
+  {
+    "name": "sha2",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "shadcn",
+    "status": "ok",
+    "seconds": 287
+  },
+  {
+    "name": "shellspec",
+    "status": "ok",
+    "seconds": 8
+  },
+  {
+    "name": "shiki",
+    "status": "ok",
+    "seconds": 18
+  },
+  {
+    "name": "shml",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "shortest",
+    "status": "ok",
+    "seconds": 66
+  },
+  {
+    "name": "shpotify",
+    "status": "ok",
+    "seconds": 4
+  },
+  {
+    "name": "shunit2",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "simde",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "since",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "sitefetch",
+    "status": "ok",
+    "seconds": 66
+  },
+  {
+    "name": "sjk",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "skaffold",
+    "status": "build",
+    "seconds": 57
+  },
+  {
+    "name": "skills",
+    "status": "ok",
+    "seconds": 13
+  },
+  {
+    "name": "skinny",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "sloc",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "sloccount",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "slugify",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "smartypants",
+    "status": "ok",
+    "seconds": 4
+  },
+  {
+    "name": "snooze",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "snow",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "solhint",
+    "status": "ok",
+    "seconds": 39
+  },
+  {
+    "name": "sonar-completion",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "sonar-scanner",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "spack",
+    "status": "ok",
+    "seconds": 86
+  },
+  {
+    "name": "spark",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "sparse",
+    "status": "ok",
+    "seconds": 21
+  },
+  {
+    "name": "speedread",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "speedtest-cli",
+    "status": "ok",
+    "seconds": 11
+  },
+  {
+    "name": "sphinx-doc",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "spice-protocol",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "spring-completion",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "spring-loaded",
+    "status": "ok",
+    "seconds": 11
+  },
+  {
+    "name": "sql-formatter",
+    "status": "ok",
+    "seconds": 26
+  },
+  {
+    "name": "sqlite-utils",
+    "status": "ok",
+    "seconds": 101
+  },
+  {
+    "name": "sqlparse",
+    "status": "ok",
+    "seconds": 54
+  },
+  {
+    "name": "squirrel-lang",
+    "status": "ok",
+    "seconds": 14
+  },
+  {
+    "name": "ssh-audit",
+    "status": "ok",
+    "seconds": 23
+  },
+  {
+    "name": "sshuttle",
+    "status": "ok",
+    "seconds": 85
+  },
+  {
+    "name": "sslscan",
+    "status": "build",
+    "seconds": 7
+  },
+  {
+    "name": "standard",
+    "status": "ok",
+    "seconds": 81
+  },
+  {
+    "name": "starlark-rust",
+    "status": "ok",
+    "seconds": 239
+  },
+  {
+    "name": "stencil",
+    "status": "ok",
+    "seconds": 137
+  },
+  {
+    "name": "stepci",
+    "status": "ok",
+    "seconds": 108
+  },
+  {
+    "name": "stm32flash",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "storm",
+    "status": "ok",
+    "seconds": 33
+  },
+  {
+    "name": "stripe-cli",
+    "status": "build",
+    "seconds": 4
+  },
+  {
+    "name": "stuntman",
+    "status": "build",
+    "seconds": 118
+  },
+  {
+    "name": "style-dictionary",
+    "status": "ok",
+    "seconds": 65
+  },
+  {
+    "name": "stylelint",
+    "status": "ok",
+    "seconds": 22
+  },
+  {
+    "name": "sub2srt",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "supabase-mcp-server",
+    "status": "ok",
+    "seconds": 37
+  },
+  {
+    "name": "svgo",
+    "status": "ok",
+    "seconds": 19
+  },
+  {
+    "name": "swaks",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "synchrony",
+    "status": "ok",
+    "seconds": 12
+  },
+  {
+    "name": "tele",
+    "status": "ok",
+    "seconds": 162
+  },
+  {
+    "name": "tgv",
+    "status": "build",
+    "seconds": 719
+  },
+  {
+    "name": "threatcl",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "tpm",
+    "status": "ok",
+    "seconds": 29
+  },
+  {
+    "name": "trailscraper",
+    "status": "ok",
+    "seconds": 239
+  },
+  {
+    "name": "trimal",
+    "status": "ok",
+    "seconds": 23
+  },
+  {
+    "name": "triton",
+    "status": "build",
+    "seconds": 39
+  },
+  {
+    "name": "trurl",
+    "status": "ok",
+    "seconds": 8
+  },
+  {
+    "name": "ttf2eot",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "tth",
+    "status": "build",
+    "seconds": 4
+  },
+  {
+    "name": "tty-clock",
+    "status": "ok",
+    "seconds": 8
+  },
+  {
+    "name": "tty-solitaire",
+    "status": "ok",
+    "seconds": 8
+  },
+  {
+    "name": "ttyplot",
+    "status": "ok",
+    "seconds": 8
+  },
+  {
+    "name": "tweakcc",
+    "status": "ok",
+    "seconds": 48
+  },
+  {
+    "name": "twtxt",
+    "status": "ok",
+    "seconds": 157
+  },
+  {
+    "name": "txt2man",
+    "status": "ok",
+    "seconds": 22
+  },
+  {
+    "name": "txt2tags",
+    "status": "ok",
+    "seconds": 27
+  },
+  {
+    "name": "upki",
+    "status": "ok",
+    "seconds": 256
+  },
+  {
+    "name": "worktrunk",
+    "status": "ok",
+    "seconds": 387
+  },
+  {
+    "name": "yorkie",
+    "status": "ok",
+    "seconds": 112
+  },
+  {
+    "name": "zot",
+    "status": "ok",
+    "seconds": 37
+  }
+]

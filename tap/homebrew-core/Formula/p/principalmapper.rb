@@ -9,7 +9,7 @@ class Principalmapper < Formula
   revision 9
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "b96ff438065243c5d9d877e42ee5ad46dec93920dea2ad8567e74160587a8dab"
+    sha256 cellar: :any, x86_64_windows: "e5aa2c77dbabcf23a547b36818356df46d413630e28fc4a0f2e553c2f750fc60"
   end
 
   depends_on "python@3.15"
@@ -61,6 +61,8 @@ class Principalmapper < Formula
     type :backport
     resolves "https://github.com/nccgroup/PMapper/issues/106"
   end
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

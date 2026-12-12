@@ -6,12 +6,14 @@ class Seqtk < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "5f890fedb60ae1c2abf0c7d79f6b4b58fb56fcd04c02f5936c2c6551ffb6903b"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "0304fcef2f52d6b1666a915d3d4123b873c8676725d529043349157336973da4"
   end
 
   on_linux do
     depends_on "zlib-ng-compat"
   end
+
+  deny_network_access!
 
   def install
     system "make"

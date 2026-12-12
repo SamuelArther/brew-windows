@@ -12,9 +12,10 @@ class Sparse < Formula
   end
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/sparse-0.6.4"
-    sha256 cellar: :any, x86_64_windows: "d2b389c961960201175c22c2e51ad2232454e6f5de4c5b483e5d1a44eafc25b5"
+    sha256 cellar: :any, x86_64_windows: "c4a96c2dd293dfb3c55b8a21bd8a8fc6fe5755d404af6bcec6744bfbfe5ec8fc"
   end
+
+  deny_network_access!
 
   def install
     # BSD "install" does not understand the GNU -D flag.

@@ -11,11 +11,13 @@ class Ttyplot < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "f679e24ddf223a69a1082d910ad22908d688f845f750793d8e9a89f9d613fd72"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "3800d0425c9bcb697ddadb1473441d642c9e8fb13b7ac7362094290ced3c0032"
   end
 
   depends_on "pkgconf" => :build
   uses_from_macos "ncurses"
+
+  deny_network_access!
 
   def install
     system "make"

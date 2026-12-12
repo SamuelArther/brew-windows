@@ -6,10 +6,12 @@ class ReactNativeCli < Formula
   license "BSD-3-Clause"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "766a2d9fea7a9cdc8551dab02018c76114c36610bf71db8a74c30f10976085fa"
+    sha256 cellar: :any, x86_64_windows: "ca484e7a6824443cde519771aa392361a8e511251a017318c7e16dfeb245e827"
   end
 
   depends_on "node"
+
+  allow_network_access! [:build, :test]
 
   def install
     system "npm", "install", *std_npm_args

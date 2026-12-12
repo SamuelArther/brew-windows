@@ -9,7 +9,7 @@ class Isort < Formula
   head "https://github.com/PyCQA/isort.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "2fd8ac24c466f6d58c47e52a833783e3b1a03a7d7f59b11b57d9ca025db56ae0"
+    sha256 cellar: :any, x86_64_windows: "fa366f503e354ad1ec97065c24f33a5c6ec3660b92e06badeb23e8bd63b99799"
   end
 
   depends_on "rust" => :build
@@ -19,6 +19,8 @@ class Isort < Formula
     url "https://files.pythonhosted.org/packages/a2/6e/371856a3fb9d31ca8dac321cda606860fa4548858c0cc45d9d1d4ca2628b/mypy_extensions-1.1.0.tar.gz"
     sha256 "52e68efc3284861e772bbcd66823fde5ae21fd2fdb51c62a211403730b916558"
   end
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

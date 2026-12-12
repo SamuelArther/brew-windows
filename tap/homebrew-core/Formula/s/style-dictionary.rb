@@ -6,10 +6,12 @@ class StyleDictionary < Formula
   license "Apache-2.0"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "8482dfe41ec9c4ef98ea74b984a8552519f78aff84de0a3b37b65740833f108d"
+    sha256 cellar: :any, x86_64_windows: "ca333a1657c7c04137f5355caff939875982ef9c3d4616e8ec8d59cf65b9f925"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

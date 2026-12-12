@@ -11,10 +11,12 @@ class ReleaseIt < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "77d5a3553720c4955cdf6d0a9ef577693e36e38087c02eef192c73d7c407520c"
+    sha256 cellar: :any, x86_64_windows: "46d100a5f49163c4cfcd1a628dca5365a1e65be03086f48c063589b33c4a9c48"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

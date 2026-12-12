@@ -9,10 +9,12 @@ class Setconf < Formula
   head "https://github.com/xyproto/setconf.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "5c092cd0f6b357df44b06bf3d6e0f882ef7672247f66bee17d7bb4af069341e8"
+    sha256 cellar: :any, x86_64_windows: "000c492f59f5d146c15dbcf01117ede78e7b74801386cfa2461e69fb7461ade4"
   end
 
   uses_from_macos "python"
+
+  deny_network_access!
 
   def install
     rewrite_shebang detected_python_shebang(use_python_from_path: true), "setconf.py"

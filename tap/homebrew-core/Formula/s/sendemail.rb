@@ -17,8 +17,10 @@ class Sendemail < Formula
     type :unofficial
   end
 
+  deny_network_access!
+
   bottle do
-    sha256 cellar: :any, x86_64_windows: "644b5a61c22d2a4f6ba932ed1eeab564b2b032a7d0e504b11772d1f44c729c8b"
+    sha256 cellar: :any, x86_64_windows: "5424c6b671c6bbf41b06196dbd940e56732e3ac8b6cbb77eb177ceba9f6fd828"
   end
 
   def install

@@ -6,10 +6,12 @@ class Sjk < Formula
   license "Apache-2.0"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "dfbbd79ead361afdbd3e58c7b466d81bb0d9b684d3aa31974c76a1ab7a1952e9"
+    sha256 cellar: :any, x86_64_windows: "17a625e392afc1f8a0945691df4f813ddf58e313ad680d3b6e73489e49f9649d"
   end
 
   depends_on "openjdk"
+
+  deny_network_access!
 
   def install
     libexec.install "sjk-plus-#{version}.jar"

@@ -7,10 +7,12 @@ class Standard < Formula
   head "https://github.com/standard/standard.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "efcc4087dc7dbfc90c134dd59dbc9726fdd4b394f4293968684a3967381bf843"
+    sha256 cellar: :any, x86_64_windows: "8df162f4e5b77af758d69c857e2e4b9d39f6fa58c960bef7d743eb0a17556ecf"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

@@ -10,7 +10,7 @@ class S4cmd < Formula
   head "https://github.com/bloomreach/s4cmd.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "fea663e003b92779f6b822cabf5f90958466e839c000a53e82eb114d8c0328c7"
+    sha256 cellar: :any, x86_64_windows: "9430abfe7bfdf947578cde2bea8b7038c5a9dd09e9c46b51eb65ea39acef52b7"
   end
 
   depends_on "python@3.15"
@@ -54,6 +54,8 @@ class S4cmd < Formula
     url "https://files.pythonhosted.org/packages/e3/05/b17359e1cefb4f909b5e40b1b90a496d987258916dbbf88e842c729f510e/urllib3-2.8.0.tar.gz"
     sha256 "63bf2ead4c879426ebf22ef2a781eeb4aa3b4ae798a0435506f8687fd5bb9b63"
   end
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

@@ -1,15 +1,17 @@
 class Sanity < Formula
   desc "Command-line interface for Sanity"
   homepage "https://www.sanity.io/"
-  url "https://registry.npmjs.org/@sanity/cli/-/cli-8.40.1.tgz"
-  sha256 "84dda263e07c1aba87e7756cececee979f793beeabfb4208f14802720f6649b1"
+  url "https://registry.npmjs.org/@sanity/cli/-/cli-8.41.0.tgz"
+  sha256 "fa517e40f4b6f08dc87ee588fdf190d0fa507037dbbfa5b34aab464b346268f3"
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "6e1e93519ca54fb5cab8e691e9bc7f360280ec88915ca07d4179e2acb7745d15"
+    sha256 cellar: :any, x86_64_windows: "8ad2130e864a5e578182ef8f290abaacb4be564af6887fb0985b35fb36d2c83a"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

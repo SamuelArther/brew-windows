@@ -11,9 +11,10 @@ class Rig < Formula
   # Patch submitted to author by email.
   patch :DATA
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/rig-1.11"
-    sha256 cellar: :any, x86_64_windows: "ba8c09782835d094213bbabe6bb82cc1fff39bbf5ecef96f02c8fd2d926996a0"
+    sha256 cellar: :any, x86_64_windows: "c15d96dd2c891d9a505115cb0c529c16cb470a352bbc2fd9f810adaa7fe6e098"
   end
 
   def install

@@ -7,12 +7,14 @@ class Openfast < Formula
   license "Apache-2.0"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "aca38870c491dbf65dc5ce15b66496b63b20713cb9c7c6edebc90e5a8dcf9b67"
+    sha256 cellar: :any, x86_64_windows: "cfc2f98baef442d720de09a9070fd09d94baaddee927cbea39db35bd0889ae11"
   end
 
   depends_on "cmake" => :build
   depends_on "gcc" # for gfortran
   depends_on "openblas"
+
+  deny_network_access!
 
   def install
     args = %w[

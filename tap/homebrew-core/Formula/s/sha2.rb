@@ -10,8 +10,10 @@ class Sha2 < Formula
   deprecate! date: "2026-06-22", because: :repo_removed
   disable! date: "2027-06-22", because: :repo_removed
 
+  deny_network_access!
+
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "cbfe519b2d2f6b702e9ffc400e956f2364e0c9a17d83fbd6a3951b6233ebe347"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "fb4b2de17d4e94ad10f97c9fc287e78871401f768dbc9e728aed7b833864ab46"
   end
 
   def install

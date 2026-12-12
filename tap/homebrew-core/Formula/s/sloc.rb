@@ -6,10 +6,12 @@ class Sloc < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "814fc0a9e7cea4b5de1ad799f98fa83511a064bac2bd97cd41d10baa0a6c5bb8"
+    sha256 cellar: :any, x86_64_windows: "cade22d260dd8f7a02b0f1bd0b2779b23f0edfc7d58e5b313fcc8459d65b9aee"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

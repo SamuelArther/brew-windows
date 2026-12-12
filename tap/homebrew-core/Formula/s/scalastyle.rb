@@ -13,7 +13,7 @@ class Scalastyle < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "b3922b1dfba85f34e9d22b633be176e0fb1283ebf530979f2cc1da9a2029ac59"
+    sha256 cellar: :any, x86_64_windows: "af825be3dad70a754017fa43823e84c9da25c63394248e9791053d224bf4a0a8"
   end
 
   depends_on "openjdk"
@@ -22,6 +22,8 @@ class Scalastyle < Formula
     url "https://raw.githubusercontent.com/scalastyle/scalastyle/v1.0.0/lib/scalastyle_config.xml"
     sha256 "6ce156449609a375d973cc8384a17524e4538114f1747efc2295cf4ca473d04e"
   end
+
+  deny_network_access!
 
   def install
     libexec.install "scalastyle_2.12-#{version}-batch.jar"

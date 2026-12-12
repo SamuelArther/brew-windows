@@ -7,11 +7,12 @@ class Rmate < Formula
   head "https://github.com/textmate/rmate.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/rmate-1.5.8"
-    sha256 cellar: :any, x86_64_windows: "efc5b494e5d1604c4063288ad538192f102301f53606e7f091bdafc01c1c872c"
+    sha256 cellar: :any, x86_64_windows: "fc56a3ec2dd02db0ff035e9afc0b06379b53dfd99030855b26bd9a44a069401d"
   end
 
   uses_from_macos "ruby"
+
+  deny_network_access!
 
   def install
     bin.install "bin/rmate"

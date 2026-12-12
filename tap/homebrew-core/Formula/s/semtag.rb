@@ -6,12 +6,14 @@ class Semtag < Formula
   license "Apache-2.0"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "30074886759baa9fd83fa65ce3318d6f52bf71323ef85fa965d629bb28bef78c"
+    sha256 cellar: :any, x86_64_windows: "c19e9b35534b09bc0583ace60166e436177b4db4381fcbe925c9b544fb7ea715"
   end
 
   on_macos do
     depends_on "bash" # Needs Bash 4.x>
   end
+
+  deny_network_access!
 
   def install
     bin.install "semtag"

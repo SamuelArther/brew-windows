@@ -1,13 +1,13 @@
 class CondaZshCompletion < Formula
   desc "Zsh completion for conda"
   homepage "https://github.com/conda-incubator/conda-zsh-completion"
-  url "https://github.com/conda-incubator/conda-zsh-completion/archive/refs/tags/v0.11.tar.gz"
-  sha256 "584d5817e276f01f5d789e01ba5c6688667b38d3c9f4ad2cd735a9901e27aa33"
-  license "WTFPL"
+  url "https://github.com/conda-incubator/conda-zsh-completion/archive/refs/tags/v0.13.tar.gz"
+  sha256 "ec0c0665a4051baa25e6ca6a4d7c2aea6bad9684914b766dc404edd32a167a66"
+  license "BSD-3-Clause"
   head "https://github.com/conda-incubator/conda-zsh-completion.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "038b7f1e3e416cc61c52e68af9885b9ad3aba319cadf519847e816fd8d7fa920"
+    sha256 cellar: :any, x86_64_windows: "59a7d172f222c6cc8fec3c5d6fe9d842526a06960b0207c8d0d5d6859b90e776"
   end
 
   uses_from_macos "zsh" => :test
@@ -15,6 +15,7 @@ class CondaZshCompletion < Formula
   deny_network_access!
 
   def install
+    inreplace "_conda", "/opt/homebrew", HOMEBREW_PREFIX
     zsh_completion.install "_conda"
   end
 

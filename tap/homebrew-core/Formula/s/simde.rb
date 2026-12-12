@@ -8,11 +8,13 @@ class Simde < Formula
   head "https://github.com/simd-everywhere/simde.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "3b14060ed869a9a0d48ae9528ab6e3aafb7dc434ed00172c32545bf1857df9e0"
+    sha256 cellar: :any, x86_64_windows: "e0e64d34e56e4ca1700dc4d9ff6e430da50286acaf8c18480de85f913864b6df"
   end
 
   depends_on "meson" => :build
   depends_on "ninja" => :build
+
+  deny_network_access!
 
   def install
     system "meson", "setup", "build", *std_meson_args, "-Dtests=false"

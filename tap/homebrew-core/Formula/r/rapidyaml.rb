@@ -6,12 +6,14 @@ class Rapidyaml < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "026804a48977e0eacb9c72811ea782f99a0a78ed080a057d8cab7a93153e1790"
+    sha256 cellar: :any, x86_64_windows: "289dc010252d735b3017843beaa3a772dc9ed1381b91e19caa9edf37db3e88d8"
   end
 
   depends_on "cmake" => :build
 
   conflicts_with "c4core", because: "both install `c4core` files `include/c4`"
+
+  deny_network_access!
 
   def install
     system "cmake", "-S", ".", "-B", "build", "-DBUILD_SHARED_LIBS=ON", *std_cmake_args

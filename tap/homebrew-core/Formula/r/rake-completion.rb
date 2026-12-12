@@ -11,8 +11,10 @@ class RakeCompletion < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "76a399b31381ab334d3767eb6fd23ebb929bcafc69ab5f30e3645b5c78f7f544"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "50f5674771ba7feef0be1952dc01c08ff65e2e38ce79914bb7dad78ceac979ed"
   end
+
+  deny_network_access!
 
   def install
     bash_completion.install "completion-rake" => "rake"

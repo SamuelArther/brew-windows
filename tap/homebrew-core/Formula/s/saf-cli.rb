@@ -6,10 +6,12 @@ class SafCli < Formula
   license "Apache-2.0"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "e4ebc6eccb4ec300160ce7698c6cff4359b5ff095f8eb6b12cad971c45eabf8a"
+    sha256 cellar: :any, x86_64_windows: "40fd38c869f5c82a8b69427ab2fde60b25dd64e11ebc99dad49f295ce15400f4"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

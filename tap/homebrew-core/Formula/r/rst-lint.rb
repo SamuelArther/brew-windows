@@ -8,7 +8,7 @@ class RstLint < Formula
   license "Unlicense"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "713272adc7686c39a3e153ce299ae73a6e6e7ec568c055a4ef1d2179eb2f9530"
+    sha256 cellar: :any, x86_64_windows: "983c7117941559fd1117911d366f24abd269a43e9db8bd89a999df1e82e259df"
   end
 
   depends_on "python@3.15"
@@ -17,6 +17,8 @@ class RstLint < Formula
     url "https://files.pythonhosted.org/packages/39/a4/5180d9afc57e8fca05601dd652bdff19604c218814037fe90ffc7625a50a/docutils-0.23.tar.gz"
     sha256 "746f5060322511280a1e50eb76846ed6bf2342984b2ac04dc42caa1a8d78799e"
   end
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources
