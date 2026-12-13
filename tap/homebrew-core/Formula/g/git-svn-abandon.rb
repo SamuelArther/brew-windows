@@ -6,9 +6,10 @@ class GitSvnAbandon < Formula
   license "MIT"
   head "https://github.com/nothingmuch/git-svn-abandon.git", branch: "master"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/git-svn-abandon-0.0.1"
-    sha256 cellar: :any, x86_64_windows: "b3683c39d396d7ebccb75c133a9e91ed392dc0d764d712d690cb7ef9d00bd2d2"
+    sha256 cellar: :any, x86_64_windows: "34fbf414b1f1e7bcca57a8156866fbae5c8dc51e1fc284ab881f39b1be7c7b96"
   end
 
   def install

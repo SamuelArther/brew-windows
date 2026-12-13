@@ -7,7 +7,7 @@ class Tofuenv < Formula
   head "https://github.com/tofuutils/tofuenv.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "556c171b5d36bad218aceaf0942b9ef9025a571fce9e0987068542dd54bf21c9"
+    sha256 cellar: :any, x86_64_windows: "56fb23951b382d06d222cb7db476bb0e569ad2274e31ec2326fd2d2340a59e40"
   end
 
   uses_from_macos "jq", since: :sequoia
@@ -18,6 +18,8 @@ class Tofuenv < Formula
   end
 
   conflicts_with "opentofu", "tenv", because: "both install tofu binary"
+
+  allow_network_access! :test
 
   def install
     prefix.install %w[bin lib libexec share]

@@ -9,10 +9,12 @@ class GitTools < Formula
   head "https://github.com/MestreLion/git-tools.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "f0542f83941824d5a0f6f2bc7a2f5af676779ccc129b7a6dd33002708793dfc9"
+    sha256 cellar: :any, x86_64_windows: "48f522fd350273ec6f9b5e8a8bc05167bc58df6776d71a20a005599497fbf5de"
   end
 
   uses_from_macos "python"
+
+  deny_network_access!
 
   def install
     rewrite_shebang detected_python_shebang(use_python_from_path: true), "git-restore-mtime"

@@ -6,11 +6,12 @@ class GitGame < Formula
   license "MIT"
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/git-game-1.3"
-    sha256 cellar: :any, x86_64_windows: "ca25c7936da74f287a7685955b73eedb8c3d2d0c57126130e7d5868605b931fd"
+    sha256 cellar: :any, x86_64_windows: "fd610b33bff9c4fde0a3357239efc78b9e040a67396714b3d79769bf30146671"
   end
 
   uses_from_macos "ruby"
+
+  deny_network_access!
 
   def install
     bin.install "git-game"

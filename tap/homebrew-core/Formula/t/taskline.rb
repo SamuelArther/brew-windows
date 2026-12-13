@@ -6,7 +6,7 @@ class Taskline < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "aa27b21b576313ac0fd4f424707cab63bc860e276390c59ade3d3656b1f504f7"
+    sha256 cellar: :any, x86_64_windows: "3a1c7101b26c17dc12c445a694847d3dd2e28944e75fce1f6c6d2b318e6085e4"
   end
 
   depends_on "node"
@@ -14,6 +14,8 @@ class Taskline < Formula
   on_linux do
     depends_on "xsel"
   end
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

@@ -4,10 +4,11 @@ class Groestlcoin < Formula
   url "https://github.com/Groestlcoin/groestlcoin/releases/download/v32.1/groestlcoin-32.1.tar.gz"
   sha256 "aef409fecb3e6ed69bda4ae3405e0bd86a21e00f5092d6b05368a88917aa9b2b"
   license "MIT"
+  revision 2
   head "https://github.com/groestlcoin/groestlcoin.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "67f03d889c67b23aba3ad40572270157bbedf14f898b6d911b0f70ef7f04532a"
+    sha256 cellar: :any, x86_64_windows: "b926e1b8de8f48e978b1935715fed9f6c2148629a9dd07097eb552770a9e3feb"
   end
 
   depends_on "boost" => :build

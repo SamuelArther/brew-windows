@@ -7,7 +7,7 @@ class Tccutil < Formula
   # Windows-native rewrite (brew-windows' wintools) of a macOS/Linux-only formula.
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "dc127cb6087c083d80b876f8a47e29ca06fb328465f7d50d61cd35c0b51e0977"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "f7c45e67443e3dc569e7d76c4ca359b454fe4a1a3c0ed78e612c2a078881a910"
   end
 
   def install

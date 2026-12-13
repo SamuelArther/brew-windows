@@ -8,7 +8,7 @@ class TorfCli < Formula
   license "GPL-3.0-or-later"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "bdf8b0f51d5844f6da23d0aa94351a4f2897b0cb94ce17f4b1069b2536b511be"
+    sha256 cellar: :any, x86_64_windows: "a0894b26bf4b57d4d58d5dac6e31a43ad5c01f29809c2f4deae96635920edfce"
   end
 
   depends_on "python@3.15"
@@ -22,6 +22,8 @@ class TorfCli < Formula
     url "https://files.pythonhosted.org/packages/85/1f/152db30a4f60142766ea7b16af2cae86b648359f300179d06eb06b079270/torf-4.3.1.tar.gz"
     sha256 "5c17656b2ad379122f2ec97a057398d1ec6a6bfce6f0b6f8ec0799b142493c5a"
   end
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

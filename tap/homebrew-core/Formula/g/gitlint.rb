@@ -9,7 +9,7 @@ class Gitlint < Formula
   revision 1
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "c685af3d43c185184c369e5b23f79c8cd7c56ec3e01e5a1cd0e5c73a64f012a4"
+    sha256 cellar: :any, x86_64_windows: "d72bc2af976696046d72789ffec8aa50f99992036a2338b257421672e1b26a03"
   end
 
   depends_on "python@3.15"
@@ -43,6 +43,8 @@ class Gitlint < Formula
     url "https://files.pythonhosted.org/packages/d9/68/f1b440335057bfce71b6e50a9d09445aa2ecbd08359a337976627b8409e7/tzdata-2026.5.tar.gz"
     sha256 "8cc73c0a0bfca7dbfa59235d60b2eff82231dee33f53d206db1acd9173cfc0a7"
   end
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

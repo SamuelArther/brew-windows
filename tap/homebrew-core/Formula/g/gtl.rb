@@ -6,14 +6,16 @@ class Gtl < Formula
   license "Apache-2.0"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "1b6e66c77b9043b3956a067a109b71e0f4a4fd26849ad4f362a49ab5c633d938"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "0d7a04a7f01212ccb14d220673769ffc56a281d6562ce39b7c8f53e9d25d2dba"
   end
 
   depends_on "boost" => :build
   depends_on "cmake" => :build
 
+  deny_network_access!
+
   def install
-    system "cmake", "-S", ".", "-B", "build", *std_cmake_args
+    system "cmake", "-S", ".", "-B", "build", "-DGTL_BUILD_TESTS=OFF", *std_cmake_args
     system "cmake", "--build", "build"
     system "cmake", "--install", "build"
 

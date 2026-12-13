@@ -4,10 +4,11 @@ class Libheif < Formula
   url "https://github.com/strukturag/libheif/releases/download/v1.23.7/libheif-1.23.7.tar.gz"
   sha256 "f7483e818503ea6224c8863e4a56ac02c7089021a98472c811c12aa19faf2475"
   license "LGPL-3.0-or-later"
+  revision 1
   compatibility_version 1
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "ba7634483e4c2879f38341827ec88b162d3591112319f7eeac2af99589bd572c"
+    sha256 cellar: :any, x86_64_windows: "c9c412df7d31092760b87b1c60e5276537ad966fd98398542725acb6fb0ff5aa"
   end
 
   depends_on "cmake" => :build

@@ -13,9 +13,10 @@ class GitCal < Formula
   end
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/git-cal-0.9.1_1"
-    sha256 cellar: :any, x86_64_windows: "1f283a229ddb736b9202a89d33bad128c7bc426b7915d9a4cdb46051613cf219"
+    sha256 cellar: :any, x86_64_windows: "6eaf647991390866561a0f7257d54004a4b1aa482093fe125d0341f6c5e3c936"
   end
+
+  deny_network_access!
 
   def install
     system "perl", "Makefile.PL", "INSTALL_BASE=#{prefix}", "INSTALLSITEMAN1DIR=#{man1}", "MAN1EXT=1"

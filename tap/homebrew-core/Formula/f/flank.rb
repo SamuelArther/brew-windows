@@ -11,10 +11,12 @@ class Flank < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "90bc3e99ef299c4b5006990d4aefd121505ac6643333a4608c70c22522fb100c"
+    sha256 cellar: :any, x86_64_windows: "f6f43210a0fd298fe1600b54d8b687c5f37439efc6d061d281a8fe6d8cab5cc7"
   end
 
   depends_on "openjdk"
+
+  deny_network_access!
 
   def install
     libexec.install "flank.jar"

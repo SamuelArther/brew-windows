@@ -9,11 +9,12 @@ class GitWhenMerged < Formula
   head "https://github.com/mhagger/git-when-merged.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/git-when-merged-1.2.1"
-    sha256 cellar: :any, x86_64_windows: "a2ee7d34e1515fc15e177cdef3f4aa08181674e59454bbad37217e7f0f5ee179"
+    sha256 cellar: :any, x86_64_windows: "83b70d2c59d2748a0db857cb95b2ba9074ef17d659d4bb13c052ca3c91488515"
   end
 
   uses_from_macos "python"
+
+  deny_network_access!
 
   def install
     rewrite_shebang detected_python_shebang(use_python_from_path: true), "src/git_when_merged.py"

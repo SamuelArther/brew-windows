@@ -6,7 +6,7 @@ class GitRecent < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "b2b9613e0131d21b20913cda48ceeb11043d27996428819fec2b6c8492adb401"
+    sha256 cellar: :any, x86_64_windows: "3e71ff8ded24c7b8e349b70e92808df1a8487ee95d2d064a04782f964b430e75"
   end
 
   depends_on "fzf"
@@ -16,6 +16,8 @@ class GitRecent < Formula
   end
 
   conflicts_with "git-plus", because: "both install `git-recent` binaries"
+
+  deny_network_access!
 
   def install
     bin.install "git-recent"

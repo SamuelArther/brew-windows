@@ -6,10 +6,12 @@ class GitterCli < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "197c7abcb72c24b1865e4d9932c93e7651b88930a8aa8c489bc7dd21e68b9fd8"
+    sha256 cellar: :any, x86_64_windows: "e259d09d36f36c1380b0fa900fa03f0616d18a9b20821a6ee0d069e02e292099"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

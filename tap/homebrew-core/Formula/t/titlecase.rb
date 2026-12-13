@@ -6,9 +6,10 @@ class Titlecase < Formula
   license "MIT"
   head "https://github.com/ap/titlecase.git", branch: "master"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/titlecase-1.015"
-    sha256 cellar: :any, x86_64_windows: "51d0fca1fbd70f32dff27ebf86d207c993ff7167b4467fc0d751242bacbe5c7a"
+    sha256 cellar: :any, x86_64_windows: "985bd1b5fd388786489a6341960738c3d8546dff356d6e6ac96cc002cc1322a0"
   end
 
   def install

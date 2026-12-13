@@ -6,12 +6,13 @@ class GitGerrit < Formula
   license "BSD-3-Clause"
   head "https://github.com/fbzhong/git-gerrit.git", branch: "master"
 
-  bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/git-gerrit-0.3.0"
-    sha256 cellar: :any, x86_64_windows: "ab4765302578686674cdd92c84631a5a9ad5a96e9b3bba2acb88711748fdfe08"
-  end
-
   conflicts_with "gerrit-tools", because: "both install `gerrit-cherry-pick` binaries"
+
+  deny_network_access!
+
+  bottle do
+    sha256 cellar: :any, x86_64_windows: "bd90b160fe3b18dcfd46c8eb1d6aab53773190fb47d481d8240626c9590554f2"
+  end
 
   def install
     prefix.install "bin"

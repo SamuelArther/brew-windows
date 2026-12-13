@@ -7,11 +7,12 @@ class GithubKeygen < Formula
   head "https://github.com/dolmen/github-keygen.git", branch: "release"
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/github-keygen-1.401"
-    sha256 cellar: :any, x86_64_windows: "9821857766adf01a0267d647f6a699df0f3c7abe416bf6ea1a70ed11663f3d43"
+    sha256 cellar: :any, x86_64_windows: "88bbf7aba2fa2e8ce02a576510e9ebe2c67fea01e9171a8fc2aa8d27f512d719"
   end
 
   uses_from_macos "perl"
+
+  deny_network_access!
 
   def install
     bin.install "github-keygen"

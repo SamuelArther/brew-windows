@@ -9,12 +9,14 @@ class GitPlus < Formula
   head "https://github.com/tkrajina/git-plus.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "ed54ea890c1a6b9f4cd85ed3dcd71baffcbe48037a0035b169718300fef42e09"
+    sha256 cellar: :any, x86_64_windows: "d4929227f5419c34f95f0eee4a8707e323ffc885776a2c38e11e6cb5f7d2fd02"
   end
 
   depends_on "python@3.15"
 
   conflicts_with "git-recent", because: "both install `git-recent` binaries"
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

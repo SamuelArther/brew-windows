@@ -8,7 +8,7 @@ class GitFtp < Formula
   head "https://github.com/git-ftp/git-ftp.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "d11c50ebac2e6d2c73871fcc1ffa8f10ece2234f372d2f94992c2ee330f480cf"
+    sha256 cellar: :any, x86_64_windows: "303249b4bee3f6c8ec384563fd767fb66efa278c573b79e231986ea76a468126"
   end
 
   depends_on "pandoc" => :build
@@ -18,6 +18,8 @@ class GitFtp < Formula
   on_linux do
     depends_on "zlib-ng-compat"
   end
+
+  deny_network_access!
 
   def install
     system "make", "prefix=#{prefix}", "install"

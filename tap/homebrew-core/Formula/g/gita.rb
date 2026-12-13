@@ -8,7 +8,7 @@ class Gita < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "5dea34503e6cb8449afc0a798832a803fb23d3e94da64816631a146b58b65d8a"
+    sha256 cellar: :any, x86_64_windows: "d92edb36436e6d482e1129fc35b60064f0ba7a154f44ab7168f8b2e8a6ccc8b6"
   end
 
   depends_on "python@3.15"
@@ -22,6 +22,8 @@ class Gita < Formula
     url "https://files.pythonhosted.org/packages/7d/fa/3944b40b07da9ce895c0e6303a5ab7d53da063554f534556b134a54d6093/packaging-26.3.tar.gz"
     sha256 "94edc256424af38762eb31306eed28beb9f0efc50a8837492c9d6fd6004aed79"
   end
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

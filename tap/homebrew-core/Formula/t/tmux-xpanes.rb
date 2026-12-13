@@ -6,10 +6,12 @@ class TmuxXpanes < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "c8fcd1fdadf38ec1daca9d46d44294ccf3123303eab49131533b110532e89464"
+    sha256 cellar: :any, x86_64_windows: "8031743b81bb7fb9b61207a46b745ce77e0b25b03604c0b0fabb708911626c8d"
   end
 
   depends_on "tmux"
+
+  deny_network_access!
 
   def install
     system "./install.sh", prefix

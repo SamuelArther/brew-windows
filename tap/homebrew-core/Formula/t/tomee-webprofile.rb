@@ -7,10 +7,12 @@ class TomeeWebprofile < Formula
   license "Apache-2.0"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "68572b411eb9f6b2afe3e965998c7fd21831142f37bafbce2e05a71868cad087"
+    sha256 cellar: :any, x86_64_windows: "197911a6cd35f010f363e936de063e74c7acea2258ddd78083d8122b56397952"
   end
 
   depends_on "openjdk"
+
+  deny_network_access!
 
   def install
     # Remove Windows scripts

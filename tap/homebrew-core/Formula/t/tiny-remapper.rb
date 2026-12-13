@@ -11,7 +11,7 @@ class TinyRemapper < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "78ee5dbf126f08d57693f52f05a718dbfc815a465b403770a00196dd20dd3225"
+    sha256 cellar: :any, x86_64_windows: "76639549b2f831be4804a5009999c610049d5c788ece07940dbbc024216a9c10"
   end
 
   # TODO: Switch back to `openjdk` once a release bundles an ASM that supports
@@ -22,6 +22,8 @@ class TinyRemapper < Formula
   def openjdk
     Formula["openjdk@25"]
   end
+
+  deny_network_access!
 
   def install
     libexec.install "tiny-remapper-#{version}-fat.jar"

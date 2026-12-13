@@ -3,12 +3,12 @@ class Gixy < Formula
 
   desc "NGINX configuration static analyzer focused on security"
   homepage "https://gixy.getpagespeed.com/"
-  url "https://files.pythonhosted.org/packages/b8/3a/e216b5d034fdd8ad8ac27e94734fb1864501056e2e9d316acc971d0f2a44/gixy_ng-0.2.66.tar.gz"
-  sha256 "dc265c7967f3114882d3e4f725d81d0b86cd7ec0659b0a375061d08ae054a7ca"
+  url "https://files.pythonhosted.org/packages/97/5c/a736f0c167fde94217a177078aa8e15abe5bd568b950b75e659cb37f3e08/gixy_ng-0.2.71.tar.gz"
+  sha256 "66ef691f6af31b3d041aeba3817940c52faabfcb9eef186519a216ec3263ed4d"
   license "MPL-2.0"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "f536b8780490bdb21306e3dbd3b7e64a2b9989d9c436a2350faf64186b5059b8"
+    sha256 cellar: :any, x86_64_windows: "420df96fc4afdc3e5dc544514bee86c1f892cdecb8c5cf90afdf9c0f61a3b513"
   end
 
   depends_on "python@3.15"
@@ -32,6 +32,8 @@ class Gixy < Formula
     url "https://files.pythonhosted.org/packages/51/ed/f5200aa4f5c022ff149e136ef8bc2e6173c0558d3fd94088a0359c1503c3/ngxparse-0.5.17.tar.gz"
     sha256 "d334e03d004086ff571f8607d0db59ce66ed28316662ef6ed16a4cc35bcf312a"
   end
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

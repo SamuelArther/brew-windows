@@ -6,11 +6,12 @@ class Grt < Formula
   license "MIT"
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/grt-0.2.4"
-    sha256 cellar: :any, x86_64_windows: "7e677995857ed5f9fac2540dd13b9a416289a2a6a41af610de14343570aa4efe"
+    sha256 cellar: :any, x86_64_windows: "eae71b6456cc5d21fa1c939f265acd0d9da437499eb46f3c991b2367e7e42cda"
   end
 
   depends_on "cmake" => :build
+
+  deny_network_access!
 
   def install
     args = %w[

@@ -7,8 +7,7 @@ class GitExtras < Formula
   head "https://github.com/tj/git-extras.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/git-extras-7.5.0"
-    sha256 cellar: :any, x86_64_windows: "67a4ce51fc45cd7b90ad5958d5c90ac48280127e0a8989d3461f4c2f84c14489"
+    sha256 cellar: :any, x86_64_windows: "8af1de8e58d4bd40ed4ad53debe58e3242ec1645b127e7fa8857382008c8c36d"
   end
 
   on_linux do
@@ -20,6 +19,8 @@ class GitExtras < Formula
   conflicts_with "git-standup", because: "both install `git-standup` binaries"
   conflicts_with "git-sync", because: "both install a `git-sync` binary"
   conflicts_with "ugit", because: "both install `git-undo` binaries"
+
+  deny_network_access!
 
   def install
     system "make", "PREFIX=#{prefix}", "COMPL_DIR=#{bash_completion}", "INSTALL_VIA=brew", "install"

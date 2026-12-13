@@ -1,0 +1,512 @@
+[
+  {
+    "name": "acryl",
+    "status": "ok",
+    "seconds": 15
+  },
+  {
+    "name": "asc",
+    "status": "ok",
+    "seconds": 170
+  },
+  {
+    "name": "bacon",
+    "status": "ok",
+    "seconds": 353
+  },
+  {
+    "name": "bitcoin",
+    "status": "ok",
+    "seconds": 1454
+  },
+  {
+    "name": "capnp",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "chdig",
+    "status": "ok",
+    "seconds": 425
+  },
+  {
+    "name": "codex-acp",
+    "status": "ok",
+    "seconds": 62
+  },
+  {
+    "name": "deepline",
+    "status": "ok",
+    "seconds": 62
+  },
+  {
+    "name": "dependency-check",
+    "status": "ok",
+    "seconds": 75
+  },
+  {
+    "name": "dogwood",
+    "status": "ok",
+    "seconds": 481
+  },
+  {
+    "name": "dstask",
+    "status": "ok",
+    "seconds": 13
+  },
+  {
+    "name": "eas-cli",
+    "status": "ok",
+    "seconds": 187
+  },
+  {
+    "name": "effectcraft-cli",
+    "status": "ok",
+    "seconds": 2233
+  },
+  {
+    "name": "f2",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "fabric-ai",
+    "status": "ok",
+    "seconds": 168
+  },
+  {
+    "name": "fast_float",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "fern-api",
+    "status": "ok",
+    "seconds": 18
+  },
+  {
+    "name": "figcraft-cli",
+    "status": "build",
+    "seconds": 7
+  },
+  {
+    "name": "flake8",
+    "status": "ok",
+    "seconds": 37
+  },
+  {
+    "name": "flamebearer",
+    "status": "ok",
+    "seconds": 18
+  },
+  {
+    "name": "flamegraph",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "flank",
+    "status": "ok",
+    "seconds": 13
+  },
+  {
+    "name": "flawfinder",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "frei0r",
+    "status": "ok",
+    "seconds": 58
+  },
+  {
+    "name": "gifsicle",
+    "status": "ok",
+    "seconds": 23
+  },
+  {
+    "name": "git-archive-all",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "git-cal",
+    "status": "ok",
+    "seconds": 8
+  },
+  {
+    "name": "git-delete-merged-branches",
+    "status": "ok",
+    "seconds": 96
+  },
+  {
+    "name": "git-extras",
+    "status": "ok",
+    "seconds": 20
+  },
+  {
+    "name": "git-fixup",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "git-fresh",
+    "status": "ok",
+    "seconds": 8
+  },
+  {
+    "name": "git-ftp",
+    "status": "ok",
+    "seconds": 12
+  },
+  {
+    "name": "git-game",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "git-gerrit",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "git-imerge",
+    "status": "ok",
+    "seconds": 26
+  },
+  {
+    "name": "git-integration",
+    "status": "ok",
+    "seconds": 10
+  },
+  {
+    "name": "git-machete",
+    "status": "ok",
+    "seconds": 18
+  },
+  {
+    "name": "git-octopus",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "git-open",
+    "status": "ok",
+    "seconds": 4
+  },
+  {
+    "name": "git-plus",
+    "status": "ok",
+    "seconds": 15
+  },
+  {
+    "name": "git-quick-stats",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "git-recent",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "git-remote-codecommit",
+    "status": "ok",
+    "seconds": 79
+  },
+  {
+    "name": "git-revise",
+    "status": "ok",
+    "seconds": 77
+  },
+  {
+    "name": "git-secrets",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "git-split-diffs",
+    "status": "ok",
+    "seconds": 24
+  },
+  {
+    "name": "git-standup",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "git-svn-abandon",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "git-tools",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "git-town",
+    "status": "build",
+    "seconds": 44
+  },
+  {
+    "name": "git-when-merged",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "gita",
+    "status": "ok",
+    "seconds": 62
+  },
+  {
+    "name": "github-keygen",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "gitlab-ci-local",
+    "status": "build",
+    "seconds": 11
+  },
+  {
+    "name": "gitlint",
+    "status": "ok",
+    "seconds": 64
+  },
+  {
+    "name": "gitmoji",
+    "status": "ok",
+    "seconds": 52
+  },
+  {
+    "name": "gitter-cli",
+    "status": "ok",
+    "seconds": 20
+  },
+  {
+    "name": "gixy",
+    "status": "ok",
+    "seconds": 42
+  },
+  {
+    "name": "glom",
+    "status": "ok",
+    "seconds": 99
+  },
+  {
+    "name": "google-colab-cli",
+    "status": "build",
+    "seconds": 29
+  },
+  {
+    "name": "gradle@8",
+    "status": "ok",
+    "seconds": 105
+  },
+  {
+    "name": "grails",
+    "status": "test",
+    "seconds": 143
+  },
+  {
+    "name": "greenmask",
+    "status": "ok",
+    "seconds": 53
+  },
+  {
+    "name": "groestlcoin",
+    "status": "ok",
+    "seconds": 985
+  },
+  {
+    "name": "grt",
+    "status": "ok",
+    "seconds": 122
+  },
+  {
+    "name": "gtl",
+    "status": "ok",
+    "seconds": 160
+  },
+  {
+    "name": "keploy",
+    "status": "build",
+    "seconds": 53
+  },
+  {
+    "name": "labctl",
+    "status": "ok",
+    "seconds": 35
+  },
+  {
+    "name": "libheif",
+    "status": "ok",
+    "seconds": 327
+  },
+  {
+    "name": "lux-cli",
+    "status": "build",
+    "seconds": 112
+  },
+  {
+    "name": "mcp-publisher",
+    "status": "ok",
+    "seconds": 45
+  },
+  {
+    "name": "mcp-remote",
+    "status": "ok",
+    "seconds": 27
+  },
+  {
+    "name": "ncc",
+    "status": "ok",
+    "seconds": 13
+  },
+  {
+    "name": "openspec",
+    "status": "build",
+    "seconds": 31
+  },
+  {
+    "name": "pi-coding-agent",
+    "status": "ok",
+    "seconds": 177
+  },
+  {
+    "name": "pygobject3",
+    "status": "build",
+    "seconds": 169
+  },
+  {
+    "name": "r-rig",
+    "status": "ok",
+    "seconds": 479
+  },
+  {
+    "name": "rulesync",
+    "status": "ok",
+    "seconds": 77
+  },
+  {
+    "name": "rungvx",
+    "status": "build",
+    "seconds": 49
+  },
+  {
+    "name": "ryl",
+    "status": "build",
+    "seconds": 11
+  },
+  {
+    "name": "serie",
+    "status": "ok",
+    "seconds": 141
+  },
+  {
+    "name": "sleepytoken",
+    "status": "ok",
+    "seconds": 63
+  },
+  {
+    "name": "soundcraft-cli",
+    "status": "ok",
+    "seconds": 213
+  },
+  {
+    "name": "taskline",
+    "status": "ok",
+    "seconds": 143
+  },
+  {
+    "name": "taze",
+    "status": "ok",
+    "seconds": 24
+  },
+  {
+    "name": "tccutil",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "tele",
+    "status": "ok",
+    "seconds": 173
+  },
+  {
+    "name": "termaid",
+    "status": "ok",
+    "seconds": 107
+  },
+  {
+    "name": "tiny-remapper",
+    "status": "ok",
+    "seconds": 11
+  },
+  {
+    "name": "titlecase",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "tllist",
+    "status": "ok",
+    "seconds": 8
+  },
+  {
+    "name": "tmex",
+    "status": "ok",
+    "seconds": 23
+  },
+  {
+    "name": "tmux-xpanes",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "tmuxinator-completion",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "tofuenv",
+    "status": "ok",
+    "seconds": 8
+  },
+  {
+    "name": "tomee-plus",
+    "status": "ok",
+    "seconds": 18
+  },
+  {
+    "name": "tomee-webprofile",
+    "status": "ok",
+    "seconds": 13
+  },
+  {
+    "name": "topydo",
+    "status": "ok",
+    "seconds": 121
+  },
+  {
+    "name": "torf-cli",
+    "status": "ok",
+    "seconds": 30
+  },
+  {
+    "name": "unciv",
+    "status": "ok",
+    "seconds": 13
+  },
+  {
+    "name": "vnu",
+    "status": "ok",
+    "seconds": 8
+  },
+  {
+    "name": "zensical",
+    "status": "ok",
+    "seconds": 1067
+  }
+]

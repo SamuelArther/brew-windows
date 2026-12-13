@@ -1,8 +1,8 @@
 class Gifsicle < Formula
   desc "GIF image/animation creator/editor"
   homepage "https://www.lcdf.org/gifsicle/"
-  url "https://www.lcdf.org/gifsicle/gifsicle-1.98.tar.gz"
-  sha256 "e9d4cc0816db95c64d32e79f778836db0f1f7eb15868490bd330104e5146b66e"
+  url "https://www.lcdf.org/gifsicle/gifsicle-1.100.tar.gz"
+  sha256 "abc59ee738c8c09d97a5b5e473d00cb43316dbe4af941c4c2840e32ca01df386"
   license "GPL-2.0-only"
 
   livecheck do
@@ -11,7 +11,7 @@ class Gifsicle < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "8c5f00e8f1d030bfafe496705fa484f926973ac20207d16fade64a2a5ef4f690"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "a65504fc59b780e2402de248c02619c014a0da849d318f6952129fcfc02d1796"
   end
 
   head do

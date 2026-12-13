@@ -8,8 +8,10 @@ class GitOctopus < Formula
   deprecate! date: "2025-12-14", because: :repo_archived
   disable! date: "2026-12-14", because: :repo_archived
 
+  deny_network_access!
+
   bottle do
-    sha256 cellar: :any, x86_64_windows: "2dde1b25b013122b7363ea60d8c186d159c085f88385894f3fe5f47910fa5c5e"
+    sha256 cellar: :any, x86_64_windows: "6b2d1b06f453c8de2d64cd8845bcc9229eb6fbfc43dcebae0ca92bca58fd9f07"
   end
 
   def install

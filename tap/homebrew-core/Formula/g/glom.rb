@@ -8,7 +8,7 @@ class Glom < Formula
   license "BSD-3-Clause"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "f5011f925bca7ff4b7ce7a02e595c80cafe5b5092ffc913613a3875467ad95bb"
+    sha256 cellar: :any, x86_64_windows: "c26f0765cf584773e82e7d3703de95a41da7a478a16f8e01a5583f3760f638d2"
   end
 
   depends_on "python@3.15"
@@ -27,6 +27,8 @@ class Glom < Formula
     url "https://files.pythonhosted.org/packages/53/fd/f84f0600bd72953d5a322f0dedbd4f900e2cedab718e6b6a093ae2d16aae/face-26.0.1.tar.gz"
     sha256 "8183d94bc248baaea855a9f8445f97a22a9988908e60abddccc6e251da77c4c6"
   end
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

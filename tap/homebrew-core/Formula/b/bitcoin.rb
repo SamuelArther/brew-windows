@@ -8,6 +8,7 @@ class Bitcoin < Formula
     "BSD-3-Clause", # src/crc32c, src/leveldb
     "BSL-1.0", # src/tinyformat.h
   ]
+  revision 2
   compatibility_version 1
   head "https://github.com/bitcoin/bitcoin.git", branch: "master"
 
@@ -17,7 +18,7 @@ class Bitcoin < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "bf87282c163532abb01a65061516daf912a6045de68592138c8a0631bd7788f0"
+    sha256 cellar: :any, x86_64_windows: "b517f16da9a32ebf0f45826e9216ac6354af5bfcc609be4a74fd5511a0e213a2"
   end
 
   depends_on "boost" => :build

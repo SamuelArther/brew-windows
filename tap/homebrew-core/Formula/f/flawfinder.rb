@@ -12,10 +12,12 @@ class Flawfinder < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "2abae007bb803d2e90ae9761a442d12d0d658753bf5d6fd04cf204b2eb28d551"
+    sha256 cellar: :any, x86_64_windows: "06088aba53860344871127fe87ab81f93749d06f8ed539654db2fa1dcde9b5ba"
   end
 
   uses_from_macos "python"
+
+  deny_network_access!
 
   def install
     system "make", "prefix=#{prefix}", "install"

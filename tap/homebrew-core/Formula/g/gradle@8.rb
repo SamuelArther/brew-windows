@@ -1,8 +1,8 @@
 class GradleAT8 < Formula
   desc "Open-source build automation tool based on the Groovy and Kotlin DSL"
   homepage "https://www.gradle.org/"
-  url "https://services.gradle.org/distributions/gradle-8.14.8-all.zip"
-  sha256 "34b008b7b744e4d12468e97ba03c572d0cd786fd0334e61e0171ea3d1a566b73"
+  url "https://services.gradle.org/distributions/gradle-8.14.9-all.zip"
+  sha256 "03b5f470430443797780e50294008d7fc61d4a289ae77ef22b1304751da12d14"
   license "Apache-2.0"
   compatibility_version 1
 
@@ -12,13 +12,15 @@ class GradleAT8 < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "a8d4ebd72f03f260fa8088d04ee8db2057bd87cf228e8f36a787b82566cbf42c"
+    sha256 cellar: :any, x86_64_windows: "4fdf5b62afe2a96d1c60d5ec811973c1fc5c81dbc03569ebc7fcf0588d057798"
   end
 
   keg_only :versioned_formula
 
   # https://github.com/gradle/gradle/blob/master/platforms/documentation/docs/src/docs/userguide/releases/compatibility.adoc
   depends_on "openjdk@21"
+
+  allow_network_access! :test
 
   def install
     rm(Dir["bin/*.bat"])

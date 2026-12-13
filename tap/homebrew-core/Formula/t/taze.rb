@@ -7,10 +7,12 @@ class Taze < Formula
   head "https://github.com/antfu-collective/taze.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "053e70d7ff862f99da8c5063a70cab50503e64ed41a5f0dfe977b1090ba614eb"
+    sha256 cellar: :any, x86_64_windows: "efd6cf473c2d74be0d3c4da786d2d8c0e3813ec8efd65243af4efc62b75c93e8"
   end
 
   depends_on "node"
+
+  allow_network_access! [:build, :test]
 
   def install
     system "npm", "install", *std_npm_args

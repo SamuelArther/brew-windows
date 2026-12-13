@@ -8,10 +8,12 @@ class FastFloat < Formula
   head "https://github.com/fastfloat/fast_float.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "a1f3140bc1e1db1d61d03501e0068fcaf99a453e8a521390e592927d3a368b4b"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "bce1e1c4c2233dd43bcb8b5acf8fbfdef146861eb6e15d2f658d96532db9a47d"
   end
 
   depends_on "cmake" => :build
+
+  conflicts_with "thors-anvil", because: "thors-anvil ships its own copy of fast_float"
 
   deny_network_access!
 

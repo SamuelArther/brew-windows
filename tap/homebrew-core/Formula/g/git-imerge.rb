@@ -17,10 +17,12 @@ class GitImerge < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "dd46c402ce69ff961a1a75218774bfe62635250c0de92d1da6fc48bf27f2b809"
+    sha256 cellar: :any, x86_64_windows: "e75546647e0065d1e062e37480287ade41bae04749731c4953061c8034a59caa"
   end
 
   depends_on "python@3.15"
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

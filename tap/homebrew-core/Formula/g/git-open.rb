@@ -5,9 +5,10 @@ class GitOpen < Formula
   sha256 "a1217e9b0a76382a96afd33ecbacad723528ec1116381c22a17cc7458de23701"
   license "MIT"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/git-open-1.3"
-    sha256 cellar: :any, x86_64_windows: "9961940a8b9f8affd47a48ed70698a4a8a09154bc00929726086232c8e05e7e8"
+    sha256 cellar: :any, x86_64_windows: "42da8c5e7a03f76457e1384b87d518fe3991b4873c80365a48b344fa6de9444a"
   end
 
   def install

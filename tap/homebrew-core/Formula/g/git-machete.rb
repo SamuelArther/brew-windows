@@ -8,10 +8,12 @@ class GitMachete < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "94d605b4db495b93c0310716deb969dd86e5e54cac0d8a0d42fa5897f43477b5"
+    sha256 cellar: :any, x86_64_windows: "ca8250738320237f33126edcfef0a9db95564c06805833c0be6c24d6d8989f51"
   end
 
   depends_on "python@3.15"
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

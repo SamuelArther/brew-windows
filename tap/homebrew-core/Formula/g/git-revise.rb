@@ -9,10 +9,12 @@ class GitRevise < Formula
   head "https://github.com/mystor/git-revise.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "48a389a422a65139d81cda4f7fd78d489bf178e12253ad22b1cc3e55221c1d6e"
+    sha256 cellar: :any, x86_64_windows: "9e189c96132080c0405dcc2c35e75448ed4791a7f7fdfb9c07476918a099561c"
   end
 
   depends_on "python@3.15"
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

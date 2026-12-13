@@ -6,10 +6,12 @@ class Tmex < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "0b174127f149f35eb98c50fa2571c8aa81f5b91712bfb5a44558529f6b57ea57"
+    sha256 cellar: :any, x86_64_windows: "b32cd2fe7b1a01987448f177cd32f22ea83ac54eb47cbf79e986c070763ca1f7"
   end
 
   depends_on "tmux"
+
+  deny_network_access!
 
   def install
     bin.install "tmex"

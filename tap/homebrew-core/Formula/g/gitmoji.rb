@@ -6,10 +6,12 @@ class Gitmoji < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "9fa94d902dca87ced81c22c548e3881994679acd5c3879d15c89b9a41dc2d032"
+    sha256 cellar: :any, x86_64_windows: "a907bcc64ff28b9ae370910dcdcfca37b4c99f632281fe95ec269757e8e86525"
   end
 
   depends_on "node"
+
+  allow_network_access! [:build, :test]
 
   def install
     system "npm", "install", *std_npm_args

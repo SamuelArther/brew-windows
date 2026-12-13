@@ -6,9 +6,10 @@ class GitFixup < Formula
   license "ISC"
   head "https://github.com/keis/git-fixup.git", branch: "master"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/git-fixup-1.6.1"
-    sha256 cellar: :any, x86_64_windows: "f645924efa404b98eb07378abfa22697dd8bbaf7915666d958320d5141e045f0"
+    sha256 cellar: :any, x86_64_windows: "095cd763391578c9ff9c12ad005abcdacf0594a0976eb4a423d4435950cee48d"
   end
 
   def install

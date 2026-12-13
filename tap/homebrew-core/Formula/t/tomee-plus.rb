@@ -7,10 +7,12 @@ class TomeePlus < Formula
   license "Apache-2.0"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "91cb64ea7a7a45e93b8da5ff33a298f57397fb2218df5d3e57131156f7f0afcc"
+    sha256 cellar: :any, x86_64_windows: "2fe3db139e347de2ee5e32c785e76f11f8da6b06a2edd61e36ae962c029e1b7a"
   end
 
   depends_on "openjdk"
+
+  deny_network_access!
 
   def install
     # Remove Windows scripts

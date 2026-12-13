@@ -8,10 +8,12 @@ class Flamegraph < Formula
   head "https://github.com/brendangregg/FlameGraph.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "efb6ca5d5d8566621e90050d00164008a2446f8fe09da6215f7bd2307063f13a"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "6444a6a6d7c21c53759c63cd98b49c79802112192cc0a6c098dc1f868d0038f6"
   end
 
   uses_from_macos "perl"
+
+  deny_network_access!
 
   def install
     bin.install "flamegraph.pl", "difffolded.pl"

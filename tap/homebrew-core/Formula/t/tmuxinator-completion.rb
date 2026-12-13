@@ -12,8 +12,10 @@ class TmuxinatorCompletion < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "754073168eee887e17002d6b68a6172c21d18756dec8bb72489adf5c958815b6"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "6b8e1d61072ca62e81bacfb1e35c65e6499ec659d31c66ac8983d70311053ddc"
   end
+
+  deny_network_access!
 
   def install
     bash_completion.install "completion/tmuxinator.bash" => "tmuxinator"

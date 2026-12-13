@@ -6,9 +6,10 @@ class GitIntegration < Formula
   license "GPL-2.0-only"
   head "https://github.com/johnkeeping/git-integration.git", branch: "master"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/git-integration-0.4"
-    sha256 cellar: :any, x86_64_windows: "81440985ad252ade80daf981cffe1c5b64b9e1e8c82545b2e1d7e7cf04f6de36"
+    sha256 cellar: :any, x86_64_windows: "eb3333162c93e56a3ec18f2d8066d28974d98622dc974fd5e5b21d00f2c9c1bf"
   end
 
   def install

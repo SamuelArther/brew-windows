@@ -17,9 +17,10 @@ class GitSecrets < Formula
     end
   end
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/git-secrets-1.3.0"
-    sha256 cellar: :any, x86_64_windows: "ded481d4a54475ed95ea0d38aab620d60821e1b60033d622d1cefc219b59826b"
+    sha256 cellar: :any, x86_64_windows: "8ebeb92e4305bf19cff6abd9eae376336602375e0ec4e6003523daa7182b56d3"
   end
 
   def install

@@ -6,10 +6,12 @@ class Flamebearer < Formula
   license "ISC"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "33b717c79fe86900999d368ba9fd59aa638c1379159a217c75a300c6ceda50ae"
+    sha256 cellar: :any, x86_64_windows: "0f07bb6545655c663d8a291928c9e66dbf1ef42f5c3f145005f9af02da01998f"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

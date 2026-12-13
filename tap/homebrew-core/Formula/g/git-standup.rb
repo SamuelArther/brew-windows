@@ -6,12 +6,13 @@ class GitStandup < Formula
   license "MIT"
   head "https://github.com/nilbuild/git-standup.git", branch: "master"
 
-  bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/git-standup-2.3.2"
-    sha256 cellar: :any, x86_64_windows: "8b433d0890e0675db153fcda0a037cc20c356e3f79cc9c11b3dbc7b7138c2e7e"
-  end
-
   conflicts_with "git-extras", because: "both install `git-standup` binaries"
+
+  deny_network_access!
+
+  bottle do
+    sha256 cellar: :any, x86_64_windows: "b6aa49e17c4b3a0eb1f6be5bf421f01389ca76bf4830368ff5f18f3e026f8cdb"
+  end
 
   def install
     system "make", "install", "PREFIX=#{prefix}"

@@ -5,9 +5,10 @@ class GitFresh < Formula
   sha256 "7043aaf2bf66dade7d06ebcf96e5d368c4910c002b7b00962bd2bd24490ce2dc"
   license "MIT"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/git-fresh-1.13.0"
-    sha256 cellar: :any, x86_64_windows: "092788938d97a9a8963245ea626c218eaa40bf7b98749c1ce7039b2f7d6c2ad6"
+    sha256 cellar: :any, x86_64_windows: "6c6f19c08af417d4b14245ce1c52161f8fa37a3511a8986da868fd1ba2d1c8dc"
   end
 
   def install
