@@ -1,8 +1,8 @@
 class Roxctl < Formula
   desc "CLI for Stackrox"
   homepage "https://www.stackrox.io/"
-  url "https://github.com/stackrox/stackrox/archive/refs/tags/5.0.1.tar.gz"
-  sha256 "df332a7fd39adde13412f6e9f97cb12c20db6780ef68097b22abe7c7a6da144c"
+  url "https://github.com/stackrox/stackrox/archive/refs/tags/5.0.2.tar.gz"
+  sha256 "1a379d32ba1ce06b56dd62e5ac9997216f25793724fd761b448e00f2a177a259"
   license "Apache-2.0"
   head "https://github.com/stackrox/stackrox.git", branch: "master"
 
@@ -15,7 +15,7 @@ class Roxctl < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "e136a334919b73a64f2f0c5113b707e426ac23abd41943fd9af5c8c3edbae7f3"
+    sha256 cellar: :any, x86_64_windows: "8abb74a41a25bb7822778bbad2122162de2d2da57afd881aed96f22c7a86c734"
   end
 
   depends_on "go" => :build

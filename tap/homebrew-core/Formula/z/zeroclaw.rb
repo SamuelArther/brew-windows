@@ -1,13 +1,13 @@
 class Zeroclaw < Formula
   desc "Rust-first autonomous agent runtime"
   homepage "https://www.zeroclawlabs.ai/"
-  url "https://github.com/zeroclaw-labs/zeroclaw/archive/refs/tags/v0.9.0.tar.gz"
-  sha256 "b39010ba7bf95b69dc483cc9e083adfa08affc6bb2dacc9792b834b52ec63c44"
+  url "https://github.com/zeroclaw-labs/zeroclaw/archive/refs/tags/v0.9.1.tar.gz"
+  sha256 "7ad18f952ed474b90aa66484978da54676e95cfd39bc6fb79b758f63e4028bdf"
   license any_of: ["Apache-2.0", "MIT"]
   head "https://github.com/zeroclaw-labs/zeroclaw.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "fa93cfe4d728539569f11bdb4a53d8884d739b5296d985ffb5d310af8a851c7c"
+    sha256 cellar: :any, x86_64_windows: "cb4a6226f31039156048697a9e1f568902065671aea203a38996ddc656cd8439"
   end
 
   depends_on "rust" => :build

@@ -11,12 +11,14 @@ class ScalaAT33 < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "c944c59338c20b3647a38ba96352c45d12240fa7952a704da661772d65a371f7"
+    sha256 cellar: :any, x86_64_windows: "471c16eb53b8d14455ae1858a2cf1fae58d8f87327acd438bd88dbcd1a2d127e"
   end
 
   keg_only :versioned_formula
 
   depends_on "openjdk"
+
+  deny_network_access!
 
   def install
     rm Dir["bin/*.bat"]

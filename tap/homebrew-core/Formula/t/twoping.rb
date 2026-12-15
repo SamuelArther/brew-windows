@@ -9,10 +9,12 @@ class Twoping < Formula
   head "https://github.com/rfinnie/2ping.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "2734e8a66abf397b7260c364f74ec67159db6432b486a1781a3695ea1dbb29aa"
+    sha256 cellar: :any, x86_64_windows: "d5f5c59343e68dc6c5872b43b28599edcbfeabb1002e64795627aa15ab082557"
   end
 
   depends_on "python@3.15"
+
+  allow_network_access! [:build, :test]
 
   def install
     virtualenv_install_with_resources

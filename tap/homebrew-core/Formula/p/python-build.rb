@@ -9,7 +9,7 @@ class PythonBuild < Formula
   head "https://github.com/pypa/build.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "d439081d31d24b204d2de02a1c627835cfa21b7de96d6654e0a5d62342fcbdfa"
+    sha256 cellar: :any, x86_64_windows: "3d05fbd1b80a9b040359a3620f62544ca5fa337be0fa94af3d083696ee0bc31f"
   end
 
   depends_on "python@3.15"
@@ -23,6 +23,8 @@ class PythonBuild < Formula
     url "https://files.pythonhosted.org/packages/6d/5d/f2ddeef4a855a102aaae5e97826a0260007522ab504421b75addfdb1517c/pyproject_hooks-1.3.3.tar.gz"
     sha256 "defda19b854fa0d3bd4f76ea4ddcba8abd7dcfcdd585a6690ade050744fc5f43"
   end
+
+  allow_network_access! [:build, :test]
 
   def install
     virtualenv_install_with_resources

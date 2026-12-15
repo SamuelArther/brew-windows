@@ -7,16 +7,20 @@ class Pulumictl < Formula
   head "https://github.com/pulumi/pulumictl.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "dc9dbb5616e2d22b6c10926bcda11d0ea75329461d618175cd92af8af388d5b1"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "d22d921629d701f673b3907c594f385ba2ae28b67cfc934413b1f3eaa7792eaa"
   end
 
   depends_on "go" => :build
 
+  allow_network_access! :test
+
+  def fetch
+    system "go", "mod", "download"
+  end
+
   def install
     ldflags = "-X github.com/pulumi/pulumictl/pkg/version.Version=#{version}"
     system "go", "build", *std_go_args(ldflags:), "./cmd/pulumictl"
-
-    generate_completions_from_executable(bin/"pulumictl", shell_parameter_format: :cobra)
   end
 
   test do

@@ -1,8 +1,8 @@
 class LightcraftCli < Formula
   desc "Headless LightCraft CLI and MCP server to develop and export photos"
   homepage "https://getartcraft.com/apps/lightcraft"
-  url "https://github.com/storytold/lightcraft/archive/refs/tags/v0.22.0.tar.gz"
-  sha256 "4ae4a80baf282625d076e82cc72b279f1ea78073e030ee9f497dd95f89144c06"
+  url "https://github.com/storytold/lightcraft/archive/refs/tags/v0.23.0.tar.gz"
+  sha256 "529fdfbfef1fdcce15e17ab30b82c6706dabca91b674a79a7aece9de0b5bf176"
   license any_of: ["MIT", "Apache-2.0"]
   head "https://github.com/storytold/lightcraft.git", branch: "main"
 
@@ -12,7 +12,7 @@ class LightcraftCli < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "215578b0327babf18b6bfbc821ff88d3fad6d5419b9d4f271f978249d46de4a8"
+    sha256 cellar: :any, x86_64_windows: "49f4e33d6aae7a635ffad8062c92f1c468f982c98bd2d7487da0c1610a455aea"
   end
 
   depends_on "rust" => :build

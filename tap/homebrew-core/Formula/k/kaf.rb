@@ -1,27 +1,28 @@
 class Kaf < Formula
   desc "Modern CLI for Apache Kafka"
   homepage "https://github.com/birdayz/kaf"
-  url "https://github.com/birdayz/kaf/archive/refs/tags/v0.2.14.tar.gz"
-  sha256 "83e78c19e5bce2d1922910809c19bacf489f6d16bbabefa6dcdd3e4b5c292b13"
+  url "https://github.com/birdayz/kaf/archive/refs/tags/v1.0.0.tar.gz"
+  sha256 "5e060aa5843aacd513733b4feb384de45711abf838c298eb646c6aab5c9ac1ab"
   license "Apache-2.0"
   head "https://github.com/birdayz/kaf.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "c146f015f61bc7b1f4a69a93a5804598f4a0b37c1c55e9b7d2884840887d171d"
+    sha256 cellar: :any, x86_64_windows: "163b562b8bfff2c42a95f92e85ba89c0917f7c5446bb1ad9f5433b24c347c4f4"
   end
 
-  depends_on "go" => :build
+  depends_on "rust" => :build
 
   deny_network_access!
 
   def fetch
-    system "go", "mod", "download"
+    system "cargo", "fetch", *std_cargo_fetch_args
   end
 
   def install
-    system "go", "build", *std_go_args(ldflags: :goreleaser), "./cmd/kaf"
+    system "cargo", "install", *std_cargo_args(path: "crates/kaf-cli")
 
-    generate_completions_from_executable(bin/"kaf", shell_parameter_format: :cobra)
+    system bin/"kaf", "generate", "man", man1
+    generate_completions_from_executable(bin/"kaf", "completion")
   end
 
   test do

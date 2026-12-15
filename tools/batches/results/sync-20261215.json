@@ -1,0 +1,307 @@
+[
+  {
+    "name": "acryl",
+    "status": "ok",
+    "seconds": 15
+  },
+  {
+    "name": "asc",
+    "status": "ok",
+    "seconds": 152
+  },
+  {
+    "name": "beads_viewer",
+    "status": "ok",
+    "seconds": 57
+  },
+  {
+    "name": "buildkite",
+    "status": "ok",
+    "seconds": 32
+  },
+  {
+    "name": "cadcraft-cli",
+    "status": "ok",
+    "seconds": 729
+  },
+  {
+    "name": "cargo-nextest",
+    "status": "ok",
+    "seconds": 478
+  },
+  {
+    "name": "cln",
+    "status": "ok",
+    "seconds": 510
+  },
+  {
+    "name": "deepline",
+    "status": "ok",
+    "seconds": 67
+  },
+  {
+    "name": "docker-machine",
+    "status": "ok",
+    "seconds": 55
+  },
+  {
+    "name": "erpc",
+    "status": "test",
+    "seconds": 81
+  },
+  {
+    "name": "exploitdb",
+    "status": "ok",
+    "seconds": 140
+  },
+  {
+    "name": "eye-d3",
+    "status": "ok",
+    "seconds": 34
+  },
+  {
+    "name": "fabric-ai",
+    "status": "ok",
+    "seconds": 123
+  },
+  {
+    "name": "fallow",
+    "status": "ok",
+    "seconds": 1855
+  },
+  {
+    "name": "flowrs",
+    "status": "ok",
+    "seconds": 260
+  },
+  {
+    "name": "gcx",
+    "status": "build",
+    "seconds": 6
+  },
+  {
+    "name": "icu4c@77",
+    "status": "build",
+    "seconds": 2
+  },
+  {
+    "name": "ipsw",
+    "status": "ok",
+    "seconds": 256
+  },
+  {
+    "name": "kaf",
+    "status": "ok",
+    "seconds": 773
+  },
+  {
+    "name": "kamal-proxy",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "kata",
+    "status": "build",
+    "seconds": 22
+  },
+  {
+    "name": "kosli-cli",
+    "status": "build",
+    "seconds": 4
+  },
+  {
+    "name": "kubevela",
+    "status": "ok",
+    "seconds": 263
+  },
+  {
+    "name": "lacework-cli",
+    "status": "ok",
+    "seconds": 129
+  },
+  {
+    "name": "lefthook",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "lego",
+    "status": "ok",
+    "seconds": 123
+  },
+  {
+    "name": "lfk",
+    "status": "build",
+    "seconds": 7
+  },
+  {
+    "name": "lightcraft-cli",
+    "status": "ok",
+    "seconds": 1820
+  },
+  {
+    "name": "mcp-publisher",
+    "status": "ok",
+    "seconds": 41
+  },
+  {
+    "name": "newrelic-cli",
+    "status": "test",
+    "seconds": 36
+  },
+  {
+    "name": "open-code-review",
+    "status": "ok",
+    "seconds": 57
+  },
+  {
+    "name": "openspec",
+    "status": "build",
+    "seconds": 39
+  },
+  {
+    "name": "ox",
+    "status": "ok",
+    "seconds": 215
+  },
+  {
+    "name": "pnpm@9",
+    "status": "build",
+    "seconds": 31
+  },
+  {
+    "name": "proxify",
+    "status": "ok",
+    "seconds": 161
+  },
+  {
+    "name": "pscale",
+    "status": "build",
+    "seconds": 4
+  },
+  {
+    "name": "pulumictl",
+    "status": "ok",
+    "seconds": 109
+  },
+  {
+    "name": "python-build",
+    "status": "ok",
+    "seconds": 70
+  },
+  {
+    "name": "rattler-index",
+    "status": "ok",
+    "seconds": 616
+  },
+  {
+    "name": "redress",
+    "status": "ok",
+    "seconds": 14
+  },
+  {
+    "name": "rekor-cli",
+    "status": "ok",
+    "seconds": 124
+  },
+  {
+    "name": "render",
+    "status": "build",
+    "seconds": 4
+  },
+  {
+    "name": "rollup",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "roxctl",
+    "status": "ok",
+    "seconds": 274
+  },
+  {
+    "name": "scala@2.12",
+    "status": "ok",
+    "seconds": 13
+  },
+  {
+    "name": "scala@2.13",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "scala@3.3",
+    "status": "ok",
+    "seconds": 19
+  },
+  {
+    "name": "selenium-server",
+    "status": "ok",
+    "seconds": 14
+  },
+  {
+    "name": "shyaml",
+    "status": "build",
+    "seconds": 2
+  },
+  {
+    "name": "sleepytoken",
+    "status": "build",
+    "seconds": 105
+  },
+  {
+    "name": "slumber",
+    "status": "build",
+    "seconds": 30
+  },
+  {
+    "name": "snakefmt",
+    "status": "ok",
+    "seconds": 437
+  },
+  {
+    "name": "spicedb",
+    "status": "build",
+    "seconds": 40
+  },
+  {
+    "name": "stripe-cli",
+    "status": "build",
+    "seconds": 4
+  },
+  {
+    "name": "telegraf",
+    "status": "ok",
+    "seconds": 733
+  },
+  {
+    "name": "tgrep",
+    "status": "ok",
+    "seconds": 177
+  },
+  {
+    "name": "tox",
+    "status": "ok",
+    "seconds": 139
+  },
+  {
+    "name": "twoping",
+    "status": "ok",
+    "seconds": 23
+  },
+  {
+    "name": "worktrunk",
+    "status": "ok",
+    "seconds": 347
+  },
+  {
+    "name": "yorkie",
+    "status": "ok",
+    "seconds": 63
+  },
+  {
+    "name": "zeroclaw",
+    "status": "ok",
+    "seconds": 1318
+  }
+]
