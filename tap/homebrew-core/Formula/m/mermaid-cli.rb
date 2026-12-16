@@ -6,10 +6,12 @@ class MermaidCli < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "9a456e693b31b7b29e149c2a247366b9ab5712cbb7f03cf43af96518b714a531"
+    sha256 cellar: :any, x86_64_windows: "756026e1d077093c5152c39f1cf09c349f50052e4d03b99941885a2c28b9108b"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

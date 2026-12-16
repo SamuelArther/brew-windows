@@ -6,10 +6,12 @@ class McpServerKubernetes < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "a23db82899397374ec30f6f9e66282ade505ea8559bfd2e37ed54d88ea79880d"
+    sha256 cellar: :any, x86_64_windows: "30f64368ebb2eb77729c8552532af830a66c7dfcd7bcee4dd0591b0b18b348fb"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

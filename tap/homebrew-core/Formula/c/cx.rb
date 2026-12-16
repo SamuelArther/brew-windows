@@ -1,12 +1,12 @@
 class Cx < Formula
   desc "CLI for querying and managing Coralogix observability data"
   homepage "https://github.com/coralogix/cx-cli"
-  url "https://github.com/coralogix/cx-cli/archive/refs/tags/v0.1.38.tar.gz"
-  sha256 "e5b47b0ad24cef698154ae0cfa01c47677670503fb0285eba0328cfa5e67a33f"
+  url "https://github.com/coralogix/cx-cli/archive/refs/tags/v0.1.39.tar.gz"
+  sha256 "ed6f27369a15ca5e876c65d0a96049df3928bf86e5c3dd80797b929e26759bac"
   license "Apache-2.0"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "1550522e7c1dea465cd28ce796845ba1a9f324f65daaa97bddf13f493ebb4227"
+    sha256 cellar: :any, x86_64_windows: "9a2365d5bac95248343d54dacca21dd3202868c6486c80904a686c60f5b2c2fd"
   end
 
   depends_on "rust" => :build

@@ -6,10 +6,12 @@ class MarpCli < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "b34594bdeb32e4c4f8cefa785170d187444cb8a2204957e4842953bc9368cd35"
+    sha256 cellar: :any, x86_64_windows: "46307fec3551a2cf88248e6b57096a1d667a9f29e774c232d6b8e170da353add"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args
@@ -19,7 +21,7 @@ class MarpCli < Formula
     os = OS.kernel_name.downcase
     arch = Hardware::CPU.intel? ? "x64" : Hardware::CPU.arch.to_s
     node_modules = libexec/"lib/node_modules/@marp-team/marp-cli/node_modules"
-    node_modules.glob("{bare-fs,bare-os,bare-path,bare-url}/prebuilds/*")
+    node_modules.glob("bare-{buffer,fs,os,path,url}/prebuilds/*")
                 .each { |dir| rm_r(dir) if dir.basename.to_s != "#{os}-#{arch}" }
   end
 

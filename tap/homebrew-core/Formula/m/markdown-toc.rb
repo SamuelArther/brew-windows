@@ -6,10 +6,12 @@ class MarkdownToc < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "2757637ae859c8edfcca9c06d14e6d6c0a8aa9dedd9df62bfd2c68269edcd27c"
+    sha256 cellar: :any, x86_64_windows: "9fb23eb012b63982463d7d5d84fb2ee23e0610e64376a1e58820d4040716de96"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

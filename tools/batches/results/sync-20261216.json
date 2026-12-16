@@ -1,23 +1,13 @@
 [
   {
-    "name": "acryl",
-    "status": "ok",
-    "seconds": 16
+    "name": "azure-dev",
+    "status": "build",
+    "seconds": 54
   },
   {
-    "name": "asc",
-    "status": "ok",
-    "seconds": 175
-  },
-  {
-    "name": "aws-vault",
-    "status": "ok",
-    "seconds": 39
-  },
-  {
-    "name": "calm-cli",
-    "status": "ok",
-    "seconds": 156
+    "name": "cgreen",
+    "status": "test",
+    "seconds": 17
   },
   {
     "name": "chainloop-cli",
@@ -25,383 +15,188 @@
     "seconds": 8
   },
   {
-    "name": "clang-format",
-    "status": "ok",
-    "seconds": 1664
+    "name": "conduit",
+    "status": "test",
+    "seconds": 205
   },
   {
-    "name": "claude-carbon",
+    "name": "cx",
     "status": "ok",
-    "seconds": 13
+    "seconds": 673
   },
   {
-    "name": "codeburn",
+    "name": "deepline",
     "status": "ok",
-    "seconds": 85
-  },
-  {
-    "name": "codex-acp",
-    "status": "ok",
-    "seconds": 51
+    "seconds": 74
   },
   {
     "name": "depot",
     "status": "ok",
-    "seconds": 131
+    "seconds": 121
   },
   {
-    "name": "di",
-    "status": "ok",
-    "seconds": 51
-  },
-  {
-    "name": "docker-ls",
-    "status": "ok",
-    "seconds": 40
-  },
-  {
-    "name": "docker-machine",
-    "status": "ok",
-    "seconds": 67
-  },
-  {
-    "name": "dolt",
-    "status": "build",
-    "seconds": 8
-  },
-  {
-    "name": "e2b",
-    "status": "ok",
-    "seconds": 56
-  },
-  {
-    "name": "exploitdb",
-    "status": "ok",
-    "seconds": 160
-  },
-  {
-    "name": "fern-api",
-    "status": "ok",
-    "seconds": 30
-  },
-  {
-    "name": "gickup",
-    "status": "ok",
-    "seconds": 151
-  },
-  {
-    "name": "glooctl",
-    "status": "ok",
-    "seconds": 294
-  },
-  {
-    "name": "gollama",
+    "name": "dezoomify-cli",
     "status": "build",
     "seconds": 3
   },
   {
-    "name": "gosu",
-    "status": "ok",
-    "seconds": 306
-  },
-  {
-    "name": "harbor-cli",
+    "name": "ente-cli",
     "status": "build",
-    "seconds": 3
+    "seconds": 235
   },
   {
-    "name": "infisical",
+    "name": "fabric-ai",
     "status": "ok",
-    "seconds": 146
+    "seconds": 150
   },
   {
-    "name": "ipget",
+    "name": "firebase-cli",
     "status": "ok",
-    "seconds": 140
+    "seconds": 262
   },
   {
-    "name": "kargo",
+    "name": "geoserver",
     "status": "ok",
-    "seconds": 139
+    "seconds": 17
   },
   {
-    "name": "keploy",
-    "status": "build",
-    "seconds": 14
-  },
-  {
-    "name": "kissat",
-    "status": "ok",
-    "seconds": 26
-  },
-  {
-    "name": "ko",
-    "status": "ok",
-    "seconds": 78
-  },
-  {
-    "name": "kosli-cli",
+    "name": "git-pkgs-proxy",
     "status": "build",
     "seconds": 4
   },
   {
-    "name": "ktop",
-    "status": "test",
-    "seconds": 80
-  },
-  {
-    "name": "kubeone",
+    "name": "gitea-mcp-server",
     "status": "ok",
-    "seconds": 399
+    "seconds": 21
   },
   {
-    "name": "lerna",
+    "name": "gitea-runner",
+    "status": "ok",
+    "seconds": 26
+  },
+  {
+    "name": "gitlab-runner",
     "status": "ok",
     "seconds": 193
   },
   {
-    "name": "lfk",
-    "status": "build",
-    "seconds": 7
-  },
-  {
-    "name": "libgit2@1.8",
+    "name": "hysteria",
     "status": "ok",
-    "seconds": 190
+    "seconds": 99
   },
   {
-    "name": "ly",
+    "name": "infisical",
     "status": "ok",
-    "seconds": 51
+    "seconds": 222
   },
   {
-    "name": "mcp-publisher",
-    "status": "ok",
-    "seconds": 35
-  },
-  {
-    "name": "metabase",
-    "status": "ok",
-    "seconds": 63
-  },
-  {
-    "name": "monocle",
-    "status": "ok",
-    "seconds": 431
-  },
-  {
-    "name": "nanoflann",
-    "status": "ok",
-    "seconds": 9
-  },
-  {
-    "name": "nats-server",
-    "status": "test",
-    "seconds": 21
-  },
-  {
-    "name": "ncmdump",
-    "status": "ok",
-    "seconds": 23
-  },
-  {
-    "name": "newman",
-    "status": "ok",
-    "seconds": 56
-  },
-  {
-    "name": "newrelic-cli",
-    "status": "build",
-    "seconds": 34
-  },
-  {
-    "name": "nrm",
-    "status": "ok",
-    "seconds": 11
-  },
-  {
-    "name": "open-code-review",
-    "status": "ok",
-    "seconds": 59
-  },
-  {
-    "name": "openliberty-jakartaee8",
-    "status": "ok",
-    "seconds": 63
-  },
-  {
-    "name": "openliberty-jakartaee9",
-    "status": "ok",
-    "seconds": 51
-  },
-  {
-    "name": "openliberty-microprofile4",
-    "status": "ok",
-    "seconds": 30
-  },
-  {
-    "name": "openliberty-webprofile8",
-    "status": "ok",
-    "seconds": 44
-  },
-  {
-    "name": "openliberty-webprofile9",
-    "status": "ok",
-    "seconds": 36
-  },
-  {
-    "name": "oxfmt",
-    "status": "ok",
-    "seconds": 25
-  },
-  {
-    "name": "packslip",
-    "status": "ok",
-    "seconds": 423
-  },
-  {
-    "name": "prettier",
-    "status": "ok",
-    "seconds": 12
-  },
-  {
-    "name": "rapidjson",
-    "status": "ok",
-    "seconds": 7
-  },
-  {
-    "name": "redocly-cli",
-    "status": "ok",
-    "seconds": 15
-  },
-  {
-    "name": "redress",
-    "status": "ok",
-    "seconds": 63
-  },
-  {
-    "name": "repo",
-    "status": "ok",
-    "seconds": 7
-  },
-  {
-    "name": "retire",
-    "status": "ok",
-    "seconds": 18
-  },
-  {
-    "name": "reuse",
-    "status": "ok",
-    "seconds": 105
-  },
-  {
-    "name": "roadrunner",
-    "status": "build",
-    "seconds": 3
-  },
-  {
-    "name": "rqlite",
-    "status": "ok",
-    "seconds": 159
-  },
-  {
-    "name": "rulesync",
-    "status": "ok",
-    "seconds": 83
-  },
-  {
-    "name": "serie",
-    "status": "ok",
-    "seconds": 242
-  },
-  {
-    "name": "sip",
-    "status": "ok",
-    "seconds": 59
-  },
-  {
-    "name": "skills",
-    "status": "ok",
-    "seconds": 13
-  },
-  {
-    "name": "smithery-cli",
-    "status": "ok",
-    "seconds": 13
-  },
-  {
-    "name": "snakefmt",
-    "status": "ok",
-    "seconds": 385
-  },
-  {
-    "name": "snakeviz",
-    "status": "test",
-    "seconds": 19
-  },
-  {
-    "name": "snyk-cli",
-    "status": "ok",
-    "seconds": 185
-  },
-  {
-    "name": "solo2-cli",
-    "status": "build",
-    "seconds": 115
-  },
-  {
-    "name": "sql-formatter",
-    "status": "ok",
-    "seconds": 16
-  },
-  {
-    "name": "sqlite-utils",
-    "status": "ok",
-    "seconds": 78
-  },
-  {
-    "name": "storj-uplink",
-    "status": "ok",
-    "seconds": 59
-  },
-  {
-    "name": "swagger-codegen",
-    "status": "ok",
-    "seconds": 160
-  },
-  {
-    "name": "swc",
-    "status": "ok",
-    "seconds": 520
-  },
-  {
-    "name": "termframe",
-    "status": "ok",
-    "seconds": 532
-  },
-  {
-    "name": "tox",
-    "status": "ok",
-    "seconds": 151
-  },
-  {
-    "name": "vite",
+    "name": "inshellisense",
     "status": "ok",
     "seconds": 22
   },
   {
-    "name": "wiremock-standalone",
+    "name": "ipsw",
     "status": "ok",
-    "seconds": 90
+    "seconds": 208
   },
   {
-    "name": "youtubeuploader",
+    "name": "livekit",
+    "status": "test",
+    "seconds": 77
+  },
+  {
+    "name": "markdown-toc",
     "status": "ok",
-    "seconds": 82
+    "seconds": 14
+  },
+  {
+    "name": "marked",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "marp-cli",
+    "status": "ok",
+    "seconds": 139
+  },
+  {
+    "name": "mcp-server-kubernetes",
+    "status": "ok",
+    "seconds": 337
+  },
+  {
+    "name": "mermaid-cli",
+    "status": "ok",
+    "seconds": 331
+  },
+  {
+    "name": "metabase",
+    "status": "ok",
+    "seconds": 74
+  },
+  {
+    "name": "mmctl",
+    "status": "build",
+    "seconds": 47
+  },
+  {
+    "name": "newrelic-infra-agent",
+    "status": "build",
+    "seconds": 6
+  },
+  {
+    "name": "octl",
+    "status": "ok",
+    "seconds": 110
+  },
+  {
+    "name": "pigz",
+    "status": "test",
+    "seconds": 4
+  },
+  {
+    "name": "pscale",
+    "status": "build",
+    "seconds": 37
+  },
+  {
+    "name": "redocly-cli",
+    "status": "ok",
+    "seconds": 23
+  },
+  {
+    "name": "release-it",
+    "status": "ok",
+    "seconds": 42
+  },
+  {
+    "name": "rtk",
+    "status": "ok",
+    "seconds": 525
+  },
+  {
+    "name": "rulesync",
+    "status": "ok",
+    "seconds": 72
+  },
+  {
+    "name": "taxonkit",
+    "status": "ok",
+    "seconds": 19
+  },
+  {
+    "name": "tox",
+    "status": "ok",
+    "seconds": 560
+  },
+  {
+    "name": "vite",
+    "status": "ok",
+    "seconds": 14
   },
   {
     "name": "zot",
     "status": "ok",
-    "seconds": 43
+    "seconds": 56
   }
 ]

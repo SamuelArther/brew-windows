@@ -1,8 +1,8 @@
 class Deepline < Formula
   desc "CLI for Deepline data enrichment and durable plays"
   homepage "https://code.deepline.com"
-  url "https://registry.npmjs.org/deepline/-/deepline-0.4.94.tgz"
-  sha256 "076ea0c60f9e669e35feefd41d150e7588a6be2ae0b92a1c597c95787e5d64b8"
+  url "https://registry.npmjs.org/deepline/-/deepline-0.4.102.tgz"
+  sha256 "1bbb2492553d2d2d36b822b89ba3e59e0fa806d5ba39a6f6169703d79f6ffb4c"
   license "MIT"
 
   livecheck do
@@ -10,7 +10,7 @@ class Deepline < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "b53cd6077413c038e20d746e6ba4ded32786342c7b2ce92cd2187da31d0bde2c"
+    sha256 cellar: :any, x86_64_windows: "b1ffc58dfe7b0fa0ea214ee8a098432ff1802f5e2ceef23e9bf41d425c91425b"
   end
 
   depends_on "node"
