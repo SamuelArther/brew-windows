@@ -11,10 +11,12 @@ class OpenlibertyJakartaee9 < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "8ddbb119dffa1e97f5b50483e11ae444aeed23db63441c67f1bdb7addb1a3597"
+    sha256 cellar: :any, x86_64_windows: "46234e98cae1767696ee80edbb2562815a03dc4fdf040264529d50c6fc0d0819"
   end
 
   depends_on "openjdk"
+
+  allow_network_access! :test
 
   def install
     rm_r(Dir["bin/**/*.bat"])

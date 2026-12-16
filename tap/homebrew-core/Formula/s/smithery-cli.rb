@@ -6,14 +6,16 @@ class SmitheryCli < Formula
   license "AGPL-3.0-or-later"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "0b40b4b75fc60cafae9df2da9bcf48ffee18198a45fac893d66fd4380c545722"
+    sha256 cellar: :any, x86_64_windows: "6cdc782ea147ee12e8b5519c799ec3be724f451d2c5c599daac524ffbf531ba6"
   end
 
   depends_on "node"
 
+  allow_network_access! :build
+
   def install
     system "npm", "install", *std_npm_args
-    bin.install_symlink Dir["#{libexec}/bin/*"]
+    bin.install_symlink libexec.glob("bin/*")
   end
 
   test do

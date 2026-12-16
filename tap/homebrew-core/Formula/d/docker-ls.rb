@@ -11,10 +11,16 @@ class DockerLs < Formula
   disable! date: "2027-02-17", because: :repo_archived
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "2ae522a5d669210a0ca789681387c50519dd57f1c91e9425a0be5d3835e12c09"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "a629c361bb6ad6906c43ff0b07784440bdacfc223b074814b983cc8cceaebdb8"
   end
 
   depends_on "go" => :build
+
+  allow_network_access! :test
+
+  def fetch
+    system "go", "mod", "download"
+  end
 
   def install
     system "go", "generate", "./lib"

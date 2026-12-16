@@ -1,16 +1,18 @@
 class Ncmdump < Formula
   desc "Convert Netease Cloud Music ncm files to mp3/flac files"
   homepage "https://github.com/taurusxin/ncmdump"
-  url "https://github.com/taurusxin/ncmdump/archive/refs/tags/1.5.1.tar.gz"
-  sha256 "35062836d5210718b12fd311535f4673f5db4de18bd8e987890d89fc0e0a7e6c"
+  url "https://github.com/taurusxin/ncmdump/archive/refs/tags/v2.0.0.tar.gz"
+  sha256 "300eafe4a420ed0fb8ac4a4a9416ee3d595459b106871834230b919202a834a6"
   license "MIT"
   head "https://github.com/taurusxin/ncmdump.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "8e8df7e53c88f2c411c40259f1518fec4d76a670d563ca7949f009da9efbb8d9"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "b0e2f90eb8b77df4b6de90989cf8514b5975d3b4e6e0fd82cf31a917fb5d0746"
   end
 
   depends_on "cmake" => :build
+  depends_on "cxxopts" => :build
+  depends_on "nlohmann-json" => :build
   depends_on "taglib"
 
   resource "homebrew-test", :test do

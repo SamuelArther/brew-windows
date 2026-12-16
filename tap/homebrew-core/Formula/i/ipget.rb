@@ -12,8 +12,14 @@ class Ipget < Formula
   # TODO: unpin go@1.26 when ipget supports go 1.27
   depends_on "go@1.26" => :build
 
+  allow_network_access! :test
+
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "f35b87a1f0cea50e4635d2f0e5bafb440142e0df5921d83706e2ac47cd8e4c28"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "ad4b8a351c4d23c3216aa82280656c4ec2c85bc1b9105b616f7cfd5d84615729"
+  end
+
+  def fetch
+    system "go", "mod", "download"
   end
 
   def install

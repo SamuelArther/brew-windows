@@ -1,8 +1,8 @@
 class Youtubeuploader < Formula
   desc "Scripted uploads to Youtube"
   homepage "https://github.com/porjo/youtubeuploader"
-  url "https://github.com/porjo/youtubeuploader/archive/refs/tags/v1.25.5.tar.gz"
-  sha256 "b6475f3c7553b83ac1e61d4e9ab2a4c7bec502a15675a504d87323d2cf1c3884"
+  url "https://github.com/porjo/youtubeuploader/archive/refs/tags/v1.26.0.tar.gz"
+  sha256 "4cad1c09eb00321efc6b4e58642485d86948462f740eec0a0376a18008df920e"
   license "Apache-2.0"
   version_scheme 1
   head "https://github.com/porjo/youtubeuploader.git", branch: "master"
@@ -17,7 +17,7 @@ class Youtubeuploader < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "92c0aa3e4c3b826f6c64cd5f672edc624aff1bafe9120e192e4e83f70fe5421e"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "b55c15e96d90ed38f8bb794ba1a7b5b6c8a20790a67dcf5dc25ddfa330e5ab89"
   end
 
   depends_on "go" => :build

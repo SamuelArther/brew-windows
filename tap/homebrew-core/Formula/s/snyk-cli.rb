@@ -6,10 +6,12 @@ class SnykCli < Formula
   license "Apache-2.0"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "f077837169ec0026fec71079e80e019475ef0b957dd860bc4c578aea4b858f3b"
+    sha256 cellar: :any, x86_64_windows: "cb2faa506ea03a27a09b2cdfee4f517ed091b966c729f193ddd01e586fd6d4fd"
   end
 
   depends_on "node"
+
+  allow_network_access! [:build, :test]
 
   def install
     # Highly dependents on npm scripts to install wrapper bin files

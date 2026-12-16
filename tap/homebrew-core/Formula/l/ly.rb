@@ -6,10 +6,12 @@ class Ly < Formula
   license "GPL-2.0-or-later"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "f5f98d0c6fe6db1670300ad3b7661bfcc63b97a1146fdf6fb2f159cc7985ed40"
+    sha256 cellar: :any, x86_64_windows: "3ed4052d421f74389def6a20c722e3d2f0c9b8c7c15927e3f4d65dfac1063dae"
   end
 
   depends_on "python@3.15"
+
+  allow_network_access! :build
 
   def install
     system python3, "-m", "pip", "install", *std_pip_args(build_isolation: true), "."

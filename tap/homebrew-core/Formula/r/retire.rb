@@ -6,10 +6,12 @@ class Retire < Formula
   license "Apache-2.0"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "434e5d38e6196564ac1bbab58702f556d5c978c8821d06e613063b45d903878c"
+    sha256 cellar: :any, x86_64_windows: "246c4328339c88001e7a7b6f951b2a1b14e4e34bfff1a480d92431a4f4447e25"
   end
 
   depends_on "node"
+
+  allow_network_access! [:build, :test]
 
   def install
     system "npm", "install", *std_npm_args

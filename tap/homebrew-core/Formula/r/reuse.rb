@@ -14,7 +14,7 @@ class Reuse < Formula
   head "https://github.com/fsfe/reuse-tool.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "e459c4095c8f80e5fa85351d3626e1b4dc39b388d972945948205f33583ca6db"
+    sha256 cellar: :any, x86_64_windows: "4d9501191a1fbb9a978408236264b0af8fe401d0259797f27713ebf4f6682aa1"
   end
 
   depends_on "python@3.15"
@@ -70,6 +70,8 @@ class Reuse < Formula
     url "https://files.pythonhosted.org/packages/08/72/fc01563df95c189a9f65850096bdc205bc2fe37da6c740cd64afaf18d07e/tomlkit-0.15.2.tar.gz"
     sha256 "83e32755ba1d20d9340bd069ee97e9f6232ba2346b63ffcba425de01f7e327a6"
   end
+
+  allow_network_access! [:build, :test]
 
   def install
     virtualenv_install_with_resources

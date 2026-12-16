@@ -13,12 +13,13 @@ class Di < Formula
   end
 
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/di-6.2.2.2"
-    sha256 cellar: :any, x86_64_windows: "944c6ffeca601bfef8ff586b596a24a9740aed38c0c4965e6337ed3954a49a1b"
+    sha256 cellar: :any, x86_64_windows: "e8244ea8623e5764e0686b9c6cd4be34499e3a7aecf5b41fe04ac6d62473fc8b"
   end
 
   depends_on "cmake" => :build
   depends_on "pkgconf" => :build
+
+  deny_network_access!
 
   def install
     args = %W[

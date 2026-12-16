@@ -1,12 +1,12 @@
 class SqlFormatter < Formula
   desc "Whitespace formatter for different query languages"
   homepage "https://sql-formatter-org.github.io/sql-formatter/"
-  url "https://registry.npmjs.org/sql-formatter/-/sql-formatter-15.10.0.tgz"
-  sha256 "905eb4fbd22a65af0935ae00f7fc6d6713e36fdd96ba0f0d27a3774ddddc46e2"
+  url "https://registry.npmjs.org/sql-formatter/-/sql-formatter-15.10.1.tgz"
+  sha256 "5383940473026666d930731d49a8f764257362ccc7890c1a9443b4c4de54daea"
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "703b10902d5475e2f1171d1e485170cf17eb9e1817a56acf0d338236eeee8717"
+    sha256 cellar: :any, x86_64_windows: "b827fd8f29a6b5392b0c2b749e754518e9792e4a78d0778a8729fa6fc0d2642e"
   end
 
   depends_on "node"

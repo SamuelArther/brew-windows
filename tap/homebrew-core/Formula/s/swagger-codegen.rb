@@ -7,17 +7,23 @@ class SwaggerCodegen < Formula
   head "https://github.com/swagger-api/swagger-codegen.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "ec29a1e34d02eb5846e581f0e98b1ec573b1dcd959e2a5b861c6bda93ca31d72"
+    sha256 cellar: :any, x86_64_windows: "1b5a547bbb70d34ea4fe3b90cf862596fb0dc07904a7a71b98515fa854f9debd"
   end
 
   depends_on "maven" => :build
   depends_on "openjdk"
 
+  deny_network_access!
+
+  def fetch
+    system "mvn", "dependency:go-offline", "-pl", "modules/swagger-codegen-cli", "-am"
+  end
+
   def install
     # Need to set JAVA_HOME manually since maven overrides 1.8 with 1.7+
     ENV["JAVA_HOME"] = Language::Java.java_home
 
-    system "mvn", "clean", "package"
+    system "mvn", "clean", "package", "-pl", "modules/swagger-codegen-cli", "-am"
     libexec.install "modules/swagger-codegen-cli/target/swagger-codegen-cli.jar"
     bin.write_jar_script libexec/"swagger-codegen-cli.jar", "swagger-codegen"
   end

@@ -11,10 +11,12 @@ class OpenlibertyMicroprofile4 < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "ffef4de841c57891e10fee5374187a1d40f8a1c81673eef04f65940742fabea6"
+    sha256 cellar: :any, x86_64_windows: "0a2858c2952922901f0a0eb7ff92c8b8dc6cd31dec5b98f3cc80747893bc58ac"
   end
 
   depends_on "openjdk"
+
+  allow_network_access! :test
 
   def install
     rm_r(Dir["bin/**/*.bat"])

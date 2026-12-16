@@ -19,13 +19,16 @@ class Rapidjson < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "bd42f56a5d5851b6e8165054eeda3b2494c6f77a78285bd8bc5e3267d3ce0146"
+    sha256 cellar: :any, x86_64_windows: "c286d1561d295776225ecd34e8f00541e078572360b7e86d0b5cc51271e00f30"
   end
 
   depends_on "cmake" => :build
 
+  deny_network_access!
+
   def install
     system "cmake", "-S", ".", "-B", "build",
+                    "-DCMAKE_POLICY_VERSION_MINIMUM=3.5", # TODO: remove on next release
                     "-DRAPIDJSON_BUILD_DOC=OFF",
                     "-DRAPIDJSON_BUILD_EXAMPLES=OFF",
                     "-DRAPIDJSON_BUILD_TESTS=OFF",

@@ -1,13 +1,13 @@
 class Gosu < Formula
   desc "Pragmatic language for the JVM"
   homepage "https://gosu-lang.github.io/"
-  url "https://github.com/gosu-lang/gosu-lang/archive/refs/tags/v1.18.16.tar.gz"
-  sha256 "e09c4f519dfda9a2402474a61b9e7014f110480fbb19159e935ce65a49dda88f"
+  url "https://github.com/gosu-lang/gosu-lang/archive/refs/tags/v1.18.17.tar.gz"
+  sha256 "460174056327cb6cc704051e77846ad3d33e48c81bb92a30aba679c536fd0946"
   license "Apache-2.0"
   head "https://github.com/gosu-lang/gosu-lang.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "cbb929f477e03e3c18cb25cab7808e0d4538697dcb3becf78c2d5d32e48e520d"
+    sha256 cellar: :any, x86_64_windows: "c701759f8330fcae5c3a065360036b4b53ed2c4458b2cdce53ec9dcf25bdd925"
   end
 
   depends_on "maven" => :build

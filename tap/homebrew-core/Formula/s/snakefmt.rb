@@ -9,7 +9,7 @@ class Snakefmt < Formula
   head "https://github.com/snakemake/snakefmt.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "4ed399ed679a6f2c2b4a26b299843e2cdf2453e03bd0676c87520b3a4f318716"
+    sha256 cellar: :any, x86_64_windows: "785b72b123e167ac9da69c103e156790579de285a5fad7aec0242734ddcfa69d"
   end
 
   depends_on "rust" => :build # pytokens -> mypy -> ast-serialize
@@ -54,6 +54,8 @@ class Snakefmt < Formula
     url "https://files.pythonhosted.org/packages/91/5e/3121a3f4232a7d1177a844395d28b3ad63a2f96261141da37ed17b2e4f8e/shfmt_py-4.3.0.tar.gz"
     sha256 "a4b8d7f7deed0e20d06307662152a870334233fbcbe34c7886cc8ec99e98964d"
   end
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

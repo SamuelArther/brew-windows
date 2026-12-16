@@ -6,10 +6,12 @@ class Lerna < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "d21c379910094dfb466dccaba261201f2529e6af3c1f1fec2a9b55709fc831a2"
+    sha256 cellar: :any, x86_64_windows: "c2aa16dc1af4d52bcb20335adc4926a84b38f14fd944868cd23068418f825f84"
   end
 
   depends_on "node"
+
+  allow_network_access! [:build, :test]
 
   def install
     system "npm", "install", *std_npm_args

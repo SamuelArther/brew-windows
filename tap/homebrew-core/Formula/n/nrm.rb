@@ -6,10 +6,12 @@ class Nrm < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "42fecd17f94c48def05d286e8940260ed67b21bc773994d342bd4d3702b0946f"
+    sha256 cellar: :any, x86_64_windows: "a75731052b56700dac1e8889993831d710b2e0db7c529d022586a3c625620d9a"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args
