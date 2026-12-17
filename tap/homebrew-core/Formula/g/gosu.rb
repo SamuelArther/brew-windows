@@ -1,13 +1,13 @@
 class Gosu < Formula
   desc "Pragmatic language for the JVM"
   homepage "https://gosu-lang.github.io/"
-  url "https://github.com/gosu-lang/gosu-lang/archive/refs/tags/v1.18.17.tar.gz"
-  sha256 "460174056327cb6cc704051e77846ad3d33e48c81bb92a30aba679c536fd0946"
+  url "https://github.com/gosu-lang/gosu-lang/archive/refs/tags/v1.18.18.tar.gz"
+  sha256 "3c88e58b359d7d50a50c0f6ab044e0a696c551717c113334d65dee4c8350d22d"
   license "Apache-2.0"
   head "https://github.com/gosu-lang/gosu-lang.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "c701759f8330fcae5c3a065360036b4b53ed2c4458b2cdce53ec9dcf25bdd925"
+    sha256 cellar: :any, x86_64_windows: "d4f30e5089464fd2b9fde68ff07bb57ecc501593b48d0327365beffc4a26642f"
   end
 
   depends_on "maven" => :build
@@ -15,7 +15,8 @@ class Gosu < Formula
 
   skip_clean "libexec/ext"
 
-  # Drop gosu-doc (javadoc internals don't compile on JDK 17+) and uncomment
+  # Drop gosu-doc (javadoc internals don't compile on JDK 17+) and gosu-ant-tools
+  # (depends on gosu-doc, not part of the distribution), and uncomment
   # JDK 13+ TreeVisitor stubs upstream left disabled.
   patch :DATA
 
@@ -37,7 +38,12 @@ end
 __END__
 --- a/pom.xml
 +++ b/pom.xml
-@@ -25,7 +25,6 @@
+@@ -26,12 +26,10 @@
+   <modules>
+     <module>gosu</module>
+-    <module>gosu-ant-tools</module>
+     <module>gosu-core</module>
+     <module>gosu-core-api</module>
      <module>gosu-core-api-precompiled</module>
      <module>gosu-process</module>
      <module>gosu-lab</module>

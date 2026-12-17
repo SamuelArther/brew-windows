@@ -8,7 +8,7 @@ class Leiningen < Formula
   head "https://github.com/technomancy/leiningen.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "c7c474be1bd7fb3c0d3ddfad6034fa8b338fa3ecf1f207d542d1ca3ccf12b815"
+    sha256 cellar: :any, x86_64_windows: "db747de4041ed9cb683449605e067269953a95929846aea3ae52dceb8740e4ab"
   end
 
   depends_on "openjdk"
@@ -21,6 +21,8 @@ class Leiningen < Formula
       formula :parent
     end
   end
+
+  allow_network_access! :test
 
   def install
     odie "jar resource needs to be updated" if build.stable? && version != resource("jar").version

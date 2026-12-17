@@ -5,8 +5,11 @@ class Sloc < Formula
   sha256 "25ac2a41e015a8ee0d0a890221d064ad0288be8ef742c4ec903c84a07e62b347"
   license "MIT"
 
+  deprecate! date: "2026-12-17", because: :repo_archived
+  disable! date: "2027-12-17", because: :repo_archived
+
   bottle do
-    sha256 cellar: :any, x86_64_windows: "cade22d260dd8f7a02b0f1bd0b2779b23f0edfc7d58e5b313fcc8459d65b9aee"
+    sha256 cellar: :any, x86_64_windows: "28a8e1518b98aaf1036aa2953fc46ef7fbd49a3b8751252feaa2c1a184c8b642"
   end
 
   depends_on "node"

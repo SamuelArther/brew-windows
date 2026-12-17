@@ -1,13 +1,13 @@
 class Alejandra < Formula
   desc "Command-line tool for formatting Nix Code"
   homepage "https://alejandra.kamadorueda.com/"
-  url "https://github.com/kamadorueda/alejandra/archive/refs/tags/4.1.0.tar.gz"
-  sha256 "cf74acd0bbbaa166abed6d155f3a6206392d715336e74f9bb5fe05d874de183b"
+  url "https://github.com/kamadorueda/alejandra/archive/refs/tags/6.0.1.tar.gz"
+  sha256 "48155e5056eac93d5c25f92ef9668f3334f52ddb49fb7d688f7b6f2155076a18"
   license "Unlicense"
   head "https://github.com/kamadorueda/alejandra.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "3159eed4fd487d0c683e4720e7abdf726112c4fb0ca3fff3bb5724686189095b"
+    sha256 cellar: :any, x86_64_windows: "913940a7e7998b37a56bc07af07b2a34bb4e216fd96fa6dd72622305ef7547f6"
   end
 
   depends_on "rust" => :build

@@ -6,10 +6,12 @@ class OrgFormation < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "152d4fb9982cd84834eeefa3b180fce18e4bd553ac63e96b5e2924a50349cc32"
+    sha256 cellar: :any, x86_64_windows: "4a122283cd95b7ee2a319f5c326e09b7180618f11abc18979a883c0f16952ef7"
   end
 
   depends_on "node"
+
+  allow_network_access! [:build, :test]
 
   def install
     system "npm", "install", *std_npm_args

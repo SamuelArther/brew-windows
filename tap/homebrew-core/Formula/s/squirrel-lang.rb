@@ -2,6 +2,7 @@ class SquirrelLang < Formula
   desc "High level, imperative, object-oriented programming language"
   homepage "http://www.squirrel-lang.org"
   license "MIT"
+  revision 1
   head "https://github.com/albertodemichelis/squirrel.git", branch: "master"
 
   stable do
@@ -49,7 +50,7 @@ class SquirrelLang < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "6f391dfe22418641afc3e56768fafba843fabfd3c346c9573bb001ad22d42262"
+    sha256 cellar: :any, x86_64_windows: "ace76dbdd798b973b2daee646adf191b8d4f41c6d798631e7eed6578fe07e2f0"
   end
 
   no_autobump! because: :incompatible_version_format

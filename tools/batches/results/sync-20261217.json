@@ -1,0 +1,307 @@
+[
+  {
+    "name": "acryl",
+    "status": "ok",
+    "seconds": 12
+  },
+  {
+    "name": "alejandra",
+    "status": "ok",
+    "seconds": 140
+  },
+  {
+    "name": "asc",
+    "status": "ok",
+    "seconds": 119
+  },
+  {
+    "name": "aws-cdk",
+    "status": "ok",
+    "seconds": 165
+  },
+  {
+    "name": "azcopy",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "babel",
+    "status": "ok",
+    "seconds": 15
+  },
+  {
+    "name": "cline",
+    "status": "ok",
+    "seconds": 12
+  },
+  {
+    "name": "codex-acp",
+    "status": "ok",
+    "seconds": 38
+  },
+  {
+    "name": "context7-mcp",
+    "status": "ok",
+    "seconds": 67
+  },
+  {
+    "name": "ctx7",
+    "status": "ok",
+    "seconds": 28
+  },
+  {
+    "name": "cve-lite-cli",
+    "status": "ok",
+    "seconds": 14
+  },
+  {
+    "name": "deepline",
+    "status": "ok",
+    "seconds": 66
+  },
+  {
+    "name": "depot",
+    "status": "ok",
+    "seconds": 97
+  },
+  {
+    "name": "eas-cli",
+    "status": "ok",
+    "seconds": 184
+  },
+  {
+    "name": "engram",
+    "status": "test",
+    "seconds": 28
+  },
+  {
+    "name": "exploitdb",
+    "status": "ok",
+    "seconds": 104
+  },
+  {
+    "name": "fast_float",
+    "status": "ok",
+    "seconds": 8
+  },
+  {
+    "name": "fern-api",
+    "status": "ok",
+    "seconds": 37
+  },
+  {
+    "name": "forcecli",
+    "status": "ok",
+    "seconds": 90
+  },
+  {
+    "name": "fuseki",
+    "status": "ok",
+    "seconds": 18
+  },
+  {
+    "name": "gatsby-cli",
+    "status": "ok",
+    "seconds": 647
+  },
+  {
+    "name": "gemini-cli",
+    "status": "ok",
+    "seconds": 120
+  },
+  {
+    "name": "gitbucket",
+    "status": "test",
+    "seconds": 5
+  },
+  {
+    "name": "glasskube",
+    "status": "build",
+    "seconds": 2
+  },
+  {
+    "name": "gnhf",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "gosu",
+    "status": "ok",
+    "seconds": 287
+  },
+  {
+    "name": "grails",
+    "status": "test",
+    "seconds": 184
+  },
+  {
+    "name": "hebcal",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "jfrog-cli",
+    "status": "build",
+    "seconds": 6
+  },
+  {
+    "name": "keploy",
+    "status": "build",
+    "seconds": 15
+  },
+  {
+    "name": "kosli-cli",
+    "status": "build",
+    "seconds": 4
+  },
+  {
+    "name": "kpt",
+    "status": "ok",
+    "seconds": 175
+  },
+  {
+    "name": "leiningen",
+    "status": "ok",
+    "seconds": 50
+  },
+  {
+    "name": "libuninameslist",
+    "status": "ok",
+    "seconds": 60
+  },
+  {
+    "name": "massdriver",
+    "status": "test",
+    "seconds": 64
+  },
+  {
+    "name": "mcp-publisher",
+    "status": "ok",
+    "seconds": 38
+  },
+  {
+    "name": "newrelic-cli",
+    "status": "build",
+    "seconds": 38
+  },
+  {
+    "name": "nova-fairwinds",
+    "status": "ok",
+    "seconds": 82
+  },
+  {
+    "name": "nuxi",
+    "status": "ok",
+    "seconds": 129
+  },
+  {
+    "name": "org-formation",
+    "status": "ok",
+    "seconds": 177
+  },
+  {
+    "name": "pscale",
+    "status": "ok",
+    "seconds": 55
+  },
+  {
+    "name": "rancher-cli",
+    "status": "ok",
+    "seconds": 44
+  },
+  {
+    "name": "rapidfuzz-cpp",
+    "status": "ok",
+    "seconds": 8
+  },
+  {
+    "name": "rattler-index",
+    "status": "ok",
+    "seconds": 671
+  },
+  {
+    "name": "redocly-cli",
+    "status": "ok",
+    "seconds": 15
+  },
+  {
+    "name": "rollup",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "rulesync",
+    "status": "ok",
+    "seconds": 92
+  },
+  {
+    "name": "runyte",
+    "status": "ok",
+    "seconds": 501
+  },
+  {
+    "name": "sanity",
+    "status": "ok",
+    "seconds": 395
+  },
+  {
+    "name": "scalariform",
+    "status": "ok",
+    "seconds": 10
+  },
+  {
+    "name": "sf",
+    "status": "ok",
+    "seconds": 838
+  },
+  {
+    "name": "shtools",
+    "status": "ok",
+    "seconds": 107
+  },
+  {
+    "name": "sloc",
+    "status": "ok",
+    "seconds": 8
+  },
+  {
+    "name": "squirrel-lang",
+    "status": "ok",
+    "seconds": 12
+  },
+  {
+    "name": "sshuttle",
+    "status": "ok",
+    "seconds": 61
+  },
+  {
+    "name": "streamvbyte",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "terrahour",
+    "status": "ok",
+    "seconds": 49
+  },
+  {
+    "name": "tgrep",
+    "status": "ok",
+    "seconds": 243
+  },
+  {
+    "name": "tock",
+    "status": "ok",
+    "seconds": 121
+  },
+  {
+    "name": "vectorcraft-cli",
+    "status": "build",
+    "seconds": 78
+  },
+  {
+    "name": "vue-language-server",
+    "status": "ok",
+    "seconds": 42
+  }
+]

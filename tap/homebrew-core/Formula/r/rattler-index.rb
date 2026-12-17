@@ -1,8 +1,8 @@
 class RattlerIndex < Formula
   desc "Index conda channels using rattler"
   homepage "https://github.com/conda/rattler"
-  url "https://github.com/conda/rattler/archive/refs/tags/rattler_index-v0.34.15.tar.gz"
-  sha256 "daf37945c4a5302091b163d3662b5beef3db52933e16ca936e4a86fedbd1f08e"
+  url "https://github.com/conda/rattler/archive/refs/tags/rattler_index-v0.35.0.tar.gz"
+  sha256 "62edb8d60fcff6c164f4ee1a7d87b4984b06176817cbf82d584c238c3ddd20c4"
   license "BSD-3-Clause"
   head "https://github.com/conda/rattler.git", branch: "main"
 
@@ -12,7 +12,7 @@ class RattlerIndex < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "9c0aa7fd0170f515b3f3a9dc8b424372e524c4229b884143b1b3494f2df3c46d"
+    sha256 cellar: :any, x86_64_windows: "2b90766b798085293347be368488054abf257d9d2c7c862748095c4ca9eb8930"
   end
 
   depends_on "pkgconf" => :build

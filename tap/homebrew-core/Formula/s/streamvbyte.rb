@@ -7,12 +7,17 @@ class Streamvbyte < Formula
   head "https://github.com/fast-pack/streamvbyte.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "3212ddd2d137b5fe81b58a09e8420bc3206b7e32e207b30f0bc4a8c0c2cd5c83"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "a726cc4180a9f4ab995cb476506c3dafaca6b4d461e7cfaa32e046ecb7a4310f"
   end
 
   depends_on "cmake" => :build
 
+  deny_network_access!
+
   def install
+    # Skip downloading CPM which we don't need
+    inreplace "CMakeLists.txt", "include(cmake/CPM.cmake)", ""
+
     system "cmake", "-S", ".", "-B", "build", "-DCMAKE_POLICY_VERSION_MINIMUM=3.5", *std_cmake_args
     system "cmake", "--build", "build"
     system "cmake", "--install", "build"

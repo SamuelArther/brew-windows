@@ -10,7 +10,7 @@ class Cline < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "b25563809b6147a7dc0b843f46819bfd51a888fe258fed5d2c8377b30bdced60"
+    sha256 cellar: :any, x86_64_windows: "3432b33f4e28e4d960b6c7703cc1254c9f29565521f411d527a0fa26c24c7ed3"
   end
 
   # As of 3.0.4, cline has a required dependency on non-FOSS @anthropic-ai/claude-agent-sdk
@@ -27,6 +27,8 @@ class Cline < Formula
   on_macos do
     depends_on maximum_macos: :tahoe # doesn't run on macOS 27 and unable to update
   end
+
+  allow_network_access! [:build, :test]
 
   def install
     system "npm", "install", *std_npm_args

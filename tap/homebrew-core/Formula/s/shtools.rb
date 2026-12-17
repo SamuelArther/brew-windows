@@ -7,7 +7,7 @@ class Shtools < Formula
   head "https://github.com/SHTOOLS/SHTOOLS.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "da4bbf888de2efe7e11abef472f86bd02a4f3eb6e71ae850eb58c1e36b12f9a1"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "743551b8b4fbb287358339784e79e6ef3096cbcc31404cc99c5454b5786f5bef"
   end
 
   depends_on "fftw"
@@ -17,6 +17,8 @@ class Shtools < Formula
   on_linux do
     depends_on "libtool" => :build
   end
+
+  deny_network_access!
 
   def install
     system "make", "fortran"

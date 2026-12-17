@@ -1,12 +1,12 @@
 class Gnhf < Formula
   desc "Autonomous agent orchestrator for long-running coding tasks"
   homepage "https://github.com/kunchenguid/gnhf"
-  url "https://registry.npmjs.org/gnhf/-/gnhf-0.1.53.tgz"
-  sha256 "80a4d52c177c9512a797fb307d01b211dcb2510fb625557f386b07a3cd510e80"
+  url "https://registry.npmjs.org/gnhf/-/gnhf-0.1.54.tgz"
+  sha256 "f10e01da1438ea07e1908a5252c452f6f4e36d987524fd2d87abbd558dc6a9ec"
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "0351fbdc0ea683f79d9446b9e908a16954b3059be7fd9e701a40620a1244c3ba"
+    sha256 cellar: :any, x86_64_windows: "0c99f8fcba9d3410fff43b64d803c43e46490e7f847bd9a2767c172f4634beb4"
   end
 
   depends_on "node"

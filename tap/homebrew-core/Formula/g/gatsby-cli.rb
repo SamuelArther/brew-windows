@@ -6,7 +6,7 @@ class GatsbyCli < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "43a8526387d90eb58492854f804340596b967c4ebec02d9555c9a772e790449b"
+    sha256 cellar: :any, x86_64_windows: "06aa9b8b3db8a749102762c623a5931d940c45d28a16c12f40c4e4f72fa64ed6"
   end
 
   depends_on "node"
@@ -14,6 +14,8 @@ class GatsbyCli < Formula
   on_linux do
     depends_on "xsel"
   end
+
+  allow_network_access! [:build, :test]
 
   def install
     system "npm", "install", *std_npm_args

@@ -1,13 +1,13 @@
 class Forcecli < Formula
   desc "Command-line interface to Force.com"
   homepage "https://force-cli.herokuapp.com/"
-  url "https://github.com/ForceCLI/force/archive/refs/tags/v1.20.0.tar.gz"
-  sha256 "abb74bba5b9893b8396ca5aeba93d981c0fc99c57d6d2668041dd19e29167a5e"
+  url "https://github.com/ForceCLI/force/archive/refs/tags/v1.21.0.tar.gz"
+  sha256 "09bf4cebd470a135353d17a23b2350b5739c4289557c1c000249cbefeee05184"
   license "MIT"
   head "https://github.com/ForceCLI/force.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "25173ddd0b8c63c8957c3f64bbae139ca578526fc626d5eda4a630ad0a251c06"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "2070735ca61a2a8ece2688024ee287145a3f5d8f90de68e9ee57d8797e34a9ec"
   end
 
   depends_on "go" => :build

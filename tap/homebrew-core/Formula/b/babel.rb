@@ -1,12 +1,12 @@
 class Babel < Formula
   desc "Compiler for writing next generation JavaScript"
   homepage "https://babeljs.io/"
-  url "https://registry.npmjs.org/@babel/cli/-/cli-8.1.7.tgz"
-  sha256 "9354950475086a1dd2e41eb328a27b54d7787335453e251aa1e8e733d3af4e5e"
+  url "https://registry.npmjs.org/@babel/cli/-/cli-8.1.8.tgz"
+  sha256 "8098dd721649c53c11bce5d678e1dba03afba28e4e7861e4a2ad69cc10bffcac"
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "23b459913b3b0451d6e4483d349757fb70196767bd5ceaa83fd322ca75c71a1c"
+    sha256 cellar: :any, x86_64_windows: "c795f16e01076bddd0e4477e5eb1db2f179264c26e540c4d1665df2ed540c2c5"
   end
 
   depends_on "node"
