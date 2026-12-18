@@ -6,14 +6,16 @@ class Ovsx < Formula
   license "EPL-2.0"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "cf48e3318cb9be0e79bf4e42a73addeafdc4fb70ad3f2eb6c8cef157c50499b2"
+    sha256 cellar: :any, x86_64_windows: "cd035971b840301ee76dac33d3453560a60fe0a790374443d37af07c4ccc8535"
   end
 
   depends_on "node"
 
+  allow_network_access! :build
+
   def install
     system "npm", "install", *std_npm_args
-    bin.install_symlink Dir[libexec/"bin/*"]
+    bin.install_symlink libexec.glob("bin/*")
   end
 
   test do

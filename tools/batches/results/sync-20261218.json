@@ -1,0 +1,497 @@
+[
+  {
+    "name": "apify-cli",
+    "status": "ok",
+    "seconds": 101
+  },
+  {
+    "name": "arcane-cli",
+    "status": "build",
+    "seconds": 31
+  },
+  {
+    "name": "arduino-cli",
+    "status": "build",
+    "seconds": 5
+  },
+  {
+    "name": "asc",
+    "status": "ok",
+    "seconds": 95
+  },
+  {
+    "name": "aws-vault",
+    "status": "ok",
+    "seconds": 65
+  },
+  {
+    "name": "azcopy",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "bqlog",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "buildkite",
+    "status": "ok",
+    "seconds": 37
+  },
+  {
+    "name": "cadcraft-cli",
+    "status": "ok",
+    "seconds": 661
+  },
+  {
+    "name": "calm-cli",
+    "status": "ok",
+    "seconds": 124
+  },
+  {
+    "name": "chainloop-cli",
+    "status": "build",
+    "seconds": 7
+  },
+  {
+    "name": "cloudquery",
+    "status": "build",
+    "seconds": 4
+  },
+  {
+    "name": "clusterctl",
+    "status": "ok",
+    "seconds": 87
+  },
+  {
+    "name": "cminpack",
+    "status": "ok",
+    "seconds": 14
+  },
+  {
+    "name": "codex-acp",
+    "status": "ok",
+    "seconds": 41
+  },
+  {
+    "name": "context7-mcp",
+    "status": "ok",
+    "seconds": 107
+  },
+  {
+    "name": "ctx7",
+    "status": "ok",
+    "seconds": 40
+  },
+  {
+    "name": "deepline",
+    "status": "ok",
+    "seconds": 153
+  },
+  {
+    "name": "devcontainer",
+    "status": "ok",
+    "seconds": 27
+  },
+  {
+    "name": "diff-so-fancy",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "drydock",
+    "status": "ok",
+    "seconds": 312
+  },
+  {
+    "name": "eas-cli",
+    "status": "ok",
+    "seconds": 291
+  },
+  {
+    "name": "exploitdb",
+    "status": "ok",
+    "seconds": 157
+  },
+  {
+    "name": "fabric-ai",
+    "status": "ok",
+    "seconds": 239
+  },
+  {
+    "name": "faker",
+    "status": "ok",
+    "seconds": 60
+  },
+  {
+    "name": "fallow",
+    "status": "ok",
+    "seconds": 2141
+  },
+  {
+    "name": "fern-api",
+    "status": "ok",
+    "seconds": 38
+  },
+  {
+    "name": "fernflower",
+    "status": "ok",
+    "seconds": 14
+  },
+  {
+    "name": "firebase-cli",
+    "status": "ok",
+    "seconds": 350
+  },
+  {
+    "name": "gcx",
+    "status": "build",
+    "seconds": 8
+  },
+  {
+    "name": "gemini-api-cli",
+    "status": "ok",
+    "seconds": 130
+  },
+  {
+    "name": "gitea",
+    "status": "test",
+    "seconds": 191
+  },
+  {
+    "name": "go-passbolt-cli",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "happy-coder",
+    "status": "ok",
+    "seconds": 236
+  },
+  {
+    "name": "helidon",
+    "status": "ok",
+    "seconds": 131
+  },
+  {
+    "name": "hexo",
+    "status": "ok",
+    "seconds": 60
+  },
+  {
+    "name": "hf-mcp-server",
+    "status": "test",
+    "seconds": 115
+  },
+  {
+    "name": "immich-cli",
+    "status": "ok",
+    "seconds": 13
+  },
+  {
+    "name": "immudb",
+    "status": "test",
+    "seconds": 132
+  },
+  {
+    "name": "incus",
+    "status": "ok",
+    "seconds": 70
+  },
+  {
+    "name": "infisical",
+    "status": "ok",
+    "seconds": 190
+  },
+  {
+    "name": "istioctl",
+    "status": "ok",
+    "seconds": 244
+  },
+  {
+    "name": "itex2mml",
+    "status": "build",
+    "seconds": 24
+  },
+  {
+    "name": "jpeg-turbo",
+    "status": "ok",
+    "seconds": 179
+  },
+  {
+    "name": "jscpd",
+    "status": "ok",
+    "seconds": 565
+  },
+  {
+    "name": "juju",
+    "status": "build",
+    "seconds": 56
+  },
+  {
+    "name": "kor",
+    "status": "ok",
+    "seconds": 98
+  },
+  {
+    "name": "labctl",
+    "status": "ok",
+    "seconds": 20
+  },
+  {
+    "name": "ldcli",
+    "status": "ok",
+    "seconds": 150
+  },
+  {
+    "name": "lout",
+    "status": "ok",
+    "seconds": 24
+  },
+  {
+    "name": "mac",
+    "status": "ok",
+    "seconds": 34
+  },
+  {
+    "name": "marmot",
+    "status": "ok",
+    "seconds": 214
+  },
+  {
+    "name": "mcp-grafana",
+    "status": "build",
+    "seconds": 5
+  },
+  {
+    "name": "mcp-publisher",
+    "status": "ok",
+    "seconds": 39
+  },
+  {
+    "name": "mcp-remote",
+    "status": "ok",
+    "seconds": 20
+  },
+  {
+    "name": "mcp-toolbox",
+    "status": "build",
+    "seconds": 8
+  },
+  {
+    "name": "mmctl",
+    "status": "build",
+    "seconds": 44
+  },
+  {
+    "name": "nave",
+    "status": "ok",
+    "seconds": 12
+  },
+  {
+    "name": "newrelic-cli",
+    "status": "build",
+    "seconds": 41
+  },
+  {
+    "name": "node-red",
+    "status": "test",
+    "seconds": 93
+  },
+  {
+    "name": "oasis",
+    "status": "build",
+    "seconds": 46
+  },
+  {
+    "name": "open-code-review",
+    "status": "ok",
+    "seconds": 86
+  },
+  {
+    "name": "openapi-diff",
+    "status": "ok",
+    "seconds": 144
+  },
+  {
+    "name": "openapi-generator",
+    "status": "ok",
+    "seconds": 8
+  },
+  {
+    "name": "osmosis",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "osv-scanner",
+    "status": "build",
+    "seconds": 8
+  },
+  {
+    "name": "overarch",
+    "status": "ok",
+    "seconds": 8
+  },
+  {
+    "name": "ovsx",
+    "status": "ok",
+    "seconds": 173
+  },
+  {
+    "name": "owfs",
+    "status": "ok",
+    "seconds": 430
+  },
+  {
+    "name": "pkl",
+    "status": "ok",
+    "seconds": 491
+  },
+  {
+    "name": "polaris",
+    "status": "ok",
+    "seconds": 92
+  },
+  {
+    "name": "protolint",
+    "status": "ok",
+    "seconds": 24
+  },
+  {
+    "name": "pyperf",
+    "status": "ok",
+    "seconds": 42
+  },
+  {
+    "name": "python-sbom",
+    "status": "ok",
+    "seconds": 60
+  },
+  {
+    "name": "rapidfuzz-cpp",
+    "status": "ok",
+    "seconds": 8
+  },
+  {
+    "name": "rattler-index",
+    "status": "ok",
+    "seconds": 654
+  },
+  {
+    "name": "redocly-cli",
+    "status": "ok",
+    "seconds": 16
+  },
+  {
+    "name": "regal",
+    "status": "ok",
+    "seconds": 112
+  },
+  {
+    "name": "render",
+    "status": "build",
+    "seconds": 4
+  },
+  {
+    "name": "scalingo",
+    "status": "build",
+    "seconds": 8
+  },
+  {
+    "name": "scw",
+    "status": "ok",
+    "seconds": 140
+  },
+  {
+    "name": "skillshare",
+    "status": "ok",
+    "seconds": 65
+  },
+  {
+    "name": "snowflake",
+    "status": "ok",
+    "seconds": 84
+  },
+  {
+    "name": "spack",
+    "status": "ok",
+    "seconds": 79
+  },
+  {
+    "name": "sslscan",
+    "status": "build",
+    "seconds": 7
+  },
+  {
+    "name": "stellar-cli",
+    "status": "ok",
+    "seconds": 1834
+  },
+  {
+    "name": "stripe-cli",
+    "status": "build",
+    "seconds": 5
+  },
+  {
+    "name": "style-dictionary",
+    "status": "ok",
+    "seconds": 77
+  },
+  {
+    "name": "supabase-mcp-server",
+    "status": "ok",
+    "seconds": 39
+  },
+  {
+    "name": "tele",
+    "status": "ok",
+    "seconds": 113
+  },
+  {
+    "name": "temporal",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "texturecraft-cli",
+    "status": "ok",
+    "seconds": 746
+  },
+  {
+    "name": "tinyice",
+    "status": "ok",
+    "seconds": 49
+  },
+  {
+    "name": "tldx",
+    "status": "ok",
+    "seconds": 65
+  },
+  {
+    "name": "trurl",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "vnu",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "vue-language-server",
+    "status": "ok",
+    "seconds": 40
+  },
+  {
+    "name": "yorkie",
+    "status": "ok",
+    "seconds": 50
+  },
+  {
+    "name": "zot",
+    "status": "ok",
+    "seconds": 29
+  }
+]

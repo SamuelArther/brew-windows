@@ -6,7 +6,7 @@ class Overarch < Formula
   license "EPL-1.0"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "9ef2f43d2dda46dff7e94fe2dfb1956ee15600f58967db9a60ce6781653f4604"
+    sha256 cellar: :any, x86_64_windows: "8bed1a91606280e90d31b4e7c17c7c5f9b7ebfe8a9fb41fc26addb6529b89449"
   end
 
   head do
@@ -16,9 +16,17 @@ class Overarch < Formula
 
   depends_on "openjdk"
 
+  deny_network_access!
+
+  def fetch
+    return unless build.head?
+
+    system "lein", "deps"
+  end
+
   def install
     if build.head?
-      system "lein", "uberjar"
+      system "lein", "-o", "uberjar"
       jar = "target/overarch.jar"
     else
       jar = "overarch.jar"

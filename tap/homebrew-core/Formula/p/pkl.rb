@@ -1,13 +1,13 @@
 class Pkl < Formula
   desc "CLI for the Pkl programming language"
   homepage "https://pkl-lang.org"
-  url "https://github.com/apple/pkl/archive/refs/tags/0.33.1.tar.gz"
-  sha256 "1e244cff4c27cacf800a7db5efeb3c2709364556e67e37bb8369705db49a7a1a"
+  url "https://github.com/apple/pkl/archive/refs/tags/0.33.2.tar.gz"
+  sha256 "5652c2ce609a1fb2ce3370ebd3efe95fd633685def24bcc1174dba9d550d31ef"
   license "Apache-2.0"
   compatibility_version 1
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "039070dd70e9384f51e2170d4d09aa0952ddb4cbef8748661652379419a2c94b"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "922521438fc7b32189532469990727ae20eaddd16c313af7b3353b94226bb154"
   end
 
   depends_on "gradle" => :build
@@ -17,11 +17,14 @@ class Pkl < Formula
     depends_on "zlib-ng-compat"
   end
 
+  allow_network_access! :build
+
   def install
-    ENV["JAVA_HOME"] = formula_opt_prefix("openjdk@21")
+    ENV["JAVA_HOME"] = dep("openjdk").opt_prefix
 
     arch = Hardware::CPU.arm? ? "aarch64" : "amd64"
-    job_name = "pkl-cli:#{OS.mac? ? "mac" : "linux"}Executable#{arch.capitalize}"
+    target_os = OS.mac? ? "mac" : "linux"
+    job_name = "pkl-cli:#{target_os}Executable#{arch.capitalize}"
 
     args = %W[
       --no-daemon
@@ -30,7 +33,8 @@ class Pkl < Formula
     ]
 
     system "gradle", *args, job_name
-    bin.install "pkl-cli/build/executable/pkl-#{OS.mac? ? "macos" : "linux"}-#{arch}" => "pkl"
+    archive_os = OS.mac? ? "macos" : "linux"
+    bin.install "pkl-cli/build/executable/pkl-#{archive_os}-#{arch}" => "pkl"
     generate_completions_from_executable(bin/"pkl", "shell-completion")
   end
 

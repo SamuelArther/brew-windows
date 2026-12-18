@@ -1,13 +1,13 @@
 class StellarCli < Formula
   desc "Stellar command-line tool for interacting with the Stellar network"
   homepage "https://developers.stellar.org"
-  url "https://static.crates.io/crates/stellar-cli/stellar-cli-30.0.1.crate"
-  sha256 "c33c65392d9227c4628ecbb73041ae62bf81b25579badbabd27ebbbd6fa58992"
+  url "https://static.crates.io/crates/stellar-cli/stellar-cli-30.1.0.crate"
+  sha256 "8cc7dbaffc7ad5a63865c27700c99c03191452a44bee06763a445d52bea86379"
   license "Apache-2.0"
   head "https://github.com/stellar/stellar-cli.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "e843301fad53ac1506b9ac714037ed88429ad712b940f0caf2f0d82f0d476b4d"
+    sha256 cellar: :any, x86_64_windows: "6caf724cbefc84dccd005b62f31e42fd188ec305df7032a69c142555b65271aa"
   end
 
   depends_on "rust" => :build

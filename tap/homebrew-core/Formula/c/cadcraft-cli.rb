@@ -1,8 +1,8 @@
 class CadcraftCli < Formula
   desc "Headless CADCraft CLI and MCP server to inspect, convert and script drawings"
   homepage "https://getartcraft.com/apps/cadcraft"
-  url "https://github.com/storytold/cadcraft/archive/refs/tags/v0.21.0.tar.gz"
-  sha256 "e498ea16f8ff5dafe5cd34535aa4e0f36480b0ef909cd4535e21a2c08c8959b2"
+  url "https://github.com/storytold/cadcraft/archive/refs/tags/v0.22.1.tar.gz"
+  sha256 "61c3c71223d1621f3079f83a188490f9fb1f82c6357a3bb83cab5470e9896824"
   license any_of: ["MIT", "Apache-2.0"]
   head "https://github.com/storytold/cadcraft.git", branch: "main"
 
@@ -12,7 +12,7 @@ class CadcraftCli < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "25a37318fc16fb7ba700e2dc74fdcfe47cdffcdb48cc6d5491dee29210ee1df7"
+    sha256 cellar: :any, x86_64_windows: "037098fa3c9d83553c45bca050526705ae222355cb14171bfce1d64e3f6a4b94"
   end
 
   depends_on "rust" => :build

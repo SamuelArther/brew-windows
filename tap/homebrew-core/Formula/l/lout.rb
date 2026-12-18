@@ -1,14 +1,14 @@
 class Lout < Formula
   desc "Text formatting like TeX, but simpler"
   homepage "https://savannah.nongnu.org/projects/lout"
-  url "https://github.com/william8000/lout/archive/refs/tags/3.43.5.tar.gz"
-  sha256 "4fad5c0a23d42e05e127fa236b1bd60693829d61d98dcf2bec5d80b1a212bdaf"
+  url "https://github.com/william8000/lout/archive/refs/tags/3.43.6.tar.gz"
+  sha256 "af3b113d5706167ad49270d62ea497b3bf643757447a8d68a3b0f517aabc5478"
   license "GPL-3.0-or-later"
 
   deny_network_access!
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "9dbf867c9768f8d7d27b01ad25e932db7de72fd3a76636d00e0117d0bdb2c210"
+    sha256 cellar: :any, x86_64_windows: "8f0f38aaa8c9600bcd135aa3cb73f1622bc1b5654ad002bc243b4bc39474bfef"
   end
 
   def install

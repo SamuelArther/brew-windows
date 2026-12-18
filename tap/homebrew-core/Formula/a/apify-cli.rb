@@ -1,14 +1,12 @@
 class ApifyCli < Formula
   desc "Apify command-line interface"
   homepage "https://docs.apify.com/cli/"
-  url "https://registry.npmjs.org/apify-cli/-/apify-cli-1.14.0.tgz"
-  sha256 "ea5e8f17fbe2ab50455bfedc2db4e490acc6dfbea81861a8d6ca453bc7e210b6"
+  url "https://registry.npmjs.org/apify-cli/-/apify-cli-1.15.0.tgz"
+  sha256 "1d9725a680ff13ac20369be55960bf49590f7760c3c329cbe4b130055cbe60cf"
   license "Apache-2.0"
 
-  no_autobump! because: :bumped_by_upstream
-
   bottle do
-    sha256 cellar: :any, x86_64_windows: "2384f22d98e244d3f1681e6cc4e5527c4f11423fb3bbaf9c307d834f66d1e7d2"
+    sha256 cellar: :any, x86_64_windows: "14696b39c2870193889ac7ce4c1488807d9ca46abb82358c7ec5a3a7754a8ac4"
   end
 
   depends_on "node"

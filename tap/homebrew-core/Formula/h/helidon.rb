@@ -15,11 +15,15 @@ class Helidon < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "719abda8ec1fc30f644951ba69c06bb26f47256fc9facd2f5585c39788b307d3"
+    sha256 cellar: :any, x86_64_windows: "1acb477450a969c66ae67ad3b792e30f3f009f64eefbdf20193750e49447be65"
   end
 
   depends_on "maven"
   depends_on "openjdk"
+
+  # Unable to get `mvn dependency:go-offline` to fetch dependencies needed by `mvn package`.
+  # Test needs to bind to a port.
+  allow_network_access! [:build, :test]
 
   def install
     system "mvn", "package", "-f", "cli/impl/pom.xml", "-DskipTests"

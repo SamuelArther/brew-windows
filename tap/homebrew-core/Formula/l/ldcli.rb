@@ -1,13 +1,13 @@
 class Ldcli < Formula
   desc "CLI for managing LaunchDarkly feature flags"
   homepage "https://launchdarkly.com/docs/home/getting-started/ldcli"
-  url "https://github.com/launchdarkly/ldcli/archive/refs/tags/v3.16.0.tar.gz"
-  sha256 "ac06d967db75d1256cd73b88fabc41bdae20b57efeea148dd13611c9b740e566"
+  url "https://github.com/launchdarkly/ldcli/archive/refs/tags/v4.0.2.tar.gz"
+  sha256 "31e838f9fb7cfcdabdfc114dff06c97bee56e7e016b0ad25373f1983c06c289e"
   license "Apache-2.0"
   head "https://github.com/launchdarkly/ldcli.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "2c4f38899ac5ee8d1691ca4ecd8b51629de306240d36cfc348b5fc7e881b47e5"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "681f2300a28da77d52c4877d19303968129ff00ab3f3a8d13b89f285a0fdb43f"
   end
 
   depends_on "go" => :build

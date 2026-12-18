@@ -1,13 +1,13 @@
 class CodexAcp < Formula
   desc "ACP server that exposes Codex CLI functionality for ACP-compatible clients"
   homepage "https://github.com/agentclientprotocol/codex-acp"
-  url "https://registry.npmjs.org/@agentclientprotocol/codex-acp/-/codex-acp-2.16.0.tgz"
-  sha256 "21c87f92fa43e5c494ec5d714863b952c60a1b9fd86c8afd9f4f25c0bd6c60b5"
+  url "https://registry.npmjs.org/@agentclientprotocol/codex-acp/-/codex-acp-2.16.1.tgz"
+  sha256 "47decb2b1871bac53a3605c386e38a056850c010656f56a19e7668ee87f0eb81"
   license "Apache-2.0"
   head "https://github.com/agentclientprotocol/codex-acp.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "32d2908032d44e3ce694e82a9f50a3252f0dbd9da6f0e126b61ea2243b8177a3"
+    sha256 cellar: :any, x86_64_windows: "57807b3005501b074726fb8cbdf736ed72df8397b0cd2ef1295b48882f641de4"
   end
 
   depends_on "node"

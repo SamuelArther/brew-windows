@@ -11,7 +11,7 @@ class HappyCoder < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "adbc2b2e3866dcd973a40b2644242050cf901c9db1c7e04bfe281d0b6bbd631f"
+    sha256 cellar: :any, x86_64_windows: "b3740b1fb89356e812f6dc1cb4d0ff54b34e0ff43b24777030c9aff0497e320f"
   end
 
   # As of 1.1.5, happy has a required dependency on non-FOSS @anthropic-ai/claude-agent-sdk
@@ -23,6 +23,8 @@ class HappyCoder < Formula
   depends_on "difftastic"
   depends_on "node"
   depends_on "ripgrep"
+
+  allow_network_access! :build
 
   def install
     # Remove bundled binary archives before build

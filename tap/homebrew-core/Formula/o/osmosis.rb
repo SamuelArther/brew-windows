@@ -11,13 +11,15 @@ class Osmosis < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "425d20eec00f6014d8ab8d7104759170ef03ef86e77ff6f35fd2fd771ea30c5a"
+    sha256 cellar: :any, x86_64_windows: "fd060a93d2e616091727cca07f2845801f06ff5947fada8aa7088b1592943157"
   end
 
   depends_on "openjdk"
 
   # need to adjust home dir for a clean install
   patch :DATA
+
+  deny_network_access!
 
   def install
     libexec.install %w[bin/osmosis lib script]

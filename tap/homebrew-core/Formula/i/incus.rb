@@ -1,8 +1,8 @@
 class Incus < Formula
   desc "CLI client for interacting with Incus"
   homepage "https://linuxcontainers.org/incus"
-  url "https://linuxcontainers.org/downloads/incus/incus-7.6.tar.xz"
-  sha256 "3b492ff0710d56d23b0dbfc7f5b5320efee9f6f6472b9275d6abd443c889a395"
+  url "https://linuxcontainers.org/downloads/incus/incus-7.8.tar.xz"
+  sha256 "522c22e0e8372d0a1c52cc7cdb81af552747582661f5a0cbb4375b97a35c527c"
   license "Apache-2.0"
   head "https://github.com/lxc/incus.git", branch: "main"
 
@@ -12,8 +12,10 @@ class Incus < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "6f6e123538e61378a6db7fd558562716b61540824e78a7bb205f003c7e0debce"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "67d39a3cb46ee6b422aaf80424a46f6c528461396957a13b3234b0df1e303634"
   end
+
+  no_autobump! because: :bumped_by_upstream
 
   depends_on "go" => :build
 

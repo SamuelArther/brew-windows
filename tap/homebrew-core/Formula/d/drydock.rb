@@ -1,13 +1,13 @@
 class Drydock < Formula
   desc "Dashboard for a fleet of Git repositories"
   homepage "https://github.com/yetidevworks/drydock"
-  url "https://github.com/yetidevworks/drydock/archive/refs/tags/v1.4.2.tar.gz"
-  sha256 "5ee0696186293ae613de662a5d88bfa863b2f32f6be333c2a38fe4c902add2e9"
+  url "https://github.com/yetidevworks/drydock/archive/refs/tags/v1.4.3.tar.gz"
+  sha256 "06a716f95e0f0a33674088e8bc6a5c94d96ede7386d231fe42a4426ddbdb3f53"
   license "MIT"
   head "https://github.com/yetidevworks/drydock.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "f9603dd8a86e5dad708d9cec361aceef58dc9588f8ee32f708c2a814a39a7339"
+    sha256 cellar: :any, x86_64_windows: "68fe3c5b79f2d52811cd806df7ed9d6cc32474164c65955842f4a0dadc068baf"
   end
 
   depends_on "rust" => :build

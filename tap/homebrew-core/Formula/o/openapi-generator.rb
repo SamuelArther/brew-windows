@@ -11,20 +11,29 @@ class OpenapiGenerator < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "1fbe38a2039820a5bfc030bc43e3998c0002d5a0dc5e6b58aa8c6e34bf416d0e"
+    sha256 cellar: :any, x86_64_windows: "f52b22449d045391a53d7c45505405dd07ca88a7394071c7015558238d3249b1"
   end
 
   head do
     url "https://github.com/OpenAPITools/openapi-generator.git", branch: "master"
 
     depends_on "maven" => :build
+    depends_on "openjdk@25" => :build
   end
 
   depends_on "openjdk"
 
+  deny_network_access!
+
+  def fetch
+    return unless build.head?
+
+    ENV["JAVA_HOME"] = Language::Java.java_home("25")
+    system "mvn", "clean", "package", "-Dmaven.javadoc.skip=true", "-DskipTests"
+  end
+
   def install
     if build.head?
-      system "mvn", "clean", "package", "-Dmaven.javadoc.skip=true"
       libexec.install "modules/openapi-generator-cli/target/openapi-generator-cli.jar"
     else
       libexec.install "openapi-generator-cli-#{version}.jar" => "openapi-generator-cli.jar"

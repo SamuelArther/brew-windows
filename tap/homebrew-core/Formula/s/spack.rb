@@ -1,8 +1,8 @@
 class Spack < Formula
   desc "Package manager that builds multiple versions and configurations of software"
   homepage "https://spack.io"
-  url "https://github.com/spack/spack/archive/refs/tags/v1.2.2.tar.gz"
-  sha256 "ed39d08bc295571cdec23a4566cbd8aa7ef4ebd582013d43874471a2b1257bf5"
+  url "https://github.com/spack/spack/archive/refs/tags/v1.2.3.tar.gz"
+  sha256 "4be1ecacededdb59a280a88e7fad781beccfa15daf91d11642ff1e7947d90579"
   license any_of: ["Apache-2.0", "MIT"]
   head "https://github.com/spack/spack.git", branch: "develop"
 
@@ -12,7 +12,7 @@ class Spack < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "e7eaad98df4b615fb9577e7c606900829bccc78f7d1bce4c94742f5c79c731e6"
+    sha256 cellar: :any, x86_64_windows: "f7b00e04477d77aca9d8dd1fa12f28bac16d4a7bca97974d32fa73953d0e7451"
   end
 
   uses_from_macos "python"
