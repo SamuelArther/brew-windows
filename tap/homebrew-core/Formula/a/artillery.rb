@@ -5,13 +5,8 @@ class Artillery < Formula
   sha256 "ed6ff0b9cec653120805889eb0504bde36e923fda24dea817f2691af4ccb1188"
   license "MPL-2.0"
 
-  livecheck do
-    url "https://registry.npmjs.org/artillery/latest"
-    regex(%r{["'][^"' ]*?/artillery[._-]v?(\d+(?:[.-]\d+)+)\.t}i)
-  end
-
   bottle do
-    sha256 cellar: :any, x86_64_windows: "6062b5c95694b6e5e7e9164cce9bc5e2be1dacb4f433be7788bf6839a37a46b4"
+    sha256 cellar: :any, x86_64_windows: "f691995e02dd9456d919553bce06a2aec48e63019f2f7ca9d8883ac9b67636f7"
   end
 
   depends_on "node"

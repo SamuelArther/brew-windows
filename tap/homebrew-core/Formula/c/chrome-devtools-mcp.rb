@@ -1,12 +1,12 @@
 class ChromeDevtoolsMcp < Formula
   desc "Chrome DevTools for coding agents"
   homepage "https://github.com/chromedevtools/chrome-devtools-mcp"
-  url "https://registry.npmjs.org/chrome-devtools-mcp/-/chrome-devtools-mcp-1.15.0.tgz"
-  sha256 "c1f7d20fce72c1624deb0381c3ac1a8009bfbf4a48007cfb1f1a2b002209d6e9"
-  license "Apache-2.0"
+  url "https://registry.npmjs.org/chrome-devtools-mcp/-/chrome-devtools-mcp-1.17.0.tgz"
+  sha256 "c1d739dbc1b3345bde4085cce6d91ed4de4c77cc080d0201967eed941bd9a003"
+  license "BSD-3-Clause"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "ae6481d0d922b28a9e972026543183a791f26c7cf59e5d3bdec5d2a8380e81a8"
+    sha256 cellar: :any, x86_64_windows: "41cfeac6c4bf4a2f6db9a0e1a48260c4712acb6c314d1d7cf578b1f4896f7213"
   end
 
   depends_on "node"

@@ -7,8 +7,14 @@ class Nanorc < Formula
   head "https://github.com/scopatz/nanorc.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "1a6dbdb571aea8e56a68ef60b03e40a611a86e152631d7dd7c5ee6c65b966ee7"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "1a4044436ea4ebfcb860c84bcca18681aeb2a2030bddb4728104ab63904b5874"
   end
+
+  on_linux do
+    depends_on "nano" => :test
+  end
+
+  deny_network_access!
 
   def install
     pkgshare.install Dir["*.nanorc"]

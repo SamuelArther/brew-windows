@@ -1,18 +1,42 @@
 class Oxfmt < Formula
   desc "High-performance formatting tool for JavaScript and TypeScript"
   homepage "https://oxc.rs/"
-  url "https://registry.npmjs.org/oxfmt/-/oxfmt-0.83.0.tgz"
-  sha256 "382e44aa0bda4a43bad05cde8cc70fa0a1277059571327437ccaa40624bea533"
+  url "https://github.com/oxc-project/oxc/archive/refs/tags/oxfmt_v0.83.0.tar.gz"
+  sha256 "89a91384f165a575cd5c52b95833216062c43f04215cdb1c8a8a7ef7496d6d3e"
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "8a4a0669ec5218bedf7073d624ec899f980ac32f3fe870dd21c7d3ed65900045"
+    sha256 cellar: :any, x86_64_windows: "fc911c795cfa58dc66ca3b563e86fff7e837d9ab0f2b205d29af2f1d05d5f890"
   end
 
+  depends_on "cmake" => :build # for libmimalloc-sys2
+  depends_on "pnpm" => :build
+  depends_on "rust" => :build
   depends_on "node"
 
+  deny_network_access!
+
+  def fetch
+    # napi needs to download all targets
+    system "cargo", "fetch", "--locked", "--manifest-path", "apps/oxfmt/Cargo.toml"
+    system "pnpm", "with", "current", "install", "--frozen-lockfile", "--ignore-scripts"
+    cd "npm/oxfmt" do
+      system "npm", "install", *std_npm_args(prefix: Dir.mktmpdir)
+    end
+  end
+
   def install
-    system "npm", "install", *std_npm_args
+    ENV["CARGO_NET_OFFLINE"] = "true"
+    ENV["pnpm_config_pm_on_fail"] = "ignore"
+
+    system "pnpm", "--offline", "with", "current", "--dir", "apps/oxfmt", "run", "build"
+    mv "apps/oxfmt/dist", "npm/oxfmt/dist"
+
+    # Not using `pnpm deploy` as pnpm-lock.yaml was created with autoInstallPeers
+    cd "npm/oxfmt" do
+      system "npm", "install", "--offline", *std_npm_args
+      buildpath.install_metafiles # replace monorepo metafiles
+    end
     bin.install_symlink libexec.glob("bin/*")
   end
 

@@ -1,14 +1,14 @@
 class LaunchctlCompletion < Formula
   desc "Bash completion for Launchctl"
   homepage "https://github.com/CamJN/launchctl-completion"
-  url "https://github.com/CamJN/launchctl-completion/archive/refs/tags/v2.0.tar.gz"
-  sha256 "990499494562cedf361482c5bf9f89b3a8b6a8aee92fda4e1eadaacb96688ecd"
+  url "https://github.com/CamJN/launchctl-completion/archive/refs/tags/v2.1.tar.gz"
+  sha256 "f3059bdfe96fef9a52fdf94a02e31faa86d234e748188e236d7f7d7684c974ce"
   license "MIT"
 
   deny_network_access!
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "a93c812b9081212fc9a5b6696408b9bfa7823661037ab514e700d9f0003a7b80"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "cf49078c4ced5e6a454fe314650a9e49cd12526dffe2ff639a94facb60eb9e4e"
   end
 
   def install

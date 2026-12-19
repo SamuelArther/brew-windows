@@ -3,13 +3,13 @@ class PythonSbom < Formula
 
   desc "SBOMs for Python distributions: write PEP 770 CycloneDX SBOMs into wheels"
   homepage "https://python-sbom.readthedocs.io/en/latest/"
-  url "https://files.pythonhosted.org/packages/d0/c2/50ded9494732353e12beb1a7ad8d6118f489fb4dc2d2c54d1fcad6ca6a30/python_sbom-0.6.0.tar.gz"
-  sha256 "421c17401046b3eeafb5b46cdac1ff3b5d56664ea63fb2b0155977fe11c54898"
+  url "https://files.pythonhosted.org/packages/4c/5e/a831f11876d731585c0d5de2f13aed772d1cbc0e13220429be67927159f6/python_sbom-0.7.0.tar.gz"
+  sha256 "fdafa03cb556cf8132b78acbe9a033c56055d3a79e062d7666a5c37da502c4ff"
   license "MIT"
   head "https://github.com/tox-dev/python-sbom.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "faa455496a1fbac1e8dde17d42d7890b1a5a69c379137ac20ef3972f8af52c8c"
+    sha256 cellar: :any, x86_64_windows: "f83962e7c5800bc188dc56ea446005a1d80b2e5b4c901da0e6d28afadb1193ac"
   end
 
   depends_on "python@3.15"

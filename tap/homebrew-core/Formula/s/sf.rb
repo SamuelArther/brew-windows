@@ -5,15 +5,8 @@ class Sf < Formula
   sha256 "c617228feb484611793d9322a7593bd3a255c76f159a37df4371323fdf39f4c4"
   license "BSD-3-Clause"
 
-  livecheck do
-    url "https://registry.npmjs.org/@salesforce/cli/latest"
-    strategy :json do |json|
-      json["version"]
-    end
-  end
-
   bottle do
-    sha256 cellar: :any, x86_64_windows: "187ea7a5a7e10ee7c446eb50cd6796390409eb2263ff62f5bbeaf9d33794e620"
+    sha256 cellar: :any, x86_64_windows: "14b9b6823579992a66ede68d337002afe577766319b3cbe6d719cc7818e017e6"
   end
 
   depends_on "node"

@@ -1,8 +1,8 @@
 class TexturecraftCli < Formula
   desc "Headless TextureCraft CLI and MCP server to build, bake and export textures"
   homepage "https://getartcraft.com/apps/texturecraft"
-  url "https://github.com/storytold/texturecraft/archive/refs/tags/v0.7.3.tar.gz"
-  sha256 "22363b2e05e9cf554e0dfdcdf63d2fdc945c084b681526ea93a6d2594b056570"
+  url "https://github.com/storytold/texturecraft/archive/refs/tags/v0.7.4.tar.gz"
+  sha256 "69031c962bbae181a23007a9bb4e37d59a944dd3f224434f6f4f90729082d054"
   license any_of: ["MIT", "Apache-2.0"]
   head "https://github.com/storytold/texturecraft.git", branch: "main"
 
@@ -12,7 +12,7 @@ class TexturecraftCli < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "0daa35782d5ef7101941c1916458ba7536a9bd173880ee9b85c558a613cbcc73"
+    sha256 cellar: :any, x86_64_windows: "66b93a887512a34610997799193a0a02a31e46e39feb1690f64c80f6bb2db9f6"
   end
 
   depends_on "rust" => :build

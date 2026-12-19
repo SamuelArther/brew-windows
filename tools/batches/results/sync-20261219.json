@@ -1,0 +1,342 @@
+[
+  {
+    "name": "appwrite",
+    "status": "ok",
+    "seconds": 77
+  },
+  {
+    "name": "artillery",
+    "status": "ok",
+    "seconds": 670
+  },
+  {
+    "name": "asc",
+    "status": "ok",
+    "seconds": 99
+  },
+  {
+    "name": "ast-bro",
+    "status": "ok",
+    "seconds": 170
+  },
+  {
+    "name": "azion",
+    "status": "ok",
+    "seconds": 78
+  },
+  {
+    "name": "backlog-md",
+    "status": "ok",
+    "seconds": 42
+  },
+  {
+    "name": "c-blosc2",
+    "status": "ok",
+    "seconds": 48
+  },
+  {
+    "name": "chrome-devtools-mcp",
+    "status": "ok",
+    "seconds": 13
+  },
+  {
+    "name": "cmctl",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "cve-lite-cli",
+    "status": "ok",
+    "seconds": 14
+  },
+  {
+    "name": "delve",
+    "status": "ok",
+    "seconds": 22
+  },
+  {
+    "name": "diffle",
+    "status": "test",
+    "seconds": 779
+  },
+  {
+    "name": "docker-agent",
+    "status": "build",
+    "seconds": 9
+  },
+  {
+    "name": "docutils",
+    "status": "ok",
+    "seconds": 21
+  },
+  {
+    "name": "dolt",
+    "status": "build",
+    "seconds": 8
+  },
+  {
+    "name": "erpc",
+    "status": "test",
+    "seconds": 99
+  },
+  {
+    "name": "exploitdb",
+    "status": "ok",
+    "seconds": 175
+  },
+  {
+    "name": "fabric-ai",
+    "status": "ok",
+    "seconds": 268
+  },
+  {
+    "name": "fallow",
+    "status": "ok",
+    "seconds": 2294
+  },
+  {
+    "name": "fern-api",
+    "status": "ok",
+    "seconds": 37
+  },
+  {
+    "name": "firebase-cli",
+    "status": "ok",
+    "seconds": 327
+  },
+  {
+    "name": "forcecli",
+    "status": "ok",
+    "seconds": 48
+  },
+  {
+    "name": "glci",
+    "status": "ok",
+    "seconds": 23
+  },
+  {
+    "name": "glib",
+    "status": "build",
+    "seconds": 179
+  },
+  {
+    "name": "go-parquet-tools",
+    "status": "ok",
+    "seconds": 90
+  },
+  {
+    "name": "gomplate",
+    "status": "ok",
+    "seconds": 188
+  },
+  {
+    "name": "idnits",
+    "status": "ok",
+    "seconds": 31
+  },
+  {
+    "name": "infracost",
+    "status": "ok",
+    "seconds": 60
+  },
+  {
+    "name": "kanata",
+    "status": "ok",
+    "seconds": 78
+  },
+  {
+    "name": "kargo",
+    "status": "ok",
+    "seconds": 131
+  },
+  {
+    "name": "kosli-cli",
+    "status": "build",
+    "seconds": 4
+  },
+  {
+    "name": "lando-cli",
+    "status": "ok",
+    "seconds": 201
+  },
+  {
+    "name": "launchctl-completion",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "lizard-analyzer",
+    "status": "ok",
+    "seconds": 107
+  },
+  {
+    "name": "lout",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "mac",
+    "status": "ok",
+    "seconds": 38
+  },
+  {
+    "name": "markdownlint-cli2",
+    "status": "ok",
+    "seconds": 49
+  },
+  {
+    "name": "marmot",
+    "status": "build",
+    "seconds": 62
+  },
+  {
+    "name": "mcp-grafana",
+    "status": "build",
+    "seconds": 5
+  },
+  {
+    "name": "mcp-publisher",
+    "status": "ok",
+    "seconds": 67
+  },
+  {
+    "name": "md-tui",
+    "status": "ok",
+    "seconds": 587
+  },
+  {
+    "name": "n8n-mcp",
+    "status": "ok",
+    "seconds": 107
+  },
+  {
+    "name": "nanorc",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "nova-fairwinds",
+    "status": "build",
+    "seconds": 4
+  },
+  {
+    "name": "oxfmt",
+    "status": "ok",
+    "seconds": 642
+  },
+  {
+    "name": "phrase-cli",
+    "status": "ok",
+    "seconds": 18
+  },
+  {
+    "name": "playwright-cli",
+    "status": "ok",
+    "seconds": 23
+  },
+  {
+    "name": "playwright-mcp",
+    "status": "ok",
+    "seconds": 11
+  },
+  {
+    "name": "prestd",
+    "status": "ok",
+    "seconds": 111
+  },
+  {
+    "name": "pscale",
+    "status": "build",
+    "seconds": 4
+  },
+  {
+    "name": "python-sbom",
+    "status": "ok",
+    "seconds": 123
+  },
+  {
+    "name": "radamsa",
+    "status": "build",
+    "seconds": 6
+  },
+  {
+    "name": "rclip",
+    "status": "build",
+    "seconds": 29
+  },
+  {
+    "name": "redocly-cli",
+    "status": "ok",
+    "seconds": 16
+  },
+  {
+    "name": "redress",
+    "status": "ok",
+    "seconds": 13
+  },
+  {
+    "name": "rollup",
+    "status": "ok",
+    "seconds": 8
+  },
+  {
+    "name": "runyte",
+    "status": "ok",
+    "seconds": 660
+  },
+  {
+    "name": "sec",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "sf",
+    "status": "ok",
+    "seconds": 935
+  },
+  {
+    "name": "spectral-cli",
+    "status": "ok",
+    "seconds": 138
+  },
+  {
+    "name": "texturecraft-cli",
+    "status": "ok",
+    "seconds": 725
+  },
+  {
+    "name": "tgrep",
+    "status": "ok",
+    "seconds": 158
+  },
+  {
+    "name": "tidemail",
+    "status": "ok",
+    "seconds": 83
+  },
+  {
+    "name": "tox",
+    "status": "ok",
+    "seconds": 511
+  },
+  {
+    "name": "umple",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "uru",
+    "status": "build",
+    "seconds": 2
+  },
+  {
+    "name": "xbyak",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "zensical",
+    "status": "ok",
+    "seconds": 636
+  }
+]

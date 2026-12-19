@@ -6,13 +6,16 @@ class Prestd < Formula
   license "MIT"
   head "https://github.com/prest/prest.git", branch: "main"
 
+  # There can be a notable gap between when a version is tagged and a
+  # corresponding release is created, so we check the "latest" release instead
+  # of the Git tags.
   livecheck do
     url :stable
-    regex(/^v?(\d+(?:\.\d+)+)$/i)
+    strategy :github_latest
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "7a3ed9e67e06e3759f6093e7c08527f0a241802638f60ba73cbbf499bdba038d"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "0188c3d75d4ae10f998758f8cad0bce8ecdb8ae6befbf1167c8bda7f67e35058"
   end
 
   depends_on "go" => :build
