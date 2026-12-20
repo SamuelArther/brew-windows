@@ -1,12 +1,12 @@
 class NotionMcpServer < Formula
   desc "MCP Server for Notion"
   homepage "https://github.com/makenotion/notion-mcp-server"
-  url "https://registry.npmjs.org/@notionhq/notion-mcp-server/-/notion-mcp-server-2.6.2.tgz"
-  sha256 "55b25fdd74804a2c012cb2899bb4c54182782971899bcd03eb052473441308b3"
+  url "https://registry.npmjs.org/@notionhq/notion-mcp-server/-/notion-mcp-server-2.7.0.tgz"
+  sha256 "7072aa75a0d2131044cfc129d5525608b44b96d08620ff5dcab6a598d3988441"
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "930532de12c8c7bf8ed2be566a0b7afa21ad175e4155280bfa4d6d6bedffbfd6"
+    sha256 cellar: :any, x86_64_windows: "77645a59ceb4b0bb6d3183a8a112d8d3189ff8dad81a88edce4483c909dc1941"
   end
 
   depends_on "node"

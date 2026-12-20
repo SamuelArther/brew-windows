@@ -1,13 +1,13 @@
 class Slackdump < Formula
   desc "Export Slack data without admin privileges"
   homepage "https://github.com/rusq/slackdump"
-  url "https://github.com/rusq/slackdump/archive/refs/tags/v4.6.0.tar.gz"
-  sha256 "2fa8d74790e27cd0fed29930330d54b2087140376c881eaf11aba6ac80f879bf"
+  url "https://github.com/rusq/slackdump/archive/refs/tags/v4.6.1.tar.gz"
+  sha256 "2f6b5973443aec86f151806c0cb3cbfedea4a83b77567e7c19b2b3ba36eb817c"
   license "AGPL-3.0-only"
   head "https://github.com/rusq/slackdump.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "84b80852b5355cbc657d3f7b1260901055b1987139f29167313e423435fc8885"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "e86d001bdbd3e5c16e355226f6b8322f34f0a0e7217c5c1c018e39ec279e2297"
   end
 
   depends_on "go" => :build

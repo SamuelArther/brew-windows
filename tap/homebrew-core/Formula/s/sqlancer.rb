@@ -7,13 +7,19 @@ class Sqlancer < Formula
   head "https://github.com/sqlancer/sqlancer.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "087f7160eb21d6f0976adecc1154f2df8e91f28e87bf52ef55be63b1f8a2488d"
+    sha256 cellar: :any, x86_64_windows: "69720c69b5a2336da43e68ede3f7db56e2c3f204220d7f35a61b385c52526b88"
   end
 
   depends_on "maven" => :build
   depends_on "openjdk"
 
   uses_from_macos "sqlite" => :test
+
+  deny_network_access!
+
+  def fetch
+    system "mvn", "dependency:go-offline"
+  end
 
   def install
     if build.head?

@@ -1,13 +1,13 @@
 class Lsoff < Formula
   desc "List listening TCP and UDP ports"
   homepage "https://github.com/yutat23/lsoff"
-  url "https://github.com/yutat23/lsoff/archive/refs/tags/v0.1.6.tar.gz"
-  sha256 "d6acf3cace6fce7d56e02c3310023fb9bebf82d8a99ff672f1c4270141c25641"
+  url "https://github.com/yutat23/lsoff/archive/refs/tags/v0.1.7.tar.gz"
+  sha256 "13357a333afe2b5da2ee676d9cb5197d5fc7706d36e2a70f6fbc95dbfde2c514"
   license "MIT"
   head "https://github.com/yutat23/lsoff.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "adce1670555830310f5e22bee1a663dbf145127e8fb650168544e753f223898d"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "6c864150d89f346237011a62149f525cefed384e42f00dcb780639d16e64aad2"
   end
 
   depends_on "go" => :build

@@ -1,12 +1,12 @@
 class Worldmonitor < Formula
   desc "Command-line client for the World Monitor global intelligence API"
   homepage "https://worldmonitor.app/docs/cli"
-  url "https://registry.npmjs.org/worldmonitor/-/worldmonitor-0.2.2.tgz"
-  sha256 "74d7b9b0e60c09deeb2b99b659bb6cea4ecab3c755a7fd73774c2fb379bf3899"
+  url "https://registry.npmjs.org/worldmonitor/-/worldmonitor-0.2.3.tgz"
+  sha256 "f4544252d965db8b1702f83edd73a33ee2d5dc75a11b02e58e688bf88a17b056"
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "fd46dfa71fcfe89a3d468e4ca3b35044f9e745c137d4c6ab8a02d8a7f0bbc118"
+    sha256 cellar: :any, x86_64_windows: "d0f89a58f01f6ebe4ee09dfe5780c51a71de588a029d3a696b4c80d1999beb19"
   end
 
   depends_on "node"

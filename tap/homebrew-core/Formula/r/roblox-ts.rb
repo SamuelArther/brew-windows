@@ -6,14 +6,24 @@ class RobloxTs < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "a6756a87d66a4fdedf6464f86777946d2301e9b8d505a416af696c25d62824ee"
+    sha256 cellar: :any, x86_64_windows: "328e94e6a7b8411cd27f62daee209ec185eaa191412d0a0d49b77a2e4b082bf1"
   end
 
   depends_on "node"
 
+  deny_network_access!
+
+  def fetch
+    system "npm", "install", *std_npm_args(prefix: Dir.mktmpdir)
+  end
+
   def install
     system "npm", "install", *std_npm_args
     bin.install_symlink libexec.glob("bin/*")
+
+    # Remove optional fsevents to make an all bottle.
+    # This was default when scripts were run due to `node-gyp rebuild` failing
+    rm_r libexec/"lib/node_modules/roblox-ts/node_modules/fsevents" if OS.mac?
   end
 
   test do

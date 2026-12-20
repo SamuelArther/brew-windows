@@ -1,8 +1,8 @@
 class SpirvHeaders < Formula
   desc "Headers for SPIR-V"
   homepage "https://github.com/KhronosGroup/SPIRV-Headers"
-  url "https://github.com/KhronosGroup/SPIRV-Headers/archive/refs/tags/vulkan-sdk-1.4.363.0.tar.gz"
-  sha256 "5b3a0d099f5c7649e29c0938476c462e71d66ad89a0bde42fa1ba3eb476956c9"
+  url "https://github.com/KhronosGroup/SPIRV-Headers/archive/refs/tags/vulkan-sdk-1.4.370.0.tar.gz"
+  sha256 "81774784df75dbb93a5eb0561e66e90f656bf412f5ddd232cce7360e13fe0263"
   license "MIT"
   compatibility_version 1
   head "https://github.com/KhronosGroup/SPIRV-Headers.git", branch: "main"
@@ -13,7 +13,7 @@ class SpirvHeaders < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "cd1fa21d8ce6149411a028310ecb2271a8632bde966e97ec8252d614cca31941"
+    sha256 cellar: :any, x86_64_windows: "1efc96fa5b381ca59acfc9caaf60ebda22789f32554f0726dc4c7c465998316f"
   end
 
   depends_on "cmake" => [:build, :test]

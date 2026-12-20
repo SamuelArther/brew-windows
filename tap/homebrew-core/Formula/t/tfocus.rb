@@ -1,13 +1,13 @@
 class Tfocus < Formula
   desc "Tool for selecting and executing terraform plan/apply on specific resources"
   homepage "https://github.com/nwiizo/tfocus"
-  url "https://github.com/nwiizo/tfocus/archive/refs/tags/v0.1.5.tar.gz"
-  sha256 "cf8d841d170c551e8f669e8fe71b5c85f0f2b36623ca6e2b8189aa041e76b75d"
+  url "https://github.com/nwiizo/tfocus/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "5e0d59a00f9a2d2b37979765544fef26870f3b2a0ce2311742972f05334b1916"
   license "MIT"
   head "https://github.com/nwiizo/tfocus.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "2186dd2e40e6c732bc72df5d0ddf35c65a8d508e3a399fad2cd39fcddf1fde4a"
+    sha256 cellar: :any, x86_64_windows: "dd63096e66fb0b43376c5c90747c22774f020ed11ba2f79d5d821f2c01bbf7eb"
   end
 
   depends_on "rust" => :build

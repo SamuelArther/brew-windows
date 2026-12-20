@@ -1,13 +1,13 @@
 class AstBro < Formula
   desc "Fast AST-based code navigation, search, rewrite, and log squeezing"
   homepage "https://github.com/aeroxy/ast-bro"
-  url "https://github.com/aeroxy/ast-bro/archive/refs/tags/4.11.0.tar.gz"
-  sha256 "aa1e37462f3d90137b0aefa3263070ba0257469301f30e15e54c80b222631701"
+  url "https://github.com/aeroxy/ast-bro/archive/refs/tags/4.12.0.tar.gz"
+  sha256 "833b367f4b70d28e3adefcf990e217e17f90af4c0feaf02768a9bba50a81b843"
   license "MIT"
   head "https://github.com/aeroxy/ast-bro.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "1ad6641da3ab26ff1a7fd857ff9fbe4d85d84ed0d313504e89d32bf0e7483e07"
+    sha256 cellar: :any, x86_64_windows: "4555a0bfb627c5d403ad8ddf5de65db747de2ac27c5fb36b14b526f0a5d444ac"
   end
 
   depends_on "rust" => :build

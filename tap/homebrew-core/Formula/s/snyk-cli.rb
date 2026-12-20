@@ -1,12 +1,12 @@
 class SnykCli < Formula
   desc "Scans and monitors projects for security vulnerabilities"
   homepage "https://snyk.io"
-  url "https://registry.npmjs.org/snyk/-/snyk-1.1309.1.tgz"
-  sha256 "a58bd6a71bd4c3b759752933d3bee1c4c8b2c12f0206d8668a1ebb1dfb4e8c56"
+  url "https://registry.npmjs.org/snyk/-/snyk-1.1310.0.tgz"
+  sha256 "03704ce8eab401df2229d1ebcf2c0aa60c9f6af48e3a0c1df1ac1bf253dd50b4"
   license "Apache-2.0"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "cb2faa506ea03a27a09b2cdfee4f517ed091b966c729f193ddd01e586fd6d4fd"
+    sha256 cellar: :any, x86_64_windows: "3d2556401750655419b73144bc4ef48110d917f4b6e83fc2ee2724c11805a7d0"
   end
 
   depends_on "node"

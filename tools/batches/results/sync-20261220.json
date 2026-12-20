@@ -1,0 +1,297 @@
+[
+  {
+    "name": "acryl",
+    "status": "ok",
+    "seconds": 17
+  },
+  {
+    "name": "alejandra",
+    "status": "ok",
+    "seconds": 231
+  },
+  {
+    "name": "arcane-cli",
+    "status": "build",
+    "seconds": 59
+  },
+  {
+    "name": "asc",
+    "status": "ok",
+    "seconds": 122
+  },
+  {
+    "name": "ast-bro",
+    "status": "ok",
+    "seconds": 231
+  },
+  {
+    "name": "context7-mcp",
+    "status": "ok",
+    "seconds": 92
+  },
+  {
+    "name": "ctx7",
+    "status": "ok",
+    "seconds": 37
+  },
+  {
+    "name": "cyphernetes",
+    "status": "ok",
+    "seconds": 106
+  },
+  {
+    "name": "d2",
+    "status": "build",
+    "seconds": 15
+  },
+  {
+    "name": "deepline",
+    "status": "ok",
+    "seconds": 104
+  },
+  {
+    "name": "designcraft-cli",
+    "status": "ok",
+    "seconds": 958
+  },
+  {
+    "name": "dnscontrol",
+    "status": "build",
+    "seconds": 8
+  },
+  {
+    "name": "exploitdb",
+    "status": "ok",
+    "seconds": 182
+  },
+  {
+    "name": "f5c",
+    "status": "build",
+    "seconds": 94
+  },
+  {
+    "name": "fabric-ai",
+    "status": "ok",
+    "seconds": 138
+  },
+  {
+    "name": "fern-api",
+    "status": "ok",
+    "seconds": 15
+  },
+  {
+    "name": "immich-cli",
+    "status": "ok",
+    "seconds": 31
+  },
+  {
+    "name": "infisical",
+    "status": "ok",
+    "seconds": 317
+  },
+  {
+    "name": "kor",
+    "status": "ok",
+    "seconds": 80
+  },
+  {
+    "name": "kube-ps1",
+    "status": "ok",
+    "seconds": 28
+  },
+  {
+    "name": "libtatsu",
+    "status": "ok",
+    "seconds": 52
+  },
+  {
+    "name": "lsoff",
+    "status": "ok",
+    "seconds": 12
+  },
+  {
+    "name": "marmot",
+    "status": "build",
+    "seconds": 16
+  },
+  {
+    "name": "materialcraft-cli",
+    "status": "ok",
+    "seconds": 611
+  },
+  {
+    "name": "mcp-publisher",
+    "status": "ok",
+    "seconds": 42
+  },
+  {
+    "name": "mksh",
+    "status": "ok",
+    "seconds": 86
+  },
+  {
+    "name": "nanoflann",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "node-red",
+    "status": "test",
+    "seconds": 123
+  },
+  {
+    "name": "notion-mcp-server",
+    "status": "ok",
+    "seconds": 68
+  },
+  {
+    "name": "open-code-review",
+    "status": "ok",
+    "seconds": 71
+  },
+  {
+    "name": "prestd",
+    "status": "ok",
+    "seconds": 59
+  },
+  {
+    "name": "pynitrokey",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "python-sbom",
+    "status": "ok",
+    "seconds": 96
+  },
+  {
+    "name": "redocly-cli",
+    "status": "ok",
+    "seconds": 31
+  },
+  {
+    "name": "repl",
+    "status": "test",
+    "seconds": 5
+  },
+  {
+    "name": "resterm",
+    "status": "ok",
+    "seconds": 162
+  },
+  {
+    "name": "retire",
+    "status": "ok",
+    "seconds": 14
+  },
+  {
+    "name": "roblox-ts",
+    "status": "ok",
+    "seconds": 23
+  },
+  {
+    "name": "rollup",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "rulesync",
+    "status": "ok",
+    "seconds": 67
+  },
+  {
+    "name": "sccache",
+    "status": "ok",
+    "seconds": 472
+  },
+  {
+    "name": "sip",
+    "status": "ok",
+    "seconds": 52
+  },
+  {
+    "name": "slackdump",
+    "status": "ok",
+    "seconds": 51
+  },
+  {
+    "name": "snyk-cli",
+    "status": "ok",
+    "seconds": 181
+  },
+  {
+    "name": "spirv-headers",
+    "status": "ok",
+    "seconds": 24
+  },
+  {
+    "name": "sqlancer",
+    "status": "ok",
+    "seconds": 72
+  },
+  {
+    "name": "tele",
+    "status": "ok",
+    "seconds": 76
+  },
+  {
+    "name": "tesseract",
+    "status": "ok",
+    "seconds": 587
+  },
+  {
+    "name": "textql",
+    "status": "ok",
+    "seconds": 59
+  },
+  {
+    "name": "tfmcp",
+    "status": "ok",
+    "seconds": 361
+  },
+  {
+    "name": "tfocus",
+    "status": "ok",
+    "seconds": 63
+  },
+  {
+    "name": "tfstate-lookup",
+    "status": "ok",
+    "seconds": 124
+  },
+  {
+    "name": "tox",
+    "status": "ok",
+    "seconds": 444
+  },
+  {
+    "name": "unciv",
+    "status": "ok",
+    "seconds": 13
+  },
+  {
+    "name": "vals",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "worldmonitor",
+    "status": "ok",
+    "seconds": 13
+  },
+  {
+    "name": "x-cmd",
+    "status": "ok",
+    "seconds": 39
+  },
+  {
+    "name": "yeet",
+    "status": "ok",
+    "seconds": 46
+  },
+  {
+    "name": "zerolang",
+    "status": "test",
+    "seconds": 6
+  }
+]

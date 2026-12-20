@@ -1,12 +1,12 @@
 class Acryl < Formula
   desc "Build agentic apps from plugins: ACRYL Control Center and its launcher"
   homepage "https://acryl.dev"
-  url "https://registry.npmjs.org/acryl/-/acryl-0.4.3.tgz"
-  sha256 "80212e6b0ac37e6c7ce8f35aebe48f0274fb76af6adf1a0fc5e5c7f8781a2676"
+  url "https://registry.npmjs.org/acryl/-/acryl-0.4.5.tgz"
+  sha256 "1a9db634316ccc000f7028681b228b51fe538d17f5faa3cded19a3af4f0d3680"
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "3ea783c2f07cf026268b03a25fecff54afbb38000a26d6e81a83d18409a1c5a4"
+    sha256 cellar: :any, x86_64_windows: "da2dedc89104e6ba92500d74092a1e0395740044b5f345c1b250c293a0582d5a"
   end
 
   depends_on "node"
