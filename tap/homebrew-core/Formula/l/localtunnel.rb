@@ -6,7 +6,7 @@ class Localtunnel < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "7480ca71dad8a0647fa055d3a59bff6223f86073138f31f6db63b35b8c49f642"
+    sha256 cellar: :any, x86_64_windows: "a4f01254da04ca13f52d141ec6da06a73428987d10e503595209e9745c2df896"
   end
 
   depends_on "node"
@@ -23,10 +23,24 @@ class Localtunnel < Formula
     ENV["NODE_NO_WARNINGS"] = "1"
 
     require "pty"
-    port = free_port
+    require "socket"
 
-    stdout, _stdin, _pid = PTY.spawn("#{bin}/lt --port #{port}")
-    assert_match "your url is:", stdout.readline
+    # Fake tunnel server, so the test does not depend on localtunnel.me
+    tunnel = TCPServer.new("127.0.0.1", 0)
+    server = TCPServer.new("127.0.0.1", 0)
+    Thread.new do
+      socket = server.accept
+      socket.gets("\r\n\r\n")
+      body = { id: "brew", ip: "127.0.0.1", port: tunnel.addr[1], url: "https://brew.localtunnel.me" }.to_json
+      socket.write "HTTP/1.1 200 OK\r\nContent-Type: application/json\r\n" \
+                   "Content-Length: #{body.bytesize}\r\nConnection: close\r\n\r\n#{body}"
+      socket.close
+    end
+
+    stdout, _stdin, _pid = PTY.spawn("#{bin}/lt --port #{free_port} --host http://127.0.0.1:#{server.addr[1]}")
+    assert_match "your url is: https://brew.localtunnel.me", stdout.readline
+    # `lt` opens the tunnel connection to the address the server returned
+    tunnel.accept.close
 
     assert_match version.to_s, shell_output("#{bin}/lt --version")
   end

@@ -1,13 +1,13 @@
 class Wego < Formula
   desc "Weather app for the terminal"
   homepage "https://github.com/schachmat/wego"
-  url "https://github.com/schachmat/wego/archive/refs/tags/2.4.tar.gz"
-  sha256 "5ae1c76a322ff2e295034a801755c42b0cb6bdef5ab205af42cf95dbf7c570f4"
+  url "https://github.com/schachmat/wego/archive/refs/tags/3.0.1.tar.gz"
+  sha256 "5ee182f9a821f148a9e810c442bfe6f082276dc65e48782eb1d8e74c0f6ab234"
   license "ISC"
   head "https://github.com/schachmat/wego.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "6b7a2967be609afb25ae967f8760642ccdb42ff5a06e4ffbbc6621974d3fcadc"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "a65846ed04d3dffb85834dec4391bb1c9727e0da0a1decee3fd144e53c2b5e5c"
   end
 
   depends_on "go" => :build
@@ -24,6 +24,6 @@ class Wego < Formula
 
   test do
     ENV["WEGORC"] = testpath/".wegorc"
-    assert_match(/No .*API key specified./, shell_output("#{bin}/wego 2>&1", 1))
+    assert_match(/no .*API key specified./, shell_output("#{bin}/wego 2>&1", 1))
   end
 end

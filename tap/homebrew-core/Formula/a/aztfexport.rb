@@ -2,13 +2,13 @@ class Aztfexport < Formula
   desc "Bring your existing Azure resources under the management of Terraform"
   homepage "https://azure.github.io/aztfexport/"
   url "https://github.com/Azure/aztfexport.git",
-      tag:      "v0.21.0",
-      revision: "102efbe46abb01649b7c6dbfa49da5a8704bf180"
+      tag:      "v0.21.1",
+      revision: "76a00502db14a5cc41f4d14252528cdc55d86319"
   license "MPL-2.0"
   head "https://github.com/Azure/aztfexport.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "daa11e03413ac74a13bc0be9018bdd9b76dcf46613bce221b1478b9451255a28"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "300f39686a1d42f9602f4f419c8d155f04181d160a0910b517162f9009f6d97d"
   end
 
   depends_on "go" => :build

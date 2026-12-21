@@ -1,12 +1,12 @@
 class TfstateLookup < Formula
   desc "Lookup resource attributes in tfstate"
   homepage "https://github.com/fujiwara/tfstate-lookup"
-  url "https://github.com/fujiwara/tfstate-lookup/archive/refs/tags/v1.13.0.tar.gz"
-  sha256 "dad1c9237f4d583348934176a97f356013cb76d3fc9b990f50961d422c8c91bd"
+  url "https://github.com/fujiwara/tfstate-lookup/archive/refs/tags/v1.14.0.tar.gz"
+  sha256 "ea5f166dd68309400f08548d2ffe01691da8757bcaf8730f6884785cf612a004"
   license "MPL-2.0"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "21c52158a76feec9418d52eddf692a74a0bcc5f52946afdbb55a7e9d50d097eb"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "7319e838cd3ad54c1b93b02727cf45ec9ec466ae9ef65c721eb6bffaedd7a082"
   end
 
   depends_on "go" => :build

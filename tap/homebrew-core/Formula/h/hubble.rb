@@ -1,8 +1,8 @@
 class Hubble < Formula
   desc "Network, Service & Security Observability for Kubernetes using eBPF"
   homepage "https://github.com/cilium/hubble"
-  url "https://github.com/cilium/hubble/archive/refs/tags/v1.20.5.tar.gz"
-  sha256 "eb31a0e3c4fd21528b644afc79387f1d227ce3cea8a89a361a789d091b18e519"
+  url "https://github.com/cilium/hubble/archive/refs/tags/v1.20.6.tar.gz"
+  sha256 "ded5d306e8a23004635540deaa886ce69e65ad3c681d788056a8b501c69b6e84"
   license "Apache-2.0"
   head "https://github.com/cilium/hubble.git", branch: "main"
 
@@ -15,7 +15,7 @@ class Hubble < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "5ede97c4dca803e4cfc49b9a21ae700141e5305d5b72d234962f0e55fb88c2bb"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "96475f4318b9acbde69218a78a88c8b26f4f6e754c4db55836efdc59ec1f0398"
   end
 
   depends_on "go" => :build

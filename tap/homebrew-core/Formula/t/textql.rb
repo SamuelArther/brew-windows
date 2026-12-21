@@ -1,15 +1,15 @@
 class Textql < Formula
   desc "Execute SQL against structured text like CSV or TSV"
   homepage "https://dinedal.github.io/textql/"
-  url "https://github.com/dinedal/textql/archive/refs/tags/v2.1.0.tar.gz"
-  sha256 "7c0adbfbc918ca3d2930cdb4aeb659470b3a5a880deebb370224f85f74d85fff"
+  url "https://github.com/dinedal/textql/archive/refs/tags/v2.2.0.tar.gz"
+  sha256 "314dcb34b9845753f650efd1f4a75e8541b9698b6b16a3f30acc7e8e3bf720fd"
   license all_of: [
     "MIT",
     "BSD-3-Clause", # sqlparser/
   ]
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "3c270b2bd188cd8123450f57a3af826f4b09a4128a5ce86c5689cbc328d58f65"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "f42d33ca7d66ad713ddc138c80f9ffe5fd883cb1fb03ff18602812766a0edc4a"
   end
 
   depends_on "go" => :build

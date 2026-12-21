@@ -1,13 +1,13 @@
 class YubikeyAgent < Formula
   desc "Seamless ssh-agent for YubiKeys and other PIV tokens"
   homepage "https://github.com/FiloSottile/yubikey-agent"
-  url "https://github.com/FiloSottile/yubikey-agent/archive/refs/tags/v0.1.6.tar.gz"
-  sha256 "f156d089376772a34d2995f8261d821369a96a248ab586d27e3be0d9b72d7426"
+  url "https://github.com/FiloSottile/yubikey-agent/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "98d9252174340e7fccef6668e88d66eefbeac19fe06877a977cd4dae01b13925"
   license "BSD-3-Clause"
   head "https://github.com/FiloSottile/yubikey-agent.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "4e8aff953aa5dfef555cf40f294c7e1b1b13672c79513ccbfcd85c391933f709"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "20995d6aed4b4c2c25183006feeaa1584c4ff0b0038328fb69ef6a492de23df8"
   end
 
   depends_on "go" => :build

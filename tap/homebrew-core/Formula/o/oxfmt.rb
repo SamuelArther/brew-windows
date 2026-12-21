@@ -5,8 +5,13 @@ class Oxfmt < Formula
   sha256 "89a91384f165a575cd5c52b95833216062c43f04215cdb1c8a8a7ef7496d6d3e"
   license "MIT"
 
+  livecheck do
+    url :stable
+    regex(/^oxfmt[._-]v?(\d+(?:\.\d+)+)$/i)
+  end
+
   bottle do
-    sha256 cellar: :any, x86_64_windows: "fc911c795cfa58dc66ca3b563e86fff7e837d9ab0f2b205d29af2f1d05d5f890"
+    sha256 cellar: :any, x86_64_windows: "163bfd3a9ed2ff07f569e06fe4aa73c5888bc17738069918c904a7c6b763f47c"
   end
 
   depends_on "cmake" => :build # for libmimalloc-sys2

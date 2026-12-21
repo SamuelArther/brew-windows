@@ -3,12 +3,12 @@ class Tox < Formula
 
   desc "Generic Python virtualenv management and test command-line tool"
   homepage "https://tox.wiki/en/latest/"
-  url "https://files.pythonhosted.org/packages/b6/3a/ed1f6e5fc5a4e1d189d0a0a9992713f904e76d35cb50556a9dfe2b0e0d16/tox-4.71.0.tar.gz"
-  sha256 "85ec96088bcbbc02ba08f0c1b412fdb2d23d6e44d4fa6515c1c814d80ff5598c"
+  url "https://files.pythonhosted.org/packages/46/4f/fbad4a8d9f0f98e2244d60ee9ba4e3588b4100d272bbbc0b1182267fdbc5/tox-4.71.1.tar.gz"
+  sha256 "edb1f1c35f37ad6a8e67d3ce0cf9c06d176da33bf1b6e1f1751e502b8e2a6d20"
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "7f87a6597f6908e51077455326fd798d2572345742d961abf34c98fa840af975"
+    sha256 cellar: :any, x86_64_windows: "c11f1eef10cabbb7e8de9a8055f1489fbe2227672ec5e40f1ca0c7b980933144"
   end
 
   depends_on "rust" => :build # for filelock > python-sbom-backend > uv_build > maturin

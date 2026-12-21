@@ -1,8 +1,8 @@
 class EffectcraftCli < Formula
   desc "Headless EffectCraft motion graphics renderer and scripting tool, with MCP"
   homepage "https://getartcraft.com/apps/effectcraft"
-  url "https://github.com/storytold/effectcraft/archive/refs/tags/v0.26.0.tar.gz"
-  sha256 "c63bc708a0190b54ac14d059d80e24530eb6e60367274380738322a0d5954ec7"
+  url "https://github.com/storytold/effectcraft/archive/refs/tags/v0.27.0.tar.gz"
+  sha256 "38375a46f79e5c4c4da3036c91a98c58640b4cabbbf87f9e026a3e87149e8284"
   license any_of: ["MIT", "Apache-2.0"]
   head "https://github.com/storytold/effectcraft.git", branch: "main"
 
@@ -12,7 +12,7 @@ class EffectcraftCli < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "62220f2f11640479ece129702967126b1c13050a4e715098f0cc394b9202e9d3"
+    sha256 cellar: :any, x86_64_windows: "91e57bd113a3e8492e0803821a2e853623fd918399c4f7833475dd1576c46b7f"
   end
 
   depends_on "rust" => :build

@@ -11,7 +11,7 @@ class StressNg < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "6089f2c71d727aea38ce1a53c7e03140f0fc0c78fc4c02c94a336a613748b65d"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "cb48d358947cba6164fb8e1161653beefe90212cb2e9a4b3f3778fb874214c70"
   end
 
   uses_from_macos "libxcrypt"
@@ -21,6 +21,8 @@ class StressNg < Formula
     depends_on "gmp"
     depends_on "zlib-ng-compat"
   end
+
+  deny_network_access!
 
   def install
     # disable target_clones so no non-baseline (AVX-512) code lands in the bottle

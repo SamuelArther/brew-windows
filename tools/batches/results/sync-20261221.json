@@ -1,0 +1,267 @@
+[
+  {
+    "name": "algernon",
+    "status": "build",
+    "seconds": 43
+  },
+  {
+    "name": "arcane-cli",
+    "status": "build",
+    "seconds": 10
+  },
+  {
+    "name": "asc",
+    "status": "ok",
+    "seconds": 119
+  },
+  {
+    "name": "aztfexport",
+    "status": "ok",
+    "seconds": 126
+  },
+  {
+    "name": "backlog-md",
+    "status": "ok",
+    "seconds": 45
+  },
+  {
+    "name": "berglas",
+    "status": "ok",
+    "seconds": 77
+  },
+  {
+    "name": "c-blosc2",
+    "status": "ok",
+    "seconds": 48
+  },
+  {
+    "name": "cargo-binstall",
+    "status": "build",
+    "seconds": 129
+  },
+  {
+    "name": "ccusage",
+    "status": "build",
+    "seconds": 75
+  },
+  {
+    "name": "chainloop-cli",
+    "status": "build",
+    "seconds": 7
+  },
+  {
+    "name": "clojurescript",
+    "status": "ok",
+    "seconds": 30
+  },
+  {
+    "name": "cx",
+    "status": "ok",
+    "seconds": 452
+  },
+  {
+    "name": "darkline-cli",
+    "status": "build",
+    "seconds": 145
+  },
+  {
+    "name": "darnit",
+    "status": "build",
+    "seconds": 23
+  },
+  {
+    "name": "deepline",
+    "status": "ok",
+    "seconds": 69
+  },
+  {
+    "name": "effectcraft-cli",
+    "status": "ok",
+    "seconds": 1861
+  },
+  {
+    "name": "exploitdb",
+    "status": "ok",
+    "seconds": 141
+  },
+  {
+    "name": "fabric-ai",
+    "status": "ok",
+    "seconds": 225
+  },
+  {
+    "name": "fedify",
+    "status": "build",
+    "seconds": 347
+  },
+  {
+    "name": "flowrs",
+    "status": "ok",
+    "seconds": 445
+  },
+  {
+    "name": "gitlab-ci-local",
+    "status": "build",
+    "seconds": 4
+  },
+  {
+    "name": "grails",
+    "status": "test",
+    "seconds": 187
+  },
+  {
+    "name": "hubble",
+    "status": "ok",
+    "seconds": 104
+  },
+  {
+    "name": "ipatool",
+    "status": "ok",
+    "seconds": 43
+  },
+  {
+    "name": "jd",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "keploy",
+    "status": "build",
+    "seconds": 13
+  },
+  {
+    "name": "libzzip",
+    "status": "ok",
+    "seconds": 26
+  },
+  {
+    "name": "localtunnel",
+    "status": "ok",
+    "seconds": 11
+  },
+  {
+    "name": "mackup",
+    "status": "ok",
+    "seconds": 79
+  },
+  {
+    "name": "micasa",
+    "status": "build",
+    "seconds": 4
+  },
+  {
+    "name": "open-code-review",
+    "status": "ok",
+    "seconds": 59
+  },
+  {
+    "name": "osv-scanner",
+    "status": "build",
+    "seconds": 7
+  },
+  {
+    "name": "oxfmt",
+    "status": "ok",
+    "seconds": 728
+  },
+  {
+    "name": "oxvg",
+    "status": "ok",
+    "seconds": 414
+  },
+  {
+    "name": "quick-lint-js",
+    "status": "ok",
+    "seconds": 87
+  },
+  {
+    "name": "rollup",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "rulesync",
+    "status": "ok",
+    "seconds": 98
+  },
+  {
+    "name": "rustfs-cli",
+    "status": "ok",
+    "seconds": 614
+  },
+  {
+    "name": "safeint",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "seven-kingdoms-ambition",
+    "status": "build",
+    "seconds": 144
+  },
+  {
+    "name": "skillshare",
+    "status": "ok",
+    "seconds": 104
+  },
+  {
+    "name": "stress-ng",
+    "status": "ok",
+    "seconds": 307
+  },
+  {
+    "name": "swc",
+    "status": "ok",
+    "seconds": 547
+  },
+  {
+    "name": "termframe",
+    "status": "ok",
+    "seconds": 277
+  },
+  {
+    "name": "textql",
+    "status": "ok",
+    "seconds": 66
+  },
+  {
+    "name": "tfstate-lookup",
+    "status": "ok",
+    "seconds": 94
+  },
+  {
+    "name": "tox",
+    "status": "ok",
+    "seconds": 455
+  },
+  {
+    "name": "victoriametrics",
+    "status": "build",
+    "seconds": 23
+  },
+  {
+    "name": "wego",
+    "status": "ok",
+    "seconds": 52
+  },
+  {
+    "name": "yubikey-agent",
+    "status": "ok",
+    "seconds": 11
+  },
+  {
+    "name": "zerolang",
+    "status": "ok",
+    "seconds": 14
+  },
+  {
+    "name": "zot",
+    "status": "ok",
+    "seconds": 54
+  },
+  {
+    "name": "zshireki",
+    "status": "build",
+    "seconds": 12
+  }
+]

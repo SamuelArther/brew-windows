@@ -13,11 +13,13 @@ class Clojurescript < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "488f53ffb9cf8f2e1dbfce0f324c245eddc62801203fc8f463bb2667197caa1b"
+    sha256 cellar: :any, x86_64_windows: "2b9ccbafb05516f4ab8f5f1acd6540f34c714b5a3bc97782dd34561f23d0444e"
   end
 
   depends_on "node" => :test
   depends_on "openjdk"
+
+  allow_network_access! :test
 
   def install
     libexec.install "cljs.jar"
