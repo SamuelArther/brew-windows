@@ -1,8 +1,8 @@
 class Oxfmt < Formula
   desc "High-performance formatting tool for JavaScript and TypeScript"
   homepage "https://oxc.rs/"
-  url "https://github.com/oxc-project/oxc/archive/refs/tags/oxfmt_v0.83.0.tar.gz"
-  sha256 "89a91384f165a575cd5c52b95833216062c43f04215cdb1c8a8a7ef7496d6d3e"
+  url "https://github.com/oxc-project/oxc/archive/refs/tags/oxfmt_v0.84.0.tar.gz"
+  sha256 "5a02d07cdfaeda515d440002748c130b0803707a65d3f84cc9302893290eca53"
   license "MIT"
 
   livecheck do
@@ -11,7 +11,7 @@ class Oxfmt < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "163bfd3a9ed2ff07f569e06fe4aa73c5888bc17738069918c904a7c6b763f47c"
+    sha256 cellar: :any, x86_64_windows: "a55fae90a6e4e629f6fcb255192ec00a5159f07167b7fc331190acfc70e7dc82"
   end
 
   depends_on "cmake" => :build # for libmimalloc-sys2

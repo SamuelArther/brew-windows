@@ -7,7 +7,7 @@ class ParquetCli < Formula
   head "https://github.com/apache/parquet-java.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "f666ac556506428ca689bcefa8dd255635d8d4744a3dd0c090e694be1ce953d5"
+    sha256 cellar: :any, x86_64_windows: "89f7da6e73e6edc8405bbada4d92596ae9522797dbd584051c4cac7319dd9c38"
   end
 
   depends_on "maven" => :build
@@ -16,16 +16,19 @@ class ParquetCli < Formula
   # https://issues.apache.org/jira/browse/HADOOP-19212
   depends_on "openjdk@21"
 
+  allow_network_access! :build
+
   def install
     cd "parquet-cli" do
       system "mvn", "clean", "package", "-DskipTests=true"
       system "mvn", "dependency:copy-dependencies"
       libexec.install "target/parquet-cli-#{version}.jar"
       libexec.install Dir["target/dependency/*"]
+      openjdk_bin = dep("openjdk").opt_bin
       (bin/"parquet").write <<~SH
         #!/bin/sh
         set -e
-        exec "#{formula_opt_bin("openjdk@21")}/java" -cp "#{libexec}/*" org.apache.parquet.cli.Main "$@"
+        exec "#{openjdk_bin}/java" -cp "#{libexec}/*" org.apache.parquet.cli.Main "$@"
       SH
     end
 

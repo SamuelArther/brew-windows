@@ -1,8 +1,8 @@
 class Epinio < Formula
   desc "CLI for Epinio, the Application Development Engine for Kubernetes"
   homepage "https://epinio.io/"
-  url "https://github.com/epinio/epinio/archive/refs/tags/v1.14.4.tar.gz"
-  sha256 "0b6a5506c84077fd9fa39e812e171622a2273beea3af9d1b693cb4247646a1b6"
+  url "https://github.com/epinio/epinio/archive/refs/tags/v1.14.5.tar.gz"
+  sha256 "3b5e9b1cae181d6c885dd636ac69bc0badf2f9f7cee9bb5602a98a5996c6f422"
   license "Apache-2.0"
 
   # Upstream creates a stable version tag ahead of release but a version isn't
@@ -14,7 +14,7 @@ class Epinio < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "a2e12e8e0d0fd786c460abe44564857a3ea8d64660056e333a5964f8eec78169"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "2a5b55c4bc036ca46c410f8a15a96c855132834d635355a4eba171b4f645e776"
   end
 
   depends_on "go" => :build

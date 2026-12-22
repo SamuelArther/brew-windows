@@ -1,13 +1,13 @@
 class Kubevpn < Formula
   desc "Offers a Cloud-Native Dev Environment that connects to your K8s cluster network"
   homepage "https://www.kubevpn.dev"
-  url "https://github.com/kubenetworks/kubevpn/archive/refs/tags/v2.13.0.tar.gz"
-  sha256 "b5d1ade78e997821a7a252ac5d9be6969d537f8dd299cc2519913e3fa3a36945"
+  url "https://github.com/kubenetworks/kubevpn/archive/refs/tags/v2.14.0.tar.gz"
+  sha256 "624553dd4599fb7b78e19d7c82fd6fa970c7b96fb15668418a217fef19364ad7"
   license "MIT"
   head "https://github.com/kubenetworks/kubevpn.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "2b0ba27ee9b89baca1c2a29d18675af2fc15a73a1719894b05e7f3cf51af60b3"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "caff2d28eb3ae59c190d521c4e72a562c0e0830d675074d9d90eb4f712bee3ce"
   end
 
   depends_on "go" => :build

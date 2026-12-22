@@ -1,13 +1,13 @@
 class BoshCli < Formula
   desc "Cloud Foundry BOSH CLI v2"
   homepage "https://bosh.io/docs/cli-v2/"
-  url "https://github.com/cloudfoundry/bosh-cli/archive/refs/tags/v7.11.4.tar.gz"
-  sha256 "356ea1081203ed59a1bd92e76c393780fdb84e3eb2eb2a00d2978e6650117bd5"
+  url "https://github.com/cloudfoundry/bosh-cli/archive/refs/tags/v7.11.5.tar.gz"
+  sha256 "f8debea31845aafdc9046e6e39bb97281e41c80edb8a7a1ff7d2b8c30c84c677"
   license "Apache-2.0"
   head "https://github.com/cloudfoundry/bosh-cli.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "f75ceaa79f01c8eb6f451eac142c5d2d2d4a52a56295cf878b964850e8bfefb9"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "0d425ebc2cb5f48e83d2c93bd06247857f06a1c9e3cb50f115ab3c7f00eff9e3"
   end
 
   depends_on "go" => :build

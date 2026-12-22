@@ -12,7 +12,7 @@ class Chainhook < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "06755bd9c2c83a624edeea18c6d1251c692bbd25185b3a0b00169284ff76d01e"
+    sha256 cellar: :any, x86_64_windows: "42a28c69817e519732da343e60c39ca1000d636b4b10f193e864efa8417f05ae"
   end
 
   deprecate! date: "2026-02-27", because: :repo_archived
@@ -21,6 +21,8 @@ class Chainhook < Formula
   depends_on "rust" => :build
 
   uses_from_macos "llvm" => :build # for libclang
+
+  allow_network_access! :build
 
   def install
     features = ["cli", "debug"]

@@ -1,0 +1,337 @@
+[
+  {
+    "name": "asc",
+    "status": "ok",
+    "seconds": 142
+  },
+  {
+    "name": "auth0",
+    "status": "ok",
+    "seconds": 61
+  },
+  {
+    "name": "backlog-md",
+    "status": "ok",
+    "seconds": 39
+  },
+  {
+    "name": "bosh-cli",
+    "status": "ok",
+    "seconds": 69
+  },
+  {
+    "name": "calm-cli",
+    "status": "ok",
+    "seconds": 146
+  },
+  {
+    "name": "chainhook",
+    "status": "ok",
+    "seconds": 764
+  },
+  {
+    "name": "claude-carbon",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "cloudquery",
+    "status": "build",
+    "seconds": 4
+  },
+  {
+    "name": "coconut",
+    "status": "ok",
+    "seconds": 116
+  },
+  {
+    "name": "deepline",
+    "status": "ok",
+    "seconds": 63
+  },
+  {
+    "name": "dexter-lsp",
+    "status": "build",
+    "seconds": 57
+  },
+  {
+    "name": "epinio",
+    "status": "ok",
+    "seconds": 121
+  },
+  {
+    "name": "exploitdb",
+    "status": "ok",
+    "seconds": 105
+  },
+  {
+    "name": "fabric-ai",
+    "status": "ok",
+    "seconds": 99
+  },
+  {
+    "name": "fabric-installer",
+    "status": "ok",
+    "seconds": 8
+  },
+  {
+    "name": "fern-api",
+    "status": "ok",
+    "seconds": 34
+  },
+  {
+    "name": "flowrs",
+    "status": "ok",
+    "seconds": 339
+  },
+  {
+    "name": "gittuf",
+    "status": "build",
+    "seconds": 63
+  },
+  {
+    "name": "gogcli",
+    "status": "ok",
+    "seconds": 63
+  },
+  {
+    "name": "groovysdk",
+    "status": "ok",
+    "seconds": 63
+  },
+  {
+    "name": "infisical",
+    "status": "ok",
+    "seconds": 146
+  },
+  {
+    "name": "ipatool",
+    "status": "ok",
+    "seconds": 39
+  },
+  {
+    "name": "irrtoolset",
+    "status": "build",
+    "seconds": 170
+  },
+  {
+    "name": "keploy",
+    "status": "build",
+    "seconds": 8
+  },
+  {
+    "name": "kosli-cli",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "kubevpn",
+    "status": "ok",
+    "seconds": 220
+  },
+  {
+    "name": "kwctl",
+    "status": "ok",
+    "seconds": 797
+  },
+  {
+    "name": "lfk",
+    "status": "build",
+    "seconds": 6
+  },
+  {
+    "name": "linecast",
+    "status": "ok",
+    "seconds": 64
+  },
+  {
+    "name": "md-tui",
+    "status": "ok",
+    "seconds": 299
+  },
+  {
+    "name": "mediamtx",
+    "status": "ok",
+    "seconds": 120
+  },
+  {
+    "name": "mq",
+    "status": "ok",
+    "seconds": 557
+  },
+  {
+    "name": "mysqltuner",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "ni",
+    "status": "build",
+    "seconds": 11
+  },
+  {
+    "name": "openapi-diff",
+    "status": "ok",
+    "seconds": 108
+  },
+  {
+    "name": "osctrl-mcp",
+    "status": "build",
+    "seconds": 5
+  },
+  {
+    "name": "osv-scanner",
+    "status": "build",
+    "seconds": 5
+  },
+  {
+    "name": "oxfmt",
+    "status": "ok",
+    "seconds": 457
+  },
+  {
+    "name": "parquet-cli",
+    "status": "ok",
+    "seconds": 91
+  },
+  {
+    "name": "phpstan",
+    "status": "test-deps",
+    "seconds": 5
+  },
+  {
+    "name": "podman-tui",
+    "status": "ok",
+    "seconds": 59
+  },
+  {
+    "name": "prettier",
+    "status": "ok",
+    "seconds": 11
+  },
+  {
+    "name": "pyscn",
+    "status": "ok",
+    "seconds": 19
+  },
+  {
+    "name": "r-rig",
+    "status": "ok",
+    "seconds": 238
+  },
+  {
+    "name": "render",
+    "status": "ok",
+    "seconds": 32
+  },
+  {
+    "name": "restview",
+    "status": "test",
+    "seconds": 85
+  },
+  {
+    "name": "reveal-md",
+    "status": "test",
+    "seconds": 344
+  },
+  {
+    "name": "revive",
+    "status": "ok",
+    "seconds": 61
+  },
+  {
+    "name": "rst-lint",
+    "status": "ok",
+    "seconds": 22
+  },
+  {
+    "name": "selenium-server",
+    "status": "ok",
+    "seconds": 17
+  },
+  {
+    "name": "shiki",
+    "status": "ok",
+    "seconds": 27
+  },
+  {
+    "name": "simde",
+    "status": "ok",
+    "seconds": 13
+  },
+  {
+    "name": "skills",
+    "status": "ok",
+    "seconds": 13
+  },
+  {
+    "name": "soundcraft-cli",
+    "status": "ok",
+    "seconds": 352
+  },
+  {
+    "name": "sphinx-doc",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "stackql",
+    "status": "build",
+    "seconds": 7
+  },
+  {
+    "name": "streamvbyte",
+    "status": "ok",
+    "seconds": 8
+  },
+  {
+    "name": "svlang",
+    "status": "build",
+    "seconds": 72
+  },
+  {
+    "name": "tldx",
+    "status": "ok",
+    "seconds": 22
+  },
+  {
+    "name": "tokedex",
+    "status": "build",
+    "seconds": 24
+  },
+  {
+    "name": "vectorcraft-cli",
+    "status": "build",
+    "seconds": 231
+  },
+  {
+    "name": "vite",
+    "status": "ok",
+    "seconds": 24
+  },
+  {
+    "name": "vue-language-server",
+    "status": "ok",
+    "seconds": 40
+  },
+  {
+    "name": "werf",
+    "status": "ok",
+    "seconds": 409
+  },
+  {
+    "name": "xbyak",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "zerolang",
+    "status": "ok",
+    "seconds": 13
+  },
+  {
+    "name": "zot",
+    "status": "ok",
+    "seconds": 42
+  }
+]

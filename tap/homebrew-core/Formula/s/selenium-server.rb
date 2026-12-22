@@ -11,7 +11,7 @@ class SeleniumServer < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "1e1609946273999f63b5f08674ee3cb76b6de11ccb05a356aca8ea9d5a038326"
+    sha256 cellar: :any, x86_64_windows: "1fca60f9be832c458206815af75a152bec43feb612d63923083c5570c73449c2"
   end
 
   depends_on "openjdk"
@@ -19,6 +19,8 @@ class SeleniumServer < Formula
   on_linux do
     depends_on arch: :x86_64 # org.openqa.selenium.grid.config.ConfigException: No drivers for arm64 Linux
   end
+
+  allow_network_access! :test
 
   def install
     libexec.install "selenium-server-#{version}.jar"

@@ -1,13 +1,13 @@
 class ClaudeCarbon < Formula
   desc "Estimate the carbon footprint of Claude Code sessions"
   homepage "https://github.com/gwittebolle/claude-carbon"
-  url "https://github.com/gwittebolle/claude-carbon/archive/refs/tags/v1.26.0.tar.gz"
-  sha256 "3d68e3a3ab9303fe4ffd186204736e4d98467629518a307cbe847a8631f6064f"
+  url "https://github.com/gwittebolle/claude-carbon/archive/refs/tags/v1.27.0.tar.gz"
+  sha256 "febb05f33d57644f12c4f585f8de21a80212c2eb0a7e88176d48669dc99a20ca"
   license "MIT"
   head "https://github.com/gwittebolle/claude-carbon.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "cc8e43e92f463b0468d911457d4073431e47edf2614fc32d5faf617169f13b39"
+    sha256 cellar: :any, x86_64_windows: "12ac3469bd076c40b52ebaed9ac805a7de497a7304350832db963e211071a84b"
   end
 
   uses_from_macos "jq", since: :sequoia

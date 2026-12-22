@@ -12,7 +12,7 @@ class SoundcraftCli < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "092428e2f3b8fe713ff6097bc252aa7d5fa62ee9a813363093b79e636c17d2c7"
+    sha256 cellar: :any, x86_64_windows: "92913050c4fa333f510056076a2396a6d2b5c0c43ae4bf69fcf4e0ed3a06ae81"
   end
 
   depends_on "rust" => :build
@@ -25,6 +25,15 @@ class SoundcraftCli < Formula
 
   def install
     system "cargo", "install", *std_cargo_args(path: "apps/soundcraft-cli")
+
+    # Shell completions and man pages, generated from the CLI's clap definition by the
+    # project's own example.
+    system "cargo", "run", "--locked", "--release", "--package", "soundcraft-cli",
+           "--example", "man-and-completions", "--", buildpath/"cli-docs"
+    bash_completion.install "cli-docs/soundcraft-cli.bash" => "soundcraft-cli"
+    zsh_completion.install "cli-docs/_soundcraft-cli"
+    fish_completion.install "cli-docs/soundcraft-cli.fish"
+    man1.install Dir["cli-docs/*.1"]
   end
 
   test do

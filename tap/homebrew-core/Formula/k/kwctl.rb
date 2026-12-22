@@ -1,13 +1,13 @@
 class Kwctl < Formula
   desc "CLI tool for the Kubewarden policy engine for Kubernetes"
   homepage "https://www.kubewarden.io/"
-  url "https://github.com/kubewarden/adm-controller/archive/refs/tags/v1.39.0.tar.gz"
-  sha256 "bc8e2808d98fce73b7ef53c249ef7433f354043bd6709463a60dd9587a0d27f1"
+  url "https://github.com/kubewarden/adm-controller/archive/refs/tags/v1.40.0.tar.gz"
+  sha256 "daed71834c096640d44510016ae700d9a58362f4b6fbd7cc6db237ccd3219954"
   license "Apache-2.0"
   head "https://github.com/kubewarden/adm-controller.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "cdb9b169323f0b771b990e6270eba92d6fdf7d8b42bf20d44c395e6734ba1228"
+    sha256 cellar: :any, x86_64_windows: "fe0068a268283ff316e67d3e87ef37d56ba503659bd05b153e2e51f205482b42"
   end
 
   depends_on "pkgconf" => :build

@@ -7,10 +7,12 @@ class Prettier < Formula
   head "https://github.com/prettier/prettier.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "d0896a5c6a51e0be4b26edc59955a0f55fb5a95285fd4eb5a0207f7c80a3b77a"
+    sha256 cellar: :any, x86_64_windows: "b12bcac5fa91a3ea195d3e4f1e556e09c89fb9054614f56f42631404759f05a5"
   end
 
   depends_on "node"
+
+  deny_network_access!
 
   def install
     system "npm", "install", *std_npm_args

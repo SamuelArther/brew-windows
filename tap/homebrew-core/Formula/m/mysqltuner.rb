@@ -1,8 +1,8 @@
 class Mysqltuner < Formula
   desc "Increase performance and stability of a MySQL installation"
   homepage "https://mysqltuner.com/"
-  url "https://github.com/jmrenouard/MySQLTuner-perl/archive/refs/tags/v2.9.4.tar.gz"
-  sha256 "8732ea93f2e382463f368fcd8e0445659856371d828262e85e9690e3f43b8f40"
+  url "https://github.com/jmrenouard/MySQLTuner-perl/archive/refs/tags/v2.9.5.tar.gz"
+  sha256 "4a49de9ae9fe599efddde6d8f184349eec54955a68215bc0072021f383e98c81"
   license "GPL-3.0-or-later"
   head "https://github.com/jmrenouard/MySQLTuner-perl.git", branch: "master"
 
@@ -12,7 +12,7 @@ class Mysqltuner < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "eadb743f30ef51c9b671b72a3c9a5458d1230a92d6b674a84b7124d10097f91b"
+    sha256 cellar: :any, x86_64_windows: "99df4a458adbf64af3778325657683034d88011318de56a43eda26eef169b777"
   end
 
   deny_network_access!

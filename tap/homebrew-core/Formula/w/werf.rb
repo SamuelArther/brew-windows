@@ -1,8 +1,8 @@
 class Werf < Formula
   desc "Consistent delivery tool for Kubernetes"
   homepage "https://werf.io/"
-  url "https://github.com/werf/werf/archive/refs/tags/v3.14.0.tar.gz"
-  sha256 "b2b6027fe87047f483f5275ca94eb53c25fe2887fa3aea11aa21a12ef3507b89"
+  url "https://github.com/werf/werf/archive/refs/tags/v3.15.0.tar.gz"
+  sha256 "6dfff8546967535b75c3c878bfd2ff315d9b6a0cfe8ddada134548e45244d9fc"
   license "Apache-2.0"
   head "https://github.com/werf/werf.git", branch: "main"
 
@@ -15,7 +15,7 @@ class Werf < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "fb40515e6399bfab601284510e40bd23cd2cb574e587e99c6374acd1464c8a20"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "654d996bf1684f91c57b261e341a90a6d46383186225117da74fffe7280e810f"
   end
 
   depends_on "go" => :build
