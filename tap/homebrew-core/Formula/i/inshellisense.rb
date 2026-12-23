@@ -1,12 +1,12 @@
 class Inshellisense < Formula
   desc "IDE style command-line auto complete"
   homepage "https://github.com/microsoft/inshellisense"
-  url "https://registry.npmjs.org/@microsoft/inshellisense/-/inshellisense-0.1.2.tgz"
-  sha256 "9864581bbdeeb25e8463790bcb2267ac91c315974f841a115ffb531602cf12b5"
+  url "https://registry.npmjs.org/@microsoft/inshellisense/-/inshellisense-0.1.3.tgz"
+  sha256 "d76e23da9f489517fbf4a51e51ed910b24366a9b81dcdcf179589efd4cb1c855"
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "68569cde9e3768277e302711a59142c2842d9fd3c150340acda837dd9628ec84"
+    sha256 cellar: :any, x86_64_windows: "463f014ba1c48f4a0f8f17bfcd7e0542c88ac51483cf775d9274419fa0a35a96"
   end
 
   depends_on "node"

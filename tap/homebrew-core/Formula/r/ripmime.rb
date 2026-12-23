@@ -1,14 +1,14 @@
 class Ripmime < Formula
   desc "Extract attachments out of MIME encoded email packages"
   homepage "https://pldaniels.com/ripmime/"
-  url "https://github.com/inflex/ripMIME/archive/refs/tags/1.4.1.0.tar.gz"
-  sha256 "6d551d6b65b4da6c6b8dfd05be8141026cc760ca1fb8a707b7bf96c199c9f52d"
+  url "https://github.com/inflex/ripMIME/archive/refs/tags/1.4.1.1.tar.gz"
+  sha256 "720b87e0f09e6e1fe34932bf26f61bc1cf5808b8f5cf13ac5d4d2501a54f2c93"
   license "BSD-3-Clause"
 
   deny_network_access!
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "15e8f15facdb5884d6c0aa906db7f36514439db52de2fe0bd748b4cb6849bfb2"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "ef40a37cfd2dbe18599a049ce4ac75cd78326e9a1e50a43b48ed84c2c8e18f75"
   end
 
   def install

@@ -11,13 +11,20 @@ class SwaggerCodegenAT2 < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "bf63051e0c4863120cf4a3fc2f5bf927eb0380b47ffc75f357ca10603089360a"
+    sha256 cellar: :any, x86_64_windows: "a607cb98d88046fe554be4de9be2b066a8fb698297118a5b922c0d64157c2254"
   end
 
   keg_only :versioned_formula
 
   depends_on "maven" => :build
   depends_on "openjdk@21"
+
+  deny_network_access!
+
+  def fetch
+    ENV["JAVA_HOME"] = Language::Java.java_home("21")
+    system "mvn", "dependency:go-offline", "-pl", "modules/swagger-codegen-cli", "-am"
+  end
 
   def install
     # Need to set JAVA_HOME manually since maven overrides 1.8 with 1.7+
@@ -26,7 +33,7 @@ class SwaggerCodegenAT2 < Formula
 
     # Only build the CLI: the `swagger-generator` webapp fetches a since-renamed `swagger-ui` branch at build
     # time, and the tests need a JVM attach socket that the build sandbox denies
-    system "mvn", "clean", "package", "-DskipTests", "-pl", "modules/swagger-codegen-cli", "-am"
+    system "mvn", "clean", "package", "-DskipTests", "-pl", "modules/swagger-codegen-cli", "-am", "--offline"
     libexec.install "modules/swagger-codegen-cli/target/swagger-codegen-cli.jar"
     bin.write_jar_script(libexec/"swagger-codegen-cli.jar", "swagger-codegen", java_version:)
   end

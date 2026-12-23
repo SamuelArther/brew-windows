@@ -6,15 +6,19 @@ class PlaywrightMcp < Formula
   license "Apache-2.0"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "e8d328d610ad7f4dd638f5b647abc46dd208b8e143533178ea745273a0d4109e"
+    sha256 cellar: :any, x86_64_windows: "4c9e87bf0716a3f41fda821f892d568335a92e1da1bcc7de7c8506071be3956c"
   end
 
   depends_on "node"
 
-  allow_network_access! :build
+  deny_network_access!
+
+  def fetch
+    system "npm", "install", *std_npm_args(prefix: Dir.mktmpdir)
+  end
 
   def install
-    system "npm", "install", *std_npm_args(ignore_scripts: false)
+    system "npm", "install", *std_npm_args
     bin.install_symlink libexec.glob("bin/*")
   end
 

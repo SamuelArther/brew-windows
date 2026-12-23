@@ -1,0 +1,292 @@
+[
+  {
+    "name": "asc",
+    "status": "ok",
+    "seconds": 136
+  },
+  {
+    "name": "cargo-chef",
+    "status": "ok",
+    "seconds": 187
+  },
+  {
+    "name": "clang-format@11",
+    "status": "build",
+    "seconds": 130
+  },
+  {
+    "name": "cocoapods",
+    "status": "build",
+    "seconds": 46
+  },
+  {
+    "name": "context7-mcp",
+    "status": "ok",
+    "seconds": 74
+  },
+  {
+    "name": "cozypkg",
+    "status": "ok",
+    "seconds": 105
+  },
+  {
+    "name": "ctx7",
+    "status": "ok",
+    "seconds": 26
+  },
+  {
+    "name": "deepline",
+    "status": "ok",
+    "seconds": 63
+  },
+  {
+    "name": "dolt",
+    "status": "build",
+    "seconds": 8
+  },
+  {
+    "name": "engram",
+    "status": "ok",
+    "seconds": 34
+  },
+  {
+    "name": "esbonio",
+    "status": "ok",
+    "seconds": 88
+  },
+  {
+    "name": "ethereum",
+    "status": "ok",
+    "seconds": 243
+  },
+  {
+    "name": "fabric-ai",
+    "status": "ok",
+    "seconds": 117
+  },
+  {
+    "name": "fast_float",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "go-feature-flag-relay-proxy",
+    "status": "test",
+    "seconds": 171
+  },
+  {
+    "name": "gogcli",
+    "status": "ok",
+    "seconds": 109
+  },
+  {
+    "name": "gomi",
+    "status": "ok",
+    "seconds": 21
+  },
+  {
+    "name": "gomplate",
+    "status": "ok",
+    "seconds": 180
+  },
+  {
+    "name": "gosu",
+    "status": "ok",
+    "seconds": 265
+  },
+  {
+    "name": "hexo",
+    "status": "ok",
+    "seconds": 114
+  },
+  {
+    "name": "hisat2",
+    "status": "test",
+    "seconds": 302
+  },
+  {
+    "name": "html2text",
+    "status": "build",
+    "seconds": 23
+  },
+  {
+    "name": "immich-cli",
+    "status": "ok",
+    "seconds": 12
+  },
+  {
+    "name": "inshellisense",
+    "status": "ok",
+    "seconds": 11
+  },
+  {
+    "name": "kata",
+    "status": "build",
+    "seconds": 17
+  },
+  {
+    "name": "lfk",
+    "status": "build",
+    "seconds": 7
+  },
+  {
+    "name": "libaegis",
+    "status": "ok",
+    "seconds": 15
+  },
+  {
+    "name": "linecast",
+    "status": "ok",
+    "seconds": 68
+  },
+  {
+    "name": "marked",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "metabase",
+    "status": "ok",
+    "seconds": 55
+  },
+  {
+    "name": "monocle",
+    "status": "ok",
+    "seconds": 420
+  },
+  {
+    "name": "ntfy",
+    "status": "ok",
+    "seconds": 124
+  },
+  {
+    "name": "open-code-review",
+    "status": "ok",
+    "seconds": 69
+  },
+  {
+    "name": "opencl-headers",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "openspec",
+    "status": "build",
+    "seconds": 56
+  },
+  {
+    "name": "packslip",
+    "status": "ok",
+    "seconds": 461
+  },
+  {
+    "name": "pdfcrack",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "phrase-cli",
+    "status": "ok",
+    "seconds": 18
+  },
+  {
+    "name": "pi-coding-agent",
+    "status": "ok",
+    "seconds": 262
+  },
+  {
+    "name": "playwright-mcp",
+    "status": "ok",
+    "seconds": 17
+  },
+  {
+    "name": "pyright",
+    "status": "ok",
+    "seconds": 253
+  },
+  {
+    "name": "redocly-cli",
+    "status": "ok",
+    "seconds": 16
+  },
+  {
+    "name": "render",
+    "status": "build",
+    "seconds": 4
+  },
+  {
+    "name": "resterm",
+    "status": "ok",
+    "seconds": 123
+  },
+  {
+    "name": "ripmime",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "rollup",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "ryelang",
+    "status": "build",
+    "seconds": 46
+  },
+  {
+    "name": "safe-chain",
+    "status": "ok",
+    "seconds": 43
+  },
+  {
+    "name": "shiki",
+    "status": "ok",
+    "seconds": 23
+  },
+  {
+    "name": "sip",
+    "status": "ok",
+    "seconds": 78
+  },
+  {
+    "name": "skills",
+    "status": "ok",
+    "seconds": 14
+  },
+  {
+    "name": "streamvbyte",
+    "status": "ok",
+    "seconds": 10
+  },
+  {
+    "name": "swagger-codegen@2",
+    "status": "ok",
+    "seconds": 330
+  },
+  {
+    "name": "talosctl",
+    "status": "ok",
+    "seconds": 466
+  },
+  {
+    "name": "taze",
+    "status": "ok",
+    "seconds": 19
+  },
+  {
+    "name": "xfr",
+    "status": "test",
+    "seconds": 481
+  },
+  {
+    "name": "xray",
+    "status": "ok",
+    "seconds": 54
+  },
+  {
+    "name": "zerolang",
+    "status": "ok",
+    "seconds": 13
+  }
+]

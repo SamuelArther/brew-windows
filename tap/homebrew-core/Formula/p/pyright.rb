@@ -6,16 +6,23 @@ class Pyright < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "5ba118d7ab43f44d9fc120130054babf2d93fd14ac4ddcedc5762aba0ffa2cf2"
+    sha256 cellar: :any, x86_64_windows: "638329b904d7a61deb7880bd5158f8c65f8a47f0f8064e77311b21a9af020242"
   end
 
   depends_on "node"
 
+  deny_network_access!
+
+  def fetch
+    system "npm", "install", *std_npm_args(prefix: Dir.mktmpdir)
+  end
+
   def install
-    system "npm", "install", *std_npm_args(ignore_scripts: false)
+    system "npm", "install", *std_npm_args
     bin.install_symlink libexec.glob("bin/*")
 
-    # Remove empty directory to make all bottle
+    # Remove optional fsevents to make an all bottle.
+    # This was default when scripts were run due to `node-gyp rebuild` failing.
     rm_r libexec/"lib/node_modules/pyright/node_modules" if OS.mac?
   end
 

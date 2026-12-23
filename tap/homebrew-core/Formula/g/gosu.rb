@@ -7,7 +7,7 @@ class Gosu < Formula
   head "https://github.com/gosu-lang/gosu-lang.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "d4f30e5089464fd2b9fde68ff07bb57ecc501593b48d0327365beffc4a26642f"
+    sha256 cellar: :any, x86_64_windows: "7c5c2f37434f3abe3d3bbfd9b4dee4e4aed84eeb5483add1260ab030aee43d7e"
   end
 
   depends_on "maven" => :build
@@ -19,6 +19,9 @@ class Gosu < Formula
   # (depends on gosu-doc, not part of the distribution), and uncomment
   # JDK 13+ TreeVisitor stubs upstream left disabled.
   patch :DATA
+
+  # Unable to get `mvn dependency:go-offline` to fetch dependencies needed by `mvn package`.
+  allow_network_access! :build
 
   def install
     ENV["JAVA_HOME"] = Language::Java.java_home("17")

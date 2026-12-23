@@ -1,17 +1,17 @@
 class OpenclHeaders < Formula
   desc "C language header files for the OpenCL API"
   homepage "https://www.khronos.org/registry/OpenCL/"
-  url "https://github.com/KhronosGroup/OpenCL-Headers/archive/refs/tags/v2026.05.29.tar.gz"
-  sha256 "d9e6c48357de5002da11ce45de600e0c3ffe6ab4f628a3b9fe2b38603161658a"
+  url "https://github.com/KhronosGroup/OpenCL-Headers/archive/refs/tags/v2026.12.21.tar.gz"
+  sha256 "b9772a73e67dec655af06ba7f19c6b34f6f6b67f379728b5a44cf07e39eb2184"
   license "Apache-2.0"
   compatibility_version 1
   head "https://github.com/KhronosGroup/OpenCL-Headers.git", branch: "main"
 
-  keg_only :shadowed_by_macos, "macOS provides OpenCL.framework"
-
   bottle do
-    sha256 cellar: :any, x86_64_windows: "67adeb691d07b8848a957611aa338aabba8441f95d6b473dd334cddf5a16d8c1"
+    sha256 cellar: :any, x86_64_windows: "bba72d8a89f6980469f8635e3f3d4d32db822ffc58d48057ff018eef1ef8de0b"
   end
+
+  keg_only :shadowed_by_macos, "macOS provides OpenCL.framework"
 
   depends_on "cmake" => :build
 

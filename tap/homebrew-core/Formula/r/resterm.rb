@@ -1,13 +1,13 @@
 class Resterm < Formula
   desc "Terminal client for .http/.rest files with HTTP, GraphQL, and gRPC support"
   homepage "https://github.com/unkn0wn-root/resterm"
-  url "https://github.com/unkn0wn-root/resterm/archive/refs/tags/v1.19.0.tar.gz"
-  sha256 "682007cd55e97cc9ded846c34d98f20b21d470fc1652ab0b8d07c59f064a865f"
+  url "https://github.com/unkn0wn-root/resterm/archive/refs/tags/v1.20.0.tar.gz"
+  sha256 "640717c40ac2f0a6098d3425ae1f6dc0c54e9268a46549d446353c3ffd2a7968"
   license "Apache-2.0"
   head "https://github.com/unkn0wn-root/resterm.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "f6243ac9af61a13a04a55f90fa327e7ac948cd6c0d73a9736051eab590d3feb8"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "6881baa7371ea26e7d45c02924435f15b743d3338eb62325d28ce94b12246294"
   end
 
   depends_on "go" => :build

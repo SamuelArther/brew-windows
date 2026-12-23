@@ -1,12 +1,12 @@
 class Monocle < Formula
   desc "See through all BGP data with a monocle"
   homepage "https://github.com/bgpkit/monocle"
-  url "https://github.com/bgpkit/monocle/archive/refs/tags/v1.6.3.tar.gz"
-  sha256 "7ee855768e074f92f276a446d500568d00646c5bed0bec89d1141948f2902653"
+  url "https://github.com/bgpkit/monocle/archive/refs/tags/v1.6.4.tar.gz"
+  sha256 "a6780aa230ffb97b9ec5500694d0adf7e7d16306d235a86bdc1b51e44027d3c0"
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "fcf23ecb2bd15701264538ff5288ba8b0576e7dbf1feaaa6226627c3693d1c99"
+    sha256 cellar: :any, x86_64_windows: "b6ab9b087ae66b4d850816a1d6732839610bf8d9619f9bc2cce8119844f6503b"
   end
 
   depends_on "rust" => :build

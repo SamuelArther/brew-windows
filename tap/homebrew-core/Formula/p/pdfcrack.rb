@@ -1,13 +1,14 @@
 class Pdfcrack < Formula
   desc "PDF files password cracker"
   homepage "https://pdfcrack.sourceforge.net/"
-  url "https://downloads.sourceforge.net/project/pdfcrack/pdfcrack/pdfcrack-0.21/pdfcrack-0.21.tar.gz"
-  sha256 "26f00d4afcb70b5839047bc6f62e4253073ac437bdb526f01e8c04b220e97762"
+  url "https://downloads.sourceforge.net/project/pdfcrack/pdfcrack/pdfcrack-0.23/pdfcrack-0.23.tar.gz"
+  sha256 "7fa9e363ebd0cff468cb1b3f85008bfed0b56cc6b14b033a42b131e2b32022c3"
   license "GPL-2.0-or-later"
 
+  deny_network_access!
+
   bottle do
-    root_url "https://github.com/SamuelArther/brew-windows/releases/download/pdfcrack-0.21"
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "e3c536e3158a00c42e72587e8e777036ab48a4422dc48954b3f1b60a64512b3c"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "ae0fea4a7abcbc2e08c2b6ab2e3651be369fe90658ee21fa67eb6a6d7e1c76f5"
   end
 
   def install

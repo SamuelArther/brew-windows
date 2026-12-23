@@ -1,12 +1,12 @@
 class Libaegis < Formula
   desc "Portable C implementations of the AEGIS family of encryption algorithms"
   homepage "https://github.com/aegis-aead/libaegis"
-  url "https://github.com/aegis-aead/libaegis/archive/refs/tags/0.10.7.tar.gz"
-  sha256 "0c64e1addcfb6297d2dcfaba083c76cd041ff9bf63306498ab2a57b6011e8cb9"
+  url "https://github.com/aegis-aead/libaegis/archive/refs/tags/0.10.8.tar.gz"
+  sha256 "e56d26abf40f37ea09a4735cac5b48ec17bdcc4d3e78c06adbe903155e5daf70"
   license "MIT"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "91622e2bc8d6295d3dc4880366dda65e9aaaebc86b8d001d3965bf357eb98f85"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "b0d3a631970a29a0f90910fd81c910c10ad76c180efdab4f5fc386b4f5daaf8a"
   end
 
   depends_on "cmake" => :build

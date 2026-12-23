@@ -7,17 +7,24 @@ class Hexo < Formula
   head "https://github.com/hexojs/hexo.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "1ddb017eca49ddfaf93625bbe81fa58a075572eea0f49ee44f5db47c3e13331a"
+    sha256 cellar: :any, x86_64_windows: "0f95a285826b7183849bb1effb20dc4e33d0aaa546473e25082cbd3936103701"
   end
 
   depends_on "node"
 
-  allow_network_access!
+  deny_network_access!
+
+  def fetch
+    system "npm", "install", *std_npm_args(prefix: Dir.mktmpdir)
+  end
 
   def install
-    mkdir_p libexec/"lib"
-    system "npm", "install", *std_npm_args(ignore_scripts: false)
+    system "npm", "install", *std_npm_args
     bin.install_symlink libexec.glob("bin/*")
+
+    # Remove optional fsevents (for chokidar) to make an all bottle.
+    # This was default when scripts were run due to `node-gyp rebuild` failing
+    rm_r libexec/"lib/node_modules/hexo/node_modules/fsevents" if OS.mac?
   end
 
   test do
