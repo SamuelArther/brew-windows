@@ -1,8 +1,8 @@
 class Sccache < Formula
   desc "Used as a compiler wrapper and avoids compilation when possible"
   homepage "https://github.com/mozilla/sccache"
-  url "https://github.com/mozilla/sccache/archive/refs/tags/v0.22.0.tar.gz"
-  sha256 "0ae6beb0d06d5816b2057edbb16febc497c55109859a8642b8549e2422a26d6c"
+  url "https://github.com/mozilla/sccache/archive/refs/tags/v0.23.0.tar.gz"
+  sha256 "a4c1584c65c705f4b574f05a401a5a4321e95b5e40ad690f48ca489a41f85458"
   license "Apache-2.0"
   head "https://github.com/mozilla/sccache.git", branch: "main"
 
@@ -12,7 +12,7 @@ class Sccache < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "cacb7e857ad21e5c95684111f866033fa21c2d5e02c1274da643e700c60d63d2"
+    sha256 cellar: :any, x86_64_windows: "bc7b7ce24b322a74bb310dde3e84348c1a9324b756361526006609d60432d1ea"
   end
 
   depends_on "pkgconf" => :build

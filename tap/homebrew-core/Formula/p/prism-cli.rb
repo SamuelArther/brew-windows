@@ -6,27 +6,35 @@ class PrismCli < Formula
   license "Apache-2.0"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "860386eb7788d57cada28c956d60d4c27ed47e7832fc82b9b9f6b75a2bcf54c8"
+    sha256 cellar: :any, x86_64_windows: "4b0bd684ab8b1f13c895e651a336f32d9505fbc280c5f1824313f8aecc71ae27"
   end
 
   depends_on "node"
 
+  allow_network_access! :test
+
+  def fetch
+    system "npm", "install", *std_npm_args(prefix: Dir.mktmpdir)
+  end
+
   def install
-    system "npm", "install", *std_npm_args(ignore_scripts: false)
+    system "npm", "install", *std_npm_args
     bin.install_symlink libexec.glob("bin/*")
+
+    # Remove optional fsevents (for chokidar) to make an all bottle.
+    # This was default when scripts were run due to `node-gyp rebuild` failing
+    rm_r libexec/"lib/node_modules/@stoplight/prism-cli/node_modules/fsevents" if OS.mac?
   end
 
   test do
     port = free_port
-    pid = spawn bin/"prism", "mock", "--port", port.to_s, "https://raw.githubusercontent.com/OAI/OpenAPI-Specification/refs/tags/3.1.1/examples/v3.0/petstore.yaml"
+    with_test_process(
+      bin/"prism", "mock", "--port", port.to_s,
+      "https://raw.githubusercontent.com/OAI/OpenAPI-Specification/refs/tags/3.1.1/examples/v3.0/petstore.yaml"
+    ) do
+      system "curl", "--retry", "5", "--retry-connrefused", "http://127.0.0.1:#{port}/pets"
 
-    sleep 10
-
-    system "curl", "http://127.0.0.1:#{port}/pets"
-
-    assert_match version.to_s, shell_output("#{bin}/prism --version")
-  ensure
-    Process.kill("TERM", pid)
-    Process.wait(pid)
+      assert_match version.to_s, shell_output("#{bin}/prism --version")
+    end
   end
 end

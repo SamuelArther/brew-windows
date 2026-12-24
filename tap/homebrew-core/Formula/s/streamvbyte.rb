@@ -1,13 +1,13 @@
 class Streamvbyte < Formula
   desc "Fast integer compression in C"
   homepage "https://fast-pack.github.io/streamvbyte/"
-  url "https://github.com/fast-pack/streamvbyte/archive/refs/tags/v3.3.1.tar.gz"
-  sha256 "a27470a28eb32b1cbb51726732503b17cc913f302bc2ad304d26c17e73bda5b9"
+  url "https://github.com/fast-pack/streamvbyte/archive/refs/tags/v3.3.2.tar.gz"
+  sha256 "c072f50586f247beaf6bd9c577f36dee7417a0157cbe0a1f03903a963ccc4c5d"
   license "Apache-2.0"
   head "https://github.com/fast-pack/streamvbyte.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "d1f7fe2582cd10e15e4e1620a4dbb1f628b781fda1b4c67dddd1bfd57f5bd7f0"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "8a495a0926d5d2402d7b9d3f2e07cdafba344c58b8cc1498025ab26697082c38"
   end
 
   depends_on "cmake" => :build

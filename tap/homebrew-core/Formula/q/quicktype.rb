@@ -1,15 +1,17 @@
 class Quicktype < Formula
   desc "Generate types and converters from JSON, Schema, and GraphQL"
   homepage "https://app.quicktype.io"
-  url "https://registry.npmjs.org/quicktype/-/quicktype-26.0.0.tgz"
-  sha256 "55de624945e4f04fcc6d64c3ed6fcf2d1d6accd958e13c028deed8118b310c16"
+  url "https://registry.npmjs.org/quicktype/-/quicktype-26.1.0.tgz"
+  sha256 "e5746b19eff431f74984527feda03d6a098fff5ef958147830b0bdd173d84768"
   license "Apache-2.0"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "da77bb150c8208b8a4e693bbcf3203c3df86e59468b68a4b3931ef6642c64282"
+    sha256 cellar: :any, x86_64_windows: "a741bb27590ca88a7de36089b2559df03b6e86900e202b5e9f7ca9108f609b5b"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

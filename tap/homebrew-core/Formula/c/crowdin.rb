@@ -11,7 +11,7 @@ class Crowdin < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "86a3d9f0fff8162acf438e879e8c1de6ea92d30323dbb38d8ae0708d78d78cfc"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "913db131e96e655321cc97879d23c1db8ba0a5555d9ffbca90cc1a8d3eb87f06"
   end
 
   depends_on "bun" => :build
@@ -20,19 +20,14 @@ class Crowdin < Formula
     depends_on "icu4c@79"
   end
 
-  deny_network_access! :test
+  deny_network_access!
+
+  def fetch
+    system "bun", "install", "--frozen-lockfile", "--ignore-scripts"
+  end
 
   def install
-    if OS.linux?
-      bun_icu = Formula["bun"].dep("icu4c").to_formula
-      icu = dep("icu4c").to_formula
-
-      odie "Update icu4c dependency!" if bun_icu.name != icu.name
-    end
-
-    system "bun", "install", "--frozen-lockfile", "--ignore-scripts"
     system "bun", "run", "build"
-
     bin.install "dist/crowdin"
   end
 

@@ -1,13 +1,13 @@
 class Gogcli < Formula
   desc "Google Suite CLI"
   homepage "https://gogcli.sh"
-  url "https://github.com/openclaw/gogcli/archive/refs/tags/v0.50.1.tar.gz"
-  sha256 "a939dd0d09a033e2ac40dd817813c2fb6830012f2475880dae9115e1c4c44d35"
+  url "https://github.com/openclaw/gogcli/archive/refs/tags/v0.51.0.tar.gz"
+  sha256 "8dfdbe03a340094a4d5a181867c7e1773e05df00c22394fd3f01d34cfe15e80a"
   license "MIT"
   head "https://github.com/openclaw/gogcli.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "07628db2f9b4b6aef8a302b52feba66c9912f3206cd321cc6334489c0acdcac4"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "664239d030c0c46b280431ba8ce8d223e057d8f24c65bae384f3dae37d1fa846"
   end
 
   depends_on "go" => :build

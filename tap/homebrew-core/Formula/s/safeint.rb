@@ -1,8 +1,8 @@
 class Safeint < Formula
   desc "Class library for C++ that manages integer overflows"
   homepage "https://github.com/dcleblanc/SafeInt"
-  url "https://github.com/dcleblanc/SafeInt/archive/refs/tags/3.0.29.tar.gz"
-  sha256 "0202f9d7563ee6d5de373fc9a542108fa3044cc080416d7bed1b922cc219f7a3"
+  url "https://github.com/dcleblanc/SafeInt/archive/refs/tags/3.0.30.tar.gz"
+  sha256 "aab29ea979302574e8fa61e6d9008c45c6b4208387faa3a64eabee2ea22241cf"
   license "MIT"
   compatibility_version 1
   head "https://github.com/dcleblanc/SafeInt.git", branch: "master"
@@ -16,7 +16,7 @@ class Safeint < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "95d59bca89fdacac454a63517a3c2497e603e89508751ee74dcd6f4c39a576bb"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "62d1e2a8a1866d196ad1cccf9df4ad6caf85421d687de051a471c74ef785ccd7"
   end
 
   deny_network_access!

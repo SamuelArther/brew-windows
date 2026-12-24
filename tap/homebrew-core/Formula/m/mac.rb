@@ -1,9 +1,9 @@
 class Mac < Formula
   desc "Monkey's Audio lossless codec"
   homepage "https://www.monkeysaudio.com"
-  url "https://monkeysaudio.com/files/MAC_1372_SDK.zip"
-  version "13.72"
-  sha256 "7a26ff8e54c402a71111373df125bd4cdf0a9aec55bae3dbebe593740d28760c"
+  url "https://monkeysaudio.com/files/MAC_1373_SDK.zip"
+  version "13.73"
+  sha256 "5d63001d69690e5f9459d319efe294ad53c8e3c51ab4352483d5e2cf3b500e65"
   license "BSD-3-Clause"
 
   livecheck do
@@ -12,7 +12,7 @@ class Mac < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "a3af56149321ff6fcfa7571edf798407501a586553b2ffe7d2f2ba2085a54f6d"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "bfea571d975164996e94767a0cd52677d97c11cff09a649a4629a10e06f6fd66"
   end
 
   no_autobump! because: :incompatible_version_format
