@@ -11,7 +11,7 @@ class Whosthere < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "6e065918ada9d758a100a19d50c057358604f80e019c629870c725829eff0cbd"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "f3be6448baf66d19bc9d6cde680174ce5c676aba6d01cfe7c14acd20c5ab81fc"
   end
 
   depends_on "go" => :build
@@ -30,6 +30,7 @@ class Whosthere < Formula
 
     ldflags << "-X main.commitStr=#{Utils.git_short_head}" if build.head?
     system "go", "build", *std_go_args(ldflags: ldflags)
+    generate_completions_from_executable(bin/"whosthere", shell_parameter_format: :cobra)
   end
 
   test do

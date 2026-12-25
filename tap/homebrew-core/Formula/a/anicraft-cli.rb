@@ -8,11 +8,11 @@ class AnicraftCli < Formula
 
   livecheck do
     url :stable
-    regex(/^v?(\d+(?:\.\d+)+)$/i)
+    strategy :github_latest
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "bb79c34d4feb0875dcb2fa1b5402e183e622f5ca94e70db711eae41a9d45359e"
+    sha256 cellar: :any, x86_64_windows: "445a9be9a685d59714029101f15a8ab6ce9ced69894eb5223a51dde0ba8dcf0a"
   end
 
   depends_on "rust" => :build

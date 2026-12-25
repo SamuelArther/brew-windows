@@ -1,8 +1,8 @@
 class Nickel < Formula
   desc "Better configuration for less"
   homepage "https://nickel-lang.org/"
-  url "https://github.com/nickel-lang/nickel/archive/refs/tags/1.18.0.tar.gz"
-  sha256 "ddcac13684c1fc174a45e0e179ff4ef9433eb08f08bbf4b386dc722cf64ab2d5"
+  url "https://github.com/nickel-lang/nickel/archive/refs/tags/1.19.0.tar.gz"
+  sha256 "0217961804fe514c1fd2fb4bb4811a4ea750a571184271dfe682258961eaa02f"
   license "MIT"
   head "https://github.com/nickel-lang/nickel.git", branch: "master"
 
@@ -12,7 +12,7 @@ class Nickel < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "9da857d36b2dce85e8dd5d141639bdc1b830a52cd98a52c6bc44e47f6f9cb315"
+    sha256 cellar: :any, x86_64_windows: "2e0412a65d9f0be6f7dec8b37ef22bf9766b2fb0d7f9c1894d613a560a772625"
   end
 
   depends_on "rust" => :build

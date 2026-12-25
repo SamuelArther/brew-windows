@@ -1,13 +1,13 @@
 class ClickhouseSqlParser < Formula
   desc "Writing clickhouse sql parser in pure Go"
   homepage "https://github.com/AfterShip/clickhouse-sql-parser"
-  url "https://github.com/AfterShip/clickhouse-sql-parser/archive/refs/tags/v0.5.7.tar.gz"
-  sha256 "342b64a3a74333a6c711531c7d6cff3d7bfa225f8d04103e51884faf2d14e38b"
+  url "https://github.com/AfterShip/clickhouse-sql-parser/archive/refs/tags/v0.5.8.tar.gz"
+  sha256 "649b7bb0dc5e62aa00030f040fc4931a9cf6698f3170acc7c0a624440dd20fdf"
   license "MIT"
   head "https://github.com/AfterShip/clickhouse-sql-parser.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "d653c28808f579aa13a5456bddc512918724dbe2e918db11a39d08b79d2f2ef3"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "f21866c45dd1789b573846f0ad294f84fa8eb08b7a175e3e458153b32a29589a"
   end
 
   depends_on "go" => :build

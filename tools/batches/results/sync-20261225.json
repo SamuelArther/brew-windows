@@ -1,0 +1,107 @@
+[
+  {
+    "name": "anicraft-cli",
+    "status": "ok",
+    "seconds": 740
+  },
+  {
+    "name": "basedpyright",
+    "status": "ok",
+    "seconds": 132
+  },
+  {
+    "name": "calm-cli",
+    "status": "ok",
+    "seconds": 133
+  },
+  {
+    "name": "clickhouse-sql-parser",
+    "status": "ok",
+    "seconds": 50
+  },
+  {
+    "name": "dispenso",
+    "status": "build",
+    "seconds": 11
+  },
+  {
+    "name": "emeraldian",
+    "status": "ok",
+    "seconds": 243
+  },
+  {
+    "name": "exploitdb",
+    "status": "ok",
+    "seconds": 142
+  },
+  {
+    "name": "fern-api",
+    "status": "ok",
+    "seconds": 14
+  },
+  {
+    "name": "flowrs",
+    "status": "ok",
+    "seconds": 281
+  },
+  {
+    "name": "hf-mcp-server",
+    "status": "test",
+    "seconds": 137
+  },
+  {
+    "name": "jfrog-cli",
+    "status": "build",
+    "seconds": 5
+  },
+  {
+    "name": "logdy",
+    "status": "ok",
+    "seconds": 47
+  },
+  {
+    "name": "mcp-publisher",
+    "status": "ok",
+    "seconds": 35
+  },
+  {
+    "name": "mihomo",
+    "status": "ok",
+    "seconds": 119
+  },
+  {
+    "name": "n8n-mcp",
+    "status": "ok",
+    "seconds": 97
+  },
+  {
+    "name": "ncmdump",
+    "status": "ok",
+    "seconds": 26
+  },
+  {
+    "name": "nickel",
+    "status": "ok",
+    "seconds": 761
+  },
+  {
+    "name": "ryl",
+    "status": "build",
+    "seconds": 16
+  },
+  {
+    "name": "stylelint",
+    "status": "ok",
+    "seconds": 31
+  },
+  {
+    "name": "supabase-mcp-server",
+    "status": "ok",
+    "seconds": 37
+  },
+  {
+    "name": "whosthere",
+    "status": "ok",
+    "seconds": 74
+  }
+]

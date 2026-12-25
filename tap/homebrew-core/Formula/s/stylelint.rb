@@ -1,12 +1,12 @@
 class Stylelint < Formula
   desc "Modern CSS linter"
   homepage "https://stylelint.io/"
-  url "https://registry.npmjs.org/stylelint/-/stylelint-18.2.0.tgz"
-  sha256 "3db58fafe9dda8152e06097c3cc25059fe0bea49fdbefd31d09ac8bb6d144b77"
+  url "https://registry.npmjs.org/stylelint/-/stylelint-18.3.0.tgz"
+  sha256 "31ec57d28c439af369e20e997dc72834b7ada4e9d1b9e15d2ea8c1c335ca510a"
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "21c15df1f3b7ba2b0b6ad0b64b1bb69fe2fdf50c0b69e8a0d355bd5702f684e8"
+    sha256 cellar: :any, x86_64_windows: "3641285c38f9ccdace6237dc3b4c31e36b2aae1dfeca633c05709e6a5735ed61"
   end
 
   depends_on "node"
