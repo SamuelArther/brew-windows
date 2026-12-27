@@ -1,0 +1,452 @@
+[
+  {
+    "name": "algernon",
+    "status": "build",
+    "seconds": 38
+  },
+  {
+    "name": "arcane-cli",
+    "status": "build",
+    "seconds": 6
+  },
+  {
+    "name": "asc",
+    "status": "ok",
+    "seconds": 96
+  },
+  {
+    "name": "ast-bro",
+    "status": "ok",
+    "seconds": 297
+  },
+  {
+    "name": "backlog-md",
+    "status": "ok",
+    "seconds": 38
+  },
+  {
+    "name": "ca-certificates",
+    "status": "build",
+    "seconds": 2
+  },
+  {
+    "name": "cargo-expand",
+    "status": "ok",
+    "seconds": 105
+  },
+  {
+    "name": "chardet",
+    "status": "ok",
+    "seconds": 45
+  },
+  {
+    "name": "codex-acp",
+    "status": "ok",
+    "seconds": 46
+  },
+  {
+    "name": "context7-mcp",
+    "status": "ok",
+    "seconds": 65
+  },
+  {
+    "name": "craft-anything-cli",
+    "status": "test",
+    "seconds": 914
+  },
+  {
+    "name": "ctx7",
+    "status": "ok",
+    "seconds": 24
+  },
+  {
+    "name": "cx",
+    "status": "ok",
+    "seconds": 386
+  },
+  {
+    "name": "d2",
+    "status": "build",
+    "seconds": 8
+  },
+  {
+    "name": "ddgr",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "deepline",
+    "status": "ok",
+    "seconds": 57
+  },
+  {
+    "name": "dnsweaver",
+    "status": "ok",
+    "seconds": 188
+  },
+  {
+    "name": "ejson",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "emeraldian",
+    "status": "ok",
+    "seconds": 418
+  },
+  {
+    "name": "eslint_d",
+    "status": "ok",
+    "seconds": 31
+  },
+  {
+    "name": "evtx",
+    "status": "ok",
+    "seconds": 114
+  },
+  {
+    "name": "exploitdb",
+    "status": "ok",
+    "seconds": 176
+  },
+  {
+    "name": "fabric-ai",
+    "status": "ok",
+    "seconds": 157
+  },
+  {
+    "name": "fallow",
+    "status": "ok",
+    "seconds": 2092
+  },
+  {
+    "name": "flagd",
+    "status": "test",
+    "seconds": 202
+  },
+  {
+    "name": "flowrs",
+    "status": "ok",
+    "seconds": 345
+  },
+  {
+    "name": "frei0r",
+    "status": "ok",
+    "seconds": 57
+  },
+  {
+    "name": "fud-ai",
+    "status": "ok",
+    "seconds": 356
+  },
+  {
+    "name": "git-extras",
+    "status": "ok",
+    "seconds": 19
+  },
+  {
+    "name": "git-quick-stats",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "git-recent",
+    "status": "ok",
+    "seconds": 8
+  },
+  {
+    "name": "gogcli",
+    "status": "ok",
+    "seconds": 57
+  },
+  {
+    "name": "goose-lang",
+    "status": "ok",
+    "seconds": 223
+  },
+  {
+    "name": "hack-browser-data",
+    "status": "ok",
+    "seconds": 78
+  },
+  {
+    "name": "httpx2",
+    "status": "ok",
+    "seconds": 134
+  },
+  {
+    "name": "json2ts",
+    "status": "ok",
+    "seconds": 33
+  },
+  {
+    "name": "keploy",
+    "status": "build",
+    "seconds": 13
+  },
+  {
+    "name": "kitex",
+    "status": "ok",
+    "seconds": 37
+  },
+  {
+    "name": "labctl",
+    "status": "ok",
+    "seconds": 18
+  },
+  {
+    "name": "libhttpserver",
+    "status": "test",
+    "seconds": 276
+  },
+  {
+    "name": "libplctag",
+    "status": "ok",
+    "seconds": 107
+  },
+  {
+    "name": "lightcraft-cli",
+    "status": "build",
+    "seconds": 187
+  },
+  {
+    "name": "linecast",
+    "status": "ok",
+    "seconds": 71
+  },
+  {
+    "name": "loc",
+    "status": "ok",
+    "seconds": 49
+  },
+  {
+    "name": "logdy",
+    "status": "ok",
+    "seconds": 42
+  },
+  {
+    "name": "ludusavi",
+    "status": "ok",
+    "seconds": 761
+  },
+  {
+    "name": "mcp-publisher",
+    "status": "ok",
+    "seconds": 43
+  },
+  {
+    "name": "mdds",
+    "status": "build",
+    "seconds": 96
+  },
+  {
+    "name": "nx",
+    "status": "ok",
+    "seconds": 116
+  },
+  {
+    "name": "octobuild",
+    "status": "ok",
+    "seconds": 396
+  },
+  {
+    "name": "open-code-review",
+    "status": "ok",
+    "seconds": 123
+  },
+  {
+    "name": "packslip",
+    "status": "ok",
+    "seconds": 278
+  },
+  {
+    "name": "papilo",
+    "status": "ok",
+    "seconds": 250
+  },
+  {
+    "name": "pi-coding-agent",
+    "status": "ok",
+    "seconds": 165
+  },
+  {
+    "name": "powerman-dockerize",
+    "status": "build",
+    "seconds": 4
+  },
+  {
+    "name": "py7zr",
+    "status": "ok",
+    "seconds": 124
+  },
+  {
+    "name": "pyscn",
+    "status": "ok",
+    "seconds": 25
+  },
+  {
+    "name": "python-markdown",
+    "status": "ok",
+    "seconds": 20
+  },
+  {
+    "name": "qo",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "quicktype",
+    "status": "ok",
+    "seconds": 40
+  },
+  {
+    "name": "quint",
+    "status": "ok",
+    "seconds": 49
+  },
+  {
+    "name": "redocly-cli",
+    "status": "ok",
+    "seconds": 13
+  },
+  {
+    "name": "reliable",
+    "status": "ok",
+    "seconds": 10
+  },
+  {
+    "name": "remarshal",
+    "status": "ok",
+    "seconds": 110
+  },
+  {
+    "name": "rio-terminal",
+    "status": "build",
+    "seconds": 178
+  },
+  {
+    "name": "roll",
+    "status": "ok",
+    "seconds": 17
+  },
+  {
+    "name": "rqlite",
+    "status": "ok",
+    "seconds": 201
+  },
+  {
+    "name": "ruby-build",
+    "status": "build",
+    "seconds": 33
+  },
+  {
+    "name": "rulesync",
+    "status": "ok",
+    "seconds": 23
+  },
+  {
+    "name": "scalingo",
+    "status": "build",
+    "seconds": 8
+  },
+  {
+    "name": "sdns",
+    "status": "ok",
+    "seconds": 90
+  },
+  {
+    "name": "serialize",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "soplex",
+    "status": "ok",
+    "seconds": 316
+  },
+  {
+    "name": "ssh-audit",
+    "status": "ok",
+    "seconds": 26
+  },
+  {
+    "name": "svt-av2",
+    "status": "ok",
+    "seconds": 487
+  },
+  {
+    "name": "tbls",
+    "status": "build",
+    "seconds": 4
+  },
+  {
+    "name": "termframe",
+    "status": "ok",
+    "seconds": 493
+  },
+  {
+    "name": "tidemail",
+    "status": "ok",
+    "seconds": 53
+  },
+  {
+    "name": "tirith",
+    "status": "ok",
+    "seconds": 658
+  },
+  {
+    "name": "tmuxinator-completion",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "trzsz-ssh",
+    "status": "ok",
+    "seconds": 97
+  },
+  {
+    "name": "unciv",
+    "status": "ok",
+    "seconds": 11
+  },
+  {
+    "name": "usb.ids",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "valijson",
+    "status": "ok",
+    "seconds": 11
+  },
+  {
+    "name": "victorialogs",
+    "status": "build",
+    "seconds": 8
+  },
+  {
+    "name": "vite",
+    "status": "ok",
+    "seconds": 23
+  },
+  {
+    "name": "webdav",
+    "status": "test",
+    "seconds": 11
+  },
+  {
+    "name": "youtubedr",
+    "status": "ok",
+    "seconds": 29
+  },
+  {
+    "name": "zensical",
+    "status": "ok",
+    "seconds": 1212
+  },
+  {
+    "name": "zerolang",
+    "status": "ok",
+    "seconds": 27
+  }
+]

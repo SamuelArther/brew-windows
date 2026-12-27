@@ -1,8 +1,8 @@
 class Unciv < Formula
   desc "Open-source Android/Desktop remake of Civ V"
   homepage "https://github.com/yairm210/Unciv"
-  url "https://github.com/yairm210/Unciv/releases/download/5.0.9/Unciv.jar"
-  sha256 "2a152e45eecc6ef308bc0c65bf7e12ba7d3435b6a9e3153ad2debe3acb7b716b"
+  url "https://github.com/yairm210/Unciv/releases/download/5.0.10/Unciv.jar"
+  sha256 "71eb1ccfd0eccc31915ed0246d88f5a484ddbb81d04f15021a7186d658ce8d46"
   license "MPL-2.0"
 
   livecheck do
@@ -11,7 +11,7 @@ class Unciv < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "da62a795ecfab727ce5bed64700ad8a1ffdec4ba78559aa3afcea8c2f508f85d"
+    sha256 cellar: :any, x86_64_windows: "a2e6119d34eb4d4ca1c7e389347b8b8c20818c4dff7182da8d2da4afd5ea9505"
   end
 
   no_autobump! because: :bumped_by_upstream

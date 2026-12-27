@@ -1,13 +1,13 @@
 class Pyscn < Formula
   desc "Intelligent Python Code Quality Analyzer"
   homepage "https://ludo-technologies.github.io/pyscn/"
-  url "https://github.com/ludo-technologies/pyscn/archive/refs/tags/v1.34.0.tar.gz"
-  sha256 "114ff77ba9d628adc1fc2dd7b8d3521b2363d0c9cf8a405a6519a87193160e4b"
+  url "https://github.com/ludo-technologies/pyscn/archive/refs/tags/v1.35.0.tar.gz"
+  sha256 "f8eae73d50bf17df7537c02c07c2e6ca56f34795c4f114c6944cd1c139303107"
   license "MIT"
   head "https://github.com/ludo-technologies/pyscn.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "b3782424146b55a4579df1ae35d9bcef80d7fc1ce0086b316036b7fe10404d6c"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "3804827c836604c262131c16fa250f84bf20a995d42be860f32dd0f17cb161bc"
   end
 
   depends_on "go" => :build

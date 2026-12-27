@@ -1,12 +1,12 @@
 class Ludusavi < Formula
   desc "Backup tool for PC game saves"
   homepage "https://github.com/mtkennerly/ludusavi"
-  url "https://github.com/mtkennerly/ludusavi/archive/refs/tags/v0.31.0.tar.gz"
-  sha256 "e7dcfa4fb17fcd2be9ef34d55fe0ca0d3f79fdf570107aeaa5b4e76910e2f8a1"
+  url "https://github.com/mtkennerly/ludusavi/archive/refs/tags/v0.32.1.tar.gz"
+  sha256 "187530a3f132c306abb7e0d039c871a30ba71590f1d7357edcc95788d36b1d4e"
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "a3d34cae6f7a9ef7e54163dd796b882d38f4ab797a5ea8b7ef05bb92b52150f3"
+    sha256 cellar: :any, x86_64_windows: "68f7f07d31070c69a061662c8ae19fea557c251295d3d0cc1fcc19956b9ea46e"
   end
 
   depends_on "pkgconf" => :build

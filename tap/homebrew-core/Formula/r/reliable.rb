@@ -1,13 +1,13 @@
 class Reliable < Formula
   desc "Simple packet acknowledgement system for UDP-based protocols"
   homepage "https://github.com/mas-bandwidth/reliable"
-  url "https://github.com/mas-bandwidth/reliable/archive/refs/tags/v1.4.6.tar.gz"
-  sha256 "7c4a0750d64748f69cb1b05ebaf44e3037914b91bab622ac36ac90d0c2c271f5"
+  url "https://github.com/mas-bandwidth/reliable/archive/refs/tags/v1.4.7.tar.gz"
+  sha256 "e07854e8926fbb5d29d7798f0b59dee065d36d6432d0529ed9cfb0b7291c78ca"
   license "BSD-3-Clause"
   compatibility_version 1
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "ae03c2f8e0f4c31ffb0f1560c9ebd4ccf0291b7882b35c407e87b25215761068"
+    sha256 cellar: :any, x86_64_windows: "db133426e51f2ad06f0f85ab13eb87511f278a476915a42f55f9264a094e116d"
   end
 
   depends_on "cmake" => :build

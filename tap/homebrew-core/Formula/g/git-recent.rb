@@ -6,13 +6,13 @@ class GitRecent < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "3e71ff8ded24c7b8e349b70e92808df1a8487ee95d2d064a04782f964b430e75"
+    sha256 cellar: :any, x86_64_windows: "b4b7ca9fd03ab9956f7b8a91c0e7676c4787a41829e15152927002bb05d7c7f1"
   end
 
-  depends_on "fzf"
+  depends_on "fzf" => :no_linkage
 
   on_linux do
-    depends_on "util-linux" # for `column`
+    depends_on "util-linux" => :no_linkage # for column
   end
 
   conflicts_with "git-plus", because: "both install `git-recent` binaries"

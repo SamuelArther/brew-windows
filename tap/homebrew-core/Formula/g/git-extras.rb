@@ -7,11 +7,11 @@ class GitExtras < Formula
   head "https://github.com/tj/git-extras.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "8af1de8e58d4bd40ed4ad53debe58e3242ec1645b127e7fa8857382008c8c36d"
+    sha256 cellar: :any, x86_64_windows: "ed5977a057b0ce6ceb66f4a75004ef403409d97530fc2f365dbc283489d3bb50"
   end
 
   on_linux do
-    depends_on "util-linux" # for `column`
+    depends_on "util-linux" => :no_linkage # for column
   end
 
   conflicts_with "git-delete-merged-branches", because: "both install `git-delete-merged-branches` binaries"

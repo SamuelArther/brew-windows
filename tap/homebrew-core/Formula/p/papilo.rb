@@ -1,14 +1,14 @@
 class Papilo < Formula
   desc "Parallel Presolve for Integer and Linear Optimization"
   homepage "https://www.scipopt.org", browsed: "2026-09-18"
-  url "https://github.com/scipopt/papilo/archive/refs/tags/v3.0.2.tar.gz"
-  sha256 "3ab6e4a41667aa1edc87697dfcc0dc7d517d047d4366abafd8858d22e02d4f2f"
+  url "https://github.com/scipopt/papilo/archive/refs/tags/v3.0.3.tar.gz"
+  sha256 "562ef8ad2a5d015f9634a18e441589060e798ecce046401873adedf07c740d13"
   license "Apache-2.0"
   version_scheme 1
   compatibility_version 1
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "77c271dbd7230e6b7248d4b7503cdc789a4febac8a2700b10fe7553334f26349"
+    sha256 cellar: :any, x86_64_windows: "e184b4dc3441b4fa15b028751118e1b1de1d2abf574ef89ec52f6f2745924376"
   end
 
   depends_on "cmake" => :build

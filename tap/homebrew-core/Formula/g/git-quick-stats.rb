@@ -6,7 +6,7 @@ class GitQuickStats < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "58f465dc66ee6e72419d737bd84bc9661359563e3341c30558e87ea9b719789e"
+    sha256 cellar: :any, x86_64_windows: "7e1f4934dad49dbea372c1756c9a3247bbb6b365822a95d009cd97a21eb030f8"
   end
 
   on_macos do
@@ -14,7 +14,7 @@ class GitQuickStats < Formula
   end
 
   on_linux do
-    depends_on "util-linux" # for `column`
+    depends_on "util-linux" => :no_linkage # for column
   end
 
   deny_network_access!

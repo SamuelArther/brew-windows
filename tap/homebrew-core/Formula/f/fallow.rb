@@ -1,13 +1,19 @@
 class Fallow < Formula
   desc "Codebase intelligence for TypeScript and JavaScript"
   homepage "https://docs.fallow.tools"
-  url "https://github.com/fallow-rs/fallow/archive/refs/tags/v3.59.1.tar.gz"
-  sha256 "858a28c4c336ea085891d8f3a5d61cc850f4bd2ff00a865b608a674bb6fbb753"
+  url "https://github.com/fallow-rs/fallow/archive/refs/tags/v4.0.1.tar.gz"
+  sha256 "ba2f126d78aea6fd586eaa247d6e0b27ecafd950012e20874891dcb265ac469c"
   license "MIT"
   head "https://github.com/fallow-rs/fallow.git", branch: "main"
 
+  # Upstream also pushes floating major version tags (e.g. `v4`).
+  livecheck do
+    url :stable
+    regex(/^v?(\d+(?:\.\d+)+)$/i)
+  end
+
   bottle do
-    sha256 cellar: :any, x86_64_windows: "b704d47b50a237b16dd852143dc11dc2576893c85b807783e589ff620b2112db"
+    sha256 cellar: :any, x86_64_windows: "fb5f40e7e5aee44bd1177aee89dc131bec8d62d0a451dc6fc7086e4783b967b9"
   end
 
   depends_on "rust" => :build
@@ -46,9 +52,9 @@ class Fallow < Formula
 
     system "git", "init", "-q"
 
-    output = JSON.parse(shell_output("#{bin}/fallow --format json --quiet --no-cache"))
-    assert_equal 1, output.dig("check", "summary", "unused_files")
-    assert_kind_of Hash, output.fetch("dupes")
+    output = JSON.parse(shell_output("#{bin}/fallow --format json --quiet --no-cache", 1))
+    assert_equal 1, output.dig("dead_code", "summary", "unused_files")
+    assert_kind_of Hash, output.fetch("duplication")
     assert_kind_of Numeric, output.dig("health", "vital_signs", "dead_file_pct")
     assert_match version.to_s, shell_output("#{bin}/fallow --version")
 

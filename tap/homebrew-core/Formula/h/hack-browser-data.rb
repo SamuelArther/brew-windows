@@ -1,13 +1,13 @@
 class HackBrowserData < Formula
   desc "Command-line tool for decrypting and exporting browser data"
   homepage "https://github.com/moonD4rk/HackBrowserData"
-  url "https://github.com/moonD4rk/HackBrowserData/archive/refs/tags/v1.2.0.tar.gz"
-  sha256 "539b7c36be4bd8f6fa567f10cb1c49fdb5a908b947b74a35bad900e3acf4f747"
+  url "https://github.com/moonD4rk/HackBrowserData/archive/refs/tags/v1.3.1.tar.gz"
+  sha256 "deb096679a8866baf98bdec4e10df524db75310628340eb7f2d35f01bc89ca8f"
   license "MIT"
   head "https://github.com/moonD4rk/HackBrowserData.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "541e7cb8fc01f40fa6a2357b0e836dc1c3656365a7012d177d9222c5257c53f0"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "9342f5c7e406b7d045eefbd316246875b11d66eb63fe5a0accf63497a01b3f36"
   end
 
   depends_on "go" => :build

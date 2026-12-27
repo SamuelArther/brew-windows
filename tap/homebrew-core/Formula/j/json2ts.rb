@@ -1,12 +1,12 @@
 class Json2ts < Formula
   desc "Compile JSONSchema to TypeScript type declarations"
   homepage "https://github.com/bcherny/json-schema-to-typescript"
-  url "https://registry.npmjs.org/json-schema-to-typescript/-/json-schema-to-typescript-16.0.0.tgz"
-  sha256 "7fc57e29fa45770e478a0b491c54e07955bf2bd4b9bc2bbda3fe7deb9d097956"
+  url "https://registry.npmjs.org/json-schema-to-typescript/-/json-schema-to-typescript-17.0.2.tgz"
+  sha256 "048edcc336eaa0f86df6f6c6a44e10f59ff3041e02ae66efb97a16910266c3ac"
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "3fd2adb6a2dcf83a3361173f9579982bdfc7f83b35ad1254bb55c40e9cd7de57"
+    sha256 cellar: :any, x86_64_windows: "79a9bf5c427ec9cc220252a0603a42c0a217103b64fd494144f360a49a80df0a"
   end
 
   depends_on "node"

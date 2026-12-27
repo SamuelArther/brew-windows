@@ -1,12 +1,12 @@
 class Dnsweaver < Formula
   desc "Automatic DNS records for containers, VMs and clusters"
   homepage "https://maxfield-allison.github.io/dnsweaver/"
-  url "https://github.com/maxfield-allison/dnsweaver/archive/refs/tags/v3.6.1.tar.gz"
-  sha256 "1af3baa9c8a63d7d4eab7be8fdb08242ae701ed320183cde31668382a891de14"
+  url "https://github.com/maxfield-allison/dnsweaver/archive/refs/tags/v3.7.1.tar.gz"
+  sha256 "41cc3ea793874eb526acf79d675211ab5f1a05f20c6311232287116b6c5c4042"
   license "MIT"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "ca0800b1512119eff1ad694339477b1711e0697539c309f71a239ce0d57f594a"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "32e79a9f2d1b3a2958764eca9e96ac8dc89abe3584fcd5219c248c3efff1fabe"
   end
 
   depends_on "go" => :build
