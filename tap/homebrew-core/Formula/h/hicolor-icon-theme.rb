@@ -1,6 +1,6 @@
 class HicolorIconTheme < Formula
   desc "Fallback theme for FreeDesktop.org icon themes"
-  homepage "https://wiki.freedesktop.org/www/Software/icon-theme/"
+  homepage "https://wiki.freedesktop.org/Software/icon-theme/"
   url "https://icon-theme.freedesktop.org/releases/hicolor-icon-theme-0.18.tar.xz"
   sha256 "db0e50a80aa3bf64bb45cbca5cf9f75efd9348cf2ac690b907435238c3cf81d7"
   license "GPL-2.0-only"
@@ -15,7 +15,7 @@ class HicolorIconTheme < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "10f20422db5573c64f1cf893ba423232af06ee5a9217933718c4fbe4a5e4b595"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "8c0792729754d55752af3508a8e35303e6db37e36bb789fed0b923a3eb6ab644"
   end
 
   depends_on "meson" => :build

@@ -4,14 +4,14 @@ class QuickLintJs < Formula
   url "https://c.quick-lint-js.com/releases/3.2.0/source/quick-lint-js-3.2.0.tar.gz"
   sha256 "f17b39726622637946136076c406e89d3a98ae363d5e3c2a93ab1139bf0e828d"
   license "GPL-3.0-or-later"
-  revision 17
+  revision 18
   head "https://github.com/quick-lint/quick-lint-js.git", branch: "master"
 
   deprecate! date: "2026-10-29", because: :repo_archived
   disable! date: "2027-10-29", because: :repo_archived
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "b3bd422c029a0a93b3991bcf75a656f8c8e51ee56a857d0e2c973d8164a8700e"
+    sha256 cellar: :any, x86_64_windows: "c6fa17e5fe2a0acbb910c440e2dca401b3eb278dbdf618b01493c0d52e8d74ec"
   end
 
   depends_on "cmake" => :build

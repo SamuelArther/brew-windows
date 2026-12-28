@@ -12,8 +12,11 @@ class GitAppraise < Formula
     patch :DATA
   end
 
+  deprecate! date: "2026-12-27", because: :repo_archived
+  disable! date: "2027-12-27", because: :repo_archived
+
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "18f66cb3de15a20d9a5fe24e953e543e03bea591b28cdb1e3655519e13ac1c9f"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "7f3670d6f381b81ce9dafc92380dafadf4570f3850bf9bcb758173c9bf1c3e9f"
   end
 
   depends_on "go" => :build

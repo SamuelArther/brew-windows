@@ -6,10 +6,12 @@ class PiCodingAgent < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "55c3095104f9c147374c326a5ee96811fbe9ed2e3dc95612b29c10f1652651c8"
+    sha256 cellar: :any, x86_64_windows: "d303eadec4d22bfe12e9c051a570defccd412ca6a23a23c1addbc0067c49bc76"
   end
 
+  depends_on "fd"
   depends_on "node"
+  depends_on "ripgrep"
 
   on_linux do
     depends_on "libxcb"

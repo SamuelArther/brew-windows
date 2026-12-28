@@ -1,13 +1,13 @@
 class Zot < Formula
   desc "Lightweight coding agent harness written in Go"
   homepage "https://www.zot.sh/"
-  url "https://github.com/patriceckhart/zot/archive/refs/tags/v0.5.13.tar.gz"
-  sha256 "6cbe73d99b071b418f24670477d907cb9f1f256eff3c8c824253615cfbb47f08"
+  url "https://github.com/patriceckhart/zot/archive/refs/tags/v0.5.14.tar.gz"
+  sha256 "c4f0bff564a8134a52aa81dfd3b1ee32fac1157c809560a1ba05a7be4f72dc2f"
   license "MIT"
   head "https://github.com/patriceckhart/zot.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "135c20ef23e17043c651e1d6519dac5d1258f6679a6149d7fe5e85be7d9b99a6"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "5fc06b46dec5f6c0034f76d593cc57e564cb08186a3cb93058b9043d78e470df"
   end
 
   depends_on "go" => :build

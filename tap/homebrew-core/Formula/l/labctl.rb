@@ -6,7 +6,7 @@ class Labctl < Formula
   license "Apache-2.0"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "772ac6bcc24ba995cc7dc2c6d471e0fdebeb906e2ce3849bf5bfcae6758653f4"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "d446412f097239eedfa16f6e12901f84f444e9ae2eb2b5fcc77bf1f25693d2f2"
   end
 
   depends_on "go" => :build
@@ -24,6 +24,7 @@ class Labctl < Formula
       -X main.date=#{time.iso8601}
     ]
     system "go", "build", *std_go_args(ldflags:)
+    generate_completions_from_executable(bin/"labctl", shell_parameter_format: :cobra)
   end
 
   test do

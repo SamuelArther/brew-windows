@@ -6,8 +6,11 @@ class CargoComponent < Formula
   license "Apache-2.0"
   head "https://github.com/bytecodealliance/cargo-component.git", branch: "main"
 
+  deprecate! date: "2026-12-27", because: :repo_archived
+  disable! date: "2027-12-27", because: :repo_archived
+
   bottle do
-    sha256 cellar: :any, x86_64_windows: "6f8c8ac4fb67082a286fd9cf7e7d981849ae23c5c17c335f8fa51bd57036e4e3"
+    sha256 cellar: :any, x86_64_windows: "c55bec32983e0ebd21f3ad82ec29c6cb126d8938e4467e54d8e11198b88085ce"
   end
 
   depends_on "rust" => :build

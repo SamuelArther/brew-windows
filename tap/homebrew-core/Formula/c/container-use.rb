@@ -6,8 +6,11 @@ class ContainerUse < Formula
   license "Apache-2.0"
   head "https://github.com/dagger/container-use.git", branch: "main"
 
+  deprecate! date: "2026-12-27", because: :repo_archived
+  disable! date: "2027-12-27", because: :repo_archived
+
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "e245cf2f1376acf174333725461913e06afbe2324527efe6b5ebad3bf5c48d5b"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "325aa59aef74ad484ded8c6944792320116db6a87154d552dccedad3ff8f0d0d"
   end
 
   depends_on "go" => :build

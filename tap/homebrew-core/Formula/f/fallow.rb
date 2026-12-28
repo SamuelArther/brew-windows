@@ -1,8 +1,8 @@
 class Fallow < Formula
   desc "Codebase intelligence for TypeScript and JavaScript"
   homepage "https://docs.fallow.tools"
-  url "https://github.com/fallow-rs/fallow/archive/refs/tags/v4.0.1.tar.gz"
-  sha256 "ba2f126d78aea6fd586eaa247d6e0b27ecafd950012e20874891dcb265ac469c"
+  url "https://github.com/fallow-rs/fallow/archive/refs/tags/v4.1.0.tar.gz"
+  sha256 "87e9fe7bb81b5f38a0678fd311ec5501a76534c7d1dc6842759fb184d847689d"
   license "MIT"
   head "https://github.com/fallow-rs/fallow.git", branch: "main"
 
@@ -13,7 +13,7 @@ class Fallow < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "fb5f40e7e5aee44bd1177aee89dc131bec8d62d0a451dc6fc7086e4783b967b9"
+    sha256 cellar: :any, x86_64_windows: "f8830430fdef17f05a84517e75ab1de594f20666530492d088be19c312008f66"
   end
 
   depends_on "rust" => :build
@@ -52,7 +52,7 @@ class Fallow < Formula
 
     system "git", "init", "-q"
 
-    output = JSON.parse(shell_output("#{bin}/fallow --format json --quiet --no-cache", 1))
+    output = JSON.parse(shell_output("#{bin}/fallow --format json --quiet --no-cache --fail-on-findings", 1))
     assert_equal 1, output.dig("dead_code", "summary", "unused_files")
     assert_kind_of Hash, output.fetch("duplication")
     assert_kind_of Numeric, output.dig("health", "vital_signs", "dead_file_pct")

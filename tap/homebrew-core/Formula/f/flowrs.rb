@@ -1,8 +1,8 @@
 class Flowrs < Formula
   desc "TUI application for Apache Airflow"
   homepage "https://github.com/jvanbuel/flowrs"
-  url "https://github.com/jvanbuel/flowrs/archive/refs/tags/flowrs-tui-v0.18.7.tar.gz"
-  sha256 "76a10807e9faeda9c26403979ef5bb415ace3e2d40f52bd06fcfad08334f04bb"
+  url "https://github.com/jvanbuel/flowrs/archive/refs/tags/flowrs-tui-v0.18.10.tar.gz"
+  sha256 "e7543e491b240941334bd4917fd10483f3d7a8f18b20dc563766f454f512c6b5"
   license "MIT"
   head "https://github.com/jvanbuel/flowrs.git", branch: "main"
 
@@ -12,7 +12,7 @@ class Flowrs < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "491ca7e4f2db9e08236916844013c42a17b719582ed9641e8a69e1edf0e9e0c7"
+    sha256 cellar: :any, x86_64_windows: "17590737bc9c760c0ae6ca304a9da2341cd19ea4912c1ebc3b780f3a70e345fe"
   end
 
   depends_on "pkgconf" => :build

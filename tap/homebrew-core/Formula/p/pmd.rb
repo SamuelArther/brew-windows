@@ -1,8 +1,8 @@
 class Pmd < Formula
   desc "Source code analyzer for Java, JavaScript, and more"
   homepage "https://pmd.github.io"
-  url "https://github.com/pmd/pmd/releases/download/pmd_releases%2F7.30.0/pmd-dist-7.30.0-bin.zip"
-  sha256 "14fbf34dbcb51e895e27c33898cd6d7e9d028b1cc22ae23a5e8b100f7538446e"
+  url "https://github.com/pmd/pmd/releases/download/pmd_releases%2F7.31.0/pmd-dist-7.31.0-bin.zip"
+  sha256 "bbffa3d79e76af8079b2c879ef47d1dff083f42b15384d08b54b15263c077925"
   license "BSD-4-Clause"
 
   livecheck do
@@ -11,7 +11,7 @@ class Pmd < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "a99dea8b2ecf029ba7292bde3b3fa33f233a15fecef616b340888c6c9cf340b2"
+    sha256 cellar: :any, x86_64_windows: "a8ff9ccb577c7a8cb97d28bec8509d364fbab86eb0237d5241e7499cb8b9b384"
   end
 
   depends_on "openjdk"

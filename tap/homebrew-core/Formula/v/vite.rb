@@ -6,12 +6,16 @@ class Vite < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "405ada21266ccebbdfd6b741268b7818829cc4c7cde7f74f3e8fa01be0bb6387"
+    sha256 cellar: :any, x86_64_windows: "6907e8c843bc88b9a0b2065d79de4a11f2459b7708cd164e67d5a2a5f914b986"
   end
 
   depends_on "node"
 
-  allow_network_access! :build
+  deny_network_access!
+
+  def fetch
+    system "npm", "install", *std_npm_args(prefix: false)
+  end
 
   def install
     system "npm", "install", *std_npm_args

@@ -15,8 +15,11 @@ class SlsaVerifier < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "564f245910d72b5dbbaf20c4b1a152bc36eca05bb49dd468f6faffb88ba9f3cc"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "0af70753b10a7cd82e43d4e4c0270ed2b6a09d5be52d9d7e86a318115b6349c5"
   end
+
+  deprecate! date: "2026-12-27", because: :repo_archived
+  disable! date: "2027-12-27", because: :repo_archived
 
   depends_on "go" => :build
 

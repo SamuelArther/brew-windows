@@ -1,14 +1,14 @@
 class Datafusion < Formula
   desc "Apache Arrow DataFusion and Ballista query engines"
   homepage "https://arrow.apache.org/datafusion"
-  url "https://www.apache.org/dyn/closer.lua?path=datafusion/datafusion-56.0.0/apache-datafusion-56.0.0.tar.gz"
-  mirror "https://archive.apache.org/dist/datafusion/datafusion-56.0.0/apache-datafusion-56.0.0.tar.gz"
-  sha256 "89187ce4a9d6ea65e2edca2503b690e1dc5853c3ee3bb6c672a05bf9b1ecbbf3"
+  url "https://www.apache.org/dyn/closer.lua?path=datafusion/datafusion-56.1.0/apache-datafusion-56.1.0.tar.gz"
+  mirror "https://archive.apache.org/dist/datafusion/datafusion-56.1.0/apache-datafusion-56.1.0.tar.gz"
+  sha256 "00b0bc05e720d50db42a4e6281c9526abe1dc0c4e89888372f401ef793ced39a"
   license "Apache-2.0"
   head "https://github.com/apache/datafusion.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "d8dd469e82fb3a61c19ad7948036f92a82956ef18e1d4a57e7f66427d8af43d2"
+    sha256 cellar: :any, x86_64_windows: "aed593046625a08dc73e8ca0ae62d06fe9aef5f41ee641922a068e0019fa2e57"
   end
 
   depends_on "rust" => :build

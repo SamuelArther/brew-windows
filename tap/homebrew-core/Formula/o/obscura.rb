@@ -1,12 +1,12 @@
 class Obscura < Formula
   desc "Headless browser for AI agents and web scraping"
   homepage "https://obscura.sh"
-  url "https://github.com/h4ckf0r0day/obscura/archive/refs/tags/v0.2.9.tar.gz"
-  sha256 "f822b65002a5633bffd06f9668440017867f36c59c215943b27f9bab4a365af4"
+  url "https://github.com/h4ckf0r0day/obscura/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "4747ea48e31bfe3d045de710065159452225a414efbe340a7fcdc32719b3bf65"
   license "Apache-2.0"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "dab227248f1e921c6378844964090f1a17ab538440300d2c717ce0fff6c6cc75"
+    sha256 cellar: :any, x86_64_windows: "d4200d0f52c4da947a2660850249a473ece7e92e416ccd12bdd7efa36acdb1ce"
   end
 
   depends_on "rust" => :build

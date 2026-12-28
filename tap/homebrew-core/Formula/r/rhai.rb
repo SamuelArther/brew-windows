@@ -1,13 +1,13 @@
 class Rhai < Formula
   desc "Embedded scripting language for Rust"
   homepage "https://rhai.rs/"
-  url "https://static.crates.io/crates/rhai/rhai-1.27.0.crate"
-  sha256 "c3925b784c0bee6542637e425ed7511a63257bf11b7ecf51ffd845e2d24d9163"
+  url "https://static.crates.io/crates/rhai/rhai-1.28.0.crate"
+  sha256 "3aa4688994398e7e4728b71be5b0f419b0e98c44fcf62316968268047cc8156d"
   license any_of: ["Apache-2.0", "MIT"]
   head "https://github.com/rhaiscript/rhai.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "64d2d5f37cd4e78f9244fde2261b4b2590f49c5134ae20cdafd0965b622f3c1f"
+    sha256 cellar: :any, x86_64_windows: "e4a9da7e1291898d8ff6d9c72883070eb8e033a3fa371e082f1f9c5a08c87f57"
   end
 
   depends_on "rust" => :build

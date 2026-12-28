@@ -6,8 +6,11 @@ class Orcania < Formula
   license "LGPL-2.1-only"
   compatibility_version 1
 
+  deprecate! date: "2026-12-27", because: :repo_archived
+  disable! date: "2027-12-27", because: :repo_archived
+
   bottle do
-    sha256 cellar: :any, x86_64_windows: "15bd07182c8f832c5d0eb79e09c3b23805cc3c876a5500858735346d3c5c5200"
+    sha256 cellar: :any, x86_64_windows: "5d506894ce19f76df94c70eb8a3683b06dcef1dc8e7914e65f590c33f10fa57c"
   end
 
   depends_on "cmake" => :build

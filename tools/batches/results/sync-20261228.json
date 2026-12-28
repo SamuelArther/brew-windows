@@ -1,0 +1,327 @@
+[
+  {
+    "name": "any2fasta",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "arcane-cli",
+    "status": "build",
+    "seconds": 45
+  },
+  {
+    "name": "asc",
+    "status": "ok",
+    "seconds": 150
+  },
+  {
+    "name": "autopep8",
+    "status": "ok",
+    "seconds": 35
+  },
+  {
+    "name": "backlog-md",
+    "status": "ok",
+    "seconds": 62
+  },
+  {
+    "name": "calm-cli",
+    "status": "ok",
+    "seconds": 160
+  },
+  {
+    "name": "cargo-component",
+    "status": "ok",
+    "seconds": 561
+  },
+  {
+    "name": "cargo-expand",
+    "status": "ok",
+    "seconds": 157
+  },
+  {
+    "name": "container-use",
+    "status": "ok",
+    "seconds": 33
+  },
+  {
+    "name": "datafusion",
+    "status": "ok",
+    "seconds": 2138
+  },
+  {
+    "name": "deepline",
+    "status": "ok",
+    "seconds": 78
+  },
+  {
+    "name": "exploitdb",
+    "status": "ok",
+    "seconds": 145
+  },
+  {
+    "name": "fabric-ai",
+    "status": "build",
+    "seconds": 6
+  },
+  {
+    "name": "fallow",
+    "status": "ok",
+    "seconds": 2069
+  },
+  {
+    "name": "flowrs",
+    "status": "ok",
+    "seconds": 327
+  },
+  {
+    "name": "frei0r",
+    "status": "ok",
+    "seconds": 61
+  },
+  {
+    "name": "git-appraise",
+    "status": "ok",
+    "seconds": 60
+  },
+  {
+    "name": "gixy",
+    "status": "ok",
+    "seconds": 64
+  },
+  {
+    "name": "goenv",
+    "status": "build",
+    "seconds": 4
+  },
+  {
+    "name": "hicolor-icon-theme",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "ipsw",
+    "status": "ok",
+    "seconds": 290
+  },
+  {
+    "name": "jscpd",
+    "status": "ok",
+    "seconds": 564
+  },
+  {
+    "name": "keploy",
+    "status": "build",
+    "seconds": 12
+  },
+  {
+    "name": "kubecm",
+    "status": "ok",
+    "seconds": 88
+  },
+  {
+    "name": "labctl",
+    "status": "ok",
+    "seconds": 18
+  },
+  {
+    "name": "libicns",
+    "status": "ok",
+    "seconds": 59
+  },
+  {
+    "name": "libkrun@1",
+    "status": "build",
+    "seconds": 35
+  },
+  {
+    "name": "libkrunfw@5",
+    "status": "build",
+    "seconds": 24
+  },
+  {
+    "name": "logdy",
+    "status": "ok",
+    "seconds": 40
+  },
+  {
+    "name": "lsoff",
+    "status": "ok",
+    "seconds": 12
+  },
+  {
+    "name": "ludusavi",
+    "status": "ok",
+    "seconds": 707
+  },
+  {
+    "name": "mcp-publisher",
+    "status": "ok",
+    "seconds": 41
+  },
+  {
+    "name": "mcp-remote",
+    "status": "ok",
+    "seconds": 32
+  },
+  {
+    "name": "md-tui",
+    "status": "ok",
+    "seconds": 526
+  },
+  {
+    "name": "mitos",
+    "status": "ok",
+    "seconds": 1491
+  },
+  {
+    "name": "netsurf-buildsystem",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "newrelic-infra-agent",
+    "status": "build",
+    "seconds": 45
+  },
+  {
+    "name": "obscura",
+    "status": "ok",
+    "seconds": 654
+  },
+  {
+    "name": "open-code-review",
+    "status": "ok",
+    "seconds": 98
+  },
+  {
+    "name": "orcania",
+    "status": "ok",
+    "seconds": 12
+  },
+  {
+    "name": "oxfmt",
+    "status": "build",
+    "seconds": 240
+  },
+  {
+    "name": "pi-coding-agent",
+    "status": "ok",
+    "seconds": 202
+  },
+  {
+    "name": "pmd",
+    "status": "ok",
+    "seconds": 24
+  },
+  {
+    "name": "podcast-dl",
+    "status": "ok",
+    "seconds": 22
+  },
+  {
+    "name": "powerman-dockerize",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "quick-lint-js",
+    "status": "ok",
+    "seconds": 117
+  },
+  {
+    "name": "rapidfuzz-cpp",
+    "status": "ok",
+    "seconds": 8
+  },
+  {
+    "name": "revdiff",
+    "status": "ok",
+    "seconds": 58
+  },
+  {
+    "name": "rhai",
+    "status": "ok",
+    "seconds": 193
+  },
+  {
+    "name": "rulesync",
+    "status": "ok",
+    "seconds": 22
+  },
+  {
+    "name": "rustc-completion",
+    "status": "build",
+    "seconds": 2
+  },
+  {
+    "name": "skillshare",
+    "status": "ok",
+    "seconds": 51
+  },
+  {
+    "name": "slsa-verifier",
+    "status": "ok",
+    "seconds": 63
+  },
+  {
+    "name": "snakefmt",
+    "status": "ok",
+    "seconds": 338
+  },
+  {
+    "name": "ssh-copy-id",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "tenv",
+    "status": "ok",
+    "seconds": 26
+  },
+  {
+    "name": "tidemail",
+    "status": "ok",
+    "seconds": 40
+  },
+  {
+    "name": "tmuxinator-completion",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "unciv",
+    "status": "ok",
+    "seconds": 10
+  },
+  {
+    "name": "utf8cpp",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "vite",
+    "status": "ok",
+    "seconds": 100
+  },
+  {
+    "name": "vue-language-server",
+    "status": "ok",
+    "seconds": 36
+  },
+  {
+    "name": "wego",
+    "status": "ok",
+    "seconds": 61
+  },
+  {
+    "name": "zerolang",
+    "status": "ok",
+    "seconds": 78
+  },
+  {
+    "name": "zot",
+    "status": "ok",
+    "seconds": 36
+  }
+]

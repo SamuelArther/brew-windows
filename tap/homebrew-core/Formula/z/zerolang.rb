@@ -1,8 +1,8 @@
 class Zerolang < Formula
   desc "AI-native machine-code development system"
   homepage "https://zerolang.ai/"
-  url "https://github.com/vercel-labs/zerolang/archive/refs/tags/v0.18.2.tar.gz"
-  sha256 "908633dd894ff33f8ed8fceba5a5a8af5a8ae5a5c635b261c1f4018767c41754"
+  url "https://github.com/vercel-labs/zerolang/archive/refs/tags/v0.20.0.tar.gz"
+  sha256 "c7ecf9ff9b8f9f0ab4702ba2b31dcab5936beda79c32faa21660f828a441ff94"
   license "Apache-2.0"
   head "https://github.com/vercel-labs/zerolang.git", branch: "main"
 
@@ -12,7 +12,7 @@ class Zerolang < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "c03d462348a0f74a15f023bfafc679c8618e302f9e3aadc9bc6a2d5db6394f27"
+    sha256 cellar: :any, x86_64_windows: "11feb6fdb9b68b65fbce202a347a32d46402ef59884f0f97ebf23dacd5dcb4c7"
   end
 
   depends_on "node"

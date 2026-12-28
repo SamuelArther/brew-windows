@@ -1,12 +1,12 @@
 class Jscpd < Formula
   desc "Copy/paste detector for programming source code"
   homepage "https://jscpd.dev/"
-  url "https://github.com/kucherenko/jscpd/archive/refs/tags/v5.4.4.tar.gz"
-  sha256 "774201dbf5df9e266a0d19a334f9daa8f4750fe52fd92301872d1890c6996556"
+  url "https://github.com/kucherenko/jscpd/archive/refs/tags/v5.5.0.tar.gz"
+  sha256 "b1622b6360360dc4d3af33f47f620f6c2d7026496a75b1d6440b461ea689beac"
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "dbfa6c9a9afae9d43bc2ecc37eb9d2778c67d4482987705b3ff7b3ace19c5b5a"
+    sha256 cellar: :any, x86_64_windows: "c54e7bbf8303238807575aa0de0b921158ef9f48638d9b82afddd55e06dff500"
   end
 
   depends_on "rust" => :build

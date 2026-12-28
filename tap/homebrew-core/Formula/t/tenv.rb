@@ -1,8 +1,8 @@
 class Tenv < Formula
   desc "OpenTofu / Terraform / Terragrunt / Terramate / Atmos version manager"
   homepage "https://tofuutils.github.io/tenv/"
-  url "https://github.com/tofuutils/tenv/archive/refs/tags/v4.16.9.tar.gz"
-  sha256 "e82fc7cf1cf6030f4056658ae870d0ef9a728f69c5d9997f5e46c738827b490c"
+  url "https://github.com/tofuutils/tenv/archive/refs/tags/v4.17.0.tar.gz"
+  sha256 "97a39ff4137b99ad0bd8015032e5a7e79bde6a768ab4e593bed3cb754ecc1830"
   license "Apache-2.0"
   head "https://github.com/tofuutils/tenv.git", branch: "main"
 
@@ -12,7 +12,7 @@ class Tenv < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "199d1888a4cb43f7c397fcb3614ba6bfd9400b7a3f577e478393151fbae9a28a"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "06633b52345d11e37eccba16110eec2fe4e09eab2c85e22464d09456d034965e"
   end
 
   depends_on "go" => :build
