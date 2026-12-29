@@ -7,15 +7,11 @@ class Secretspec < Formula
   head "https://github.com/cachix/secretspec.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "95e2a5fa2716a0f4b0eb4cfdce959cf9a13849d0799bd3162e5b3cf4f197f168"
+    sha256 cellar: :any, x86_64_windows: "b61830f77b83a98751c498a55b50f91f71ae25646e1628874a8da0d48111f5c5"
   end
 
   depends_on "pkgconf" => :build
   depends_on "rust" => :build
-
-  on_linux do
-    depends_on "dbus"
-  end
 
   deny_network_access!
 

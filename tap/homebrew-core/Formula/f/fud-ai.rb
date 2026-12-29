@@ -1,8 +1,8 @@
 class FudAi < Formula
   desc "Calorie tracker for your browser and terminal, with your own AI"
   homepage "https://www.fud-ai.app/"
-  url "https://github.com/apoorvdarshan/fud-ai/releases/download/computer-v2.3.0/fud-ai-2.3.0-source.tar.gz"
-  sha256 "e4f5b5dcfdc41b5b545647de6bf8ad5f450ade1f31d1cada95fea8ccd6c546ec"
+  url "https://github.com/apoorvdarshan/fud-ai/releases/download/computer-v2.4.0/fud-ai-2.4.0-source.tar.gz"
+  sha256 "beaee832f78d34c55c01796778a44f1a53b80aa900deae6459c2ebd55f9427cd"
   license "MIT"
 
   livecheck do
@@ -11,7 +11,7 @@ class FudAi < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "90ad5cd08f57414d0a01d1e39440afd9e8ba37eea3305942aaa64bcbc069c525"
+    sha256 cellar: :any, x86_64_windows: "d9ecb4eaa969d93e52af4611b7831f9e6d66b8c2643f7940dde304fde6e8b135"
   end
 
   depends_on "pkgconf" => :build

@@ -7,9 +7,10 @@ class Terrascan < Formula
   head "https://github.com/tenable/terrascan.git", branch: "master"
 
   deprecate! date: "2026-05-23", because: :repo_archived
+  disable! date: "2027-05-23", because: :repo_archived
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "c4e97e81b2bf2138a5f924f9dbffac32ea89647eb7fbcc1d558b3ea7fe8e315e"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "39473c7e26812bf5f15d09b3435ceffc7513a966fa2b868e5706a62c831f5b21"
   end
 
   depends_on "go" => :build

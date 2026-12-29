@@ -6,9 +6,10 @@ class Detox < Formula
   license "BSD-3-Clause"
 
   deprecate! date: "2026-07-28", because: :unmaintained
+  disable! date: "2027-07-28", because: :unmaintained
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "799327ea9ef3834ff237753d113fdc22dfc3b55f5ebc436a663afc1bfb7dcdfe"
+    sha256 cellar: :any, x86_64_windows: "49c2a1415307abdd789f5395d58137937aa8dbc36dc20fc152ed344917fd2b42"
   end
 
   depends_on "pkgconf" => :build

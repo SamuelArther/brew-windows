@@ -11,21 +11,18 @@ class Tmpreaper < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "387da6619adfdd6fb7ecd3a6e1ac2d45d3b39f9383de122d7015002f020c11ae"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "40ccfee947c63df92a35ec2c48956fba9ef21f630153688ff59faea1d9fc46a8"
   end
 
-  depends_on "autoconf" => :build
-  depends_on "automake" => :build
-
   on_linux do
-    depends_on "e2fsprogs"
-    depends_on "util-linux"
+    depends_on "e2fsprogs" => :build
+    depends_on "util-linux" # for libmount
   end
 
   deny_network_access!
 
   def install
-    system "./configure", "--prefix=#{prefix}", "--sysconfdir=#{etc}"
+    system "./configure", "--sysconfdir=#{etc}", *std_configure_args
     system "make", "install"
   end
 

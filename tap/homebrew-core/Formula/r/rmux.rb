@@ -1,12 +1,12 @@
 class Rmux < Formula
   desc "Terminal multiplexer with a tmux-style CLI and daemon runtime"
   homepage "https://rmux.io"
-  url "https://static.crates.io/crates/rmux/rmux-0.11.0.crate"
-  sha256 "a4a2adb4cf6cfcf925edd66c99ec3fedec9d10342261b25418cc4f0d7c670900"
+  url "https://static.crates.io/crates/rmux/rmux-0.11.1.crate"
+  sha256 "e25067f7ccb5a51f0cc3fb813bfb5d1aec9bc7186e5163f4352b8b6e4902f7ee"
   license any_of: ["MIT", "Apache-2.0"]
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "ecaff3aafbc173207d6a4d9f370a85d1e8974f77a6cb8e54a7c9af31ceb6afd8"
+    sha256 cellar: :any, x86_64_windows: "24c1923e59e1fda96bf72bea26255cb79c32d1c4386b1d6c321de11b396510bc"
   end
 
   depends_on "rust" => :build

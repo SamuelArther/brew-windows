@@ -1,0 +1,322 @@
+[
+  {
+    "name": "ada",
+    "status": "ok",
+    "seconds": 90
+  },
+  {
+    "name": "asc",
+    "status": "ok",
+    "seconds": 159
+  },
+  {
+    "name": "ast-bro",
+    "status": "ok",
+    "seconds": 440
+  },
+  {
+    "name": "calm-cli",
+    "status": "ok",
+    "seconds": 116
+  },
+  {
+    "name": "ccusage",
+    "status": "build",
+    "seconds": 77
+  },
+  {
+    "name": "cocoapods",
+    "status": "build",
+    "seconds": 51
+  },
+  {
+    "name": "codeburn",
+    "status": "ok",
+    "seconds": 81
+  },
+  {
+    "name": "convox",
+    "status": "ok",
+    "seconds": 248
+  },
+  {
+    "name": "czg",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "decasify",
+    "status": "ok",
+    "seconds": 115
+  },
+  {
+    "name": "deepline",
+    "status": "ok",
+    "seconds": 66
+  },
+  {
+    "name": "depot",
+    "status": "ok",
+    "seconds": 108
+  },
+  {
+    "name": "detox",
+    "status": "ok",
+    "seconds": 28
+  },
+  {
+    "name": "dezoomify-cli",
+    "status": "ok",
+    "seconds": 345
+  },
+  {
+    "name": "diagram",
+    "status": "test",
+    "seconds": 15
+  },
+  {
+    "name": "diffle",
+    "status": "test",
+    "seconds": 687
+  },
+  {
+    "name": "docker-gen",
+    "status": "ok",
+    "seconds": 79
+  },
+  {
+    "name": "evnx",
+    "status": "ok",
+    "seconds": 408
+  },
+  {
+    "name": "exploitdb",
+    "status": "ok",
+    "seconds": 179
+  },
+  {
+    "name": "fabric-ai",
+    "status": "build",
+    "seconds": 5
+  },
+  {
+    "name": "fakecloud",
+    "status": "test",
+    "seconds": 1671
+  },
+  {
+    "name": "flowrs",
+    "status": "ok",
+    "seconds": 359
+  },
+  {
+    "name": "fud-ai",
+    "status": "ok",
+    "seconds": 356
+  },
+  {
+    "name": "git-graph",
+    "status": "test",
+    "seconds": 122
+  },
+  {
+    "name": "git-quick-stats",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "gitea",
+    "status": "test",
+    "seconds": 213
+  },
+  {
+    "name": "gitea-mcp-server",
+    "status": "ok",
+    "seconds": 30
+  },
+  {
+    "name": "gotests",
+    "status": "ok",
+    "seconds": 16
+  },
+  {
+    "name": "httpx2",
+    "status": "ok",
+    "seconds": 132
+  },
+  {
+    "name": "kor",
+    "status": "ok",
+    "seconds": 76
+  },
+  {
+    "name": "kosli-cli",
+    "status": "build",
+    "seconds": 4
+  },
+  {
+    "name": "kubecm",
+    "status": "ok",
+    "seconds": 161
+  },
+  {
+    "name": "kubevpn",
+    "status": "ok",
+    "seconds": 348
+  },
+  {
+    "name": "libnsgif",
+    "status": "build",
+    "seconds": 6
+  },
+  {
+    "name": "libuuid",
+    "status": "test",
+    "seconds": 187
+  },
+  {
+    "name": "libwapcaplet",
+    "status": "build",
+    "seconds": 4
+  },
+  {
+    "name": "libxmlsec1",
+    "status": "build",
+    "seconds": 17
+  },
+  {
+    "name": "linecast",
+    "status": "ok",
+    "seconds": 92
+  },
+  {
+    "name": "ludusavi",
+    "status": "ok",
+    "seconds": 888
+  },
+  {
+    "name": "mac",
+    "status": "ok",
+    "seconds": 33
+  },
+  {
+    "name": "mawk",
+    "status": "ok",
+    "seconds": 35
+  },
+  {
+    "name": "mcp-publisher",
+    "status": "ok",
+    "seconds": 53
+  },
+  {
+    "name": "nless",
+    "status": "build",
+    "seconds": 262
+  },
+  {
+    "name": "npq",
+    "status": "ok",
+    "seconds": 39
+  },
+  {
+    "name": "ntfy",
+    "status": "ok",
+    "seconds": 25
+  },
+  {
+    "name": "open-code-review",
+    "status": "ok",
+    "seconds": 78
+  },
+  {
+    "name": "openfast",
+    "status": "ok",
+    "seconds": 757
+  },
+  {
+    "name": "pgrx",
+    "status": "ok",
+    "seconds": 265
+  },
+  {
+    "name": "photocraft-cli",
+    "status": "ok",
+    "seconds": 1685
+  },
+  {
+    "name": "prestd",
+    "status": "ok",
+    "seconds": 113
+  },
+  {
+    "name": "redress",
+    "status": "ok",
+    "seconds": 14
+  },
+  {
+    "name": "resterm",
+    "status": "ok",
+    "seconds": 133
+  },
+  {
+    "name": "rmux",
+    "status": "ok",
+    "seconds": 641
+  },
+  {
+    "name": "ruby@4.0",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "secretspec",
+    "status": "ok",
+    "seconds": 809
+  },
+  {
+    "name": "serie",
+    "status": "ok",
+    "seconds": 127
+  },
+  {
+    "name": "ssh-copy-id",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "terrascan",
+    "status": "ok",
+    "seconds": 179
+  },
+  {
+    "name": "threatcl",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "tidemail",
+    "status": "ok",
+    "seconds": 46
+  },
+  {
+    "name": "tmpreaper",
+    "status": "ok",
+    "seconds": 29
+  },
+  {
+    "name": "topicctl",
+    "status": "ok",
+    "seconds": 55
+  },
+  {
+    "name": "trim-galore",
+    "status": "build",
+    "seconds": 107
+  },
+  {
+    "name": "vtracer-cli",
+    "status": "ok",
+    "seconds": 69
+  }
+]

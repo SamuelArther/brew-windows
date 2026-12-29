@@ -6,7 +6,7 @@ class Decasify < Formula
   license "LGPL-3.0-only"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "051d432098a683f4686ac38aaff298a779649af7188ad1e88c41e95ccd344a1b"
+    sha256 cellar: :any, x86_64_windows: "9536cec681b9d0fd8d07f1dcc15aa76cf6dd396c12de98ab663134f20c88da30"
   end
 
   head do
@@ -21,10 +21,6 @@ class Decasify < Formula
   depends_on "rust" => :build
 
   uses_from_macos "jq" => :build, since: :sequoia
-
-  on_linux do
-    depends_on "zlib-ng-compat"
-  end
 
   deny_network_access!
 

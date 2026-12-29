@@ -1,18 +1,23 @@
 class DezoomifyCli < Formula
   desc "Download zoomable images from museum websites, image galleries, and map viewers"
   homepage "https://dezoomify.ophir.dev"
-  url "https://github.com/dezoomify/dezoomify/archive/refs/tags/26.12.7.tar.gz"
-  sha256 "dc007acfd4695ad66419f1cd1cd96cb7ff0b855c269b8de807fa152a487ddb45"
+  url "https://github.com/dezoomify/dezoomify/archive/refs/tags/26.12.16.tar.gz"
+  sha256 "6231ba57d87d0e7119983b3da6360459c7451e1a42430b5c46bdaf77010cf459"
   license "GPL-3.0-or-later"
   head "https://github.com/dezoomify/dezoomify.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "425b878f3587cab09bed2a29c4fee78bbc31666008553e36a0932357b5162d4a"
+    sha256 cellar: :any, x86_64_windows: "caf62a4015723c074ff5d9f9262e84307ebc675520c87dcdfd45e7061cd8f144"
   end
 
   depends_on "node" => :build
+  depends_on "pkgconf" => :build
   depends_on "pnpm" => :build
   depends_on "rust" => :build
+
+  on_linux do
+    depends_on "openssl@4" # Uses Secure Transport on macOS
+  end
 
   on_intel do
     depends_on "nasm" => :build

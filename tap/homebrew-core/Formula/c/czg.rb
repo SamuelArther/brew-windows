@@ -1,12 +1,12 @@
 class Czg < Formula
   desc "Interactive Commitizen CLI that generate standardized commit messages"
   homepage "https://cz-git.qbb.sh"
-  url "https://registry.npmjs.org/czg/-/czg-1.14.1.tgz"
-  sha256 "13eb12d5e454426e61d56920c75a537c9510a9eb20e8d6ecb41c757883d28d62"
+  url "https://registry.npmjs.org/czg/-/czg-1.14.2.tgz"
+  sha256 "984b93afdb70de23d5eb70a8472992cfb8e690729664ad1f1b3e3d263fa185ed"
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "6045e8ff9dff1f0ae30953686f7d0b93675c6c810ec21a65f319995fde01dec3"
+    sha256 cellar: :any, x86_64_windows: "7d9ded5de016c750e4f058c3c47e87ecc538952851eff1e0ec3f10ce3f09f977"
   end
 
   depends_on "node"

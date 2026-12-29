@@ -7,7 +7,7 @@ class Topicctl < Formula
   head "https://github.com/segmentio/topicctl.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "3277a73be8758c5ddee4949433f06b6b9dab6d17e2528d16b2ee9ab546aea703"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "374e1c8100b39d83068e47b3395e0a4468d862940faf94ba69011598cefa0a8b"
   end
 
   depends_on "go" => :build
@@ -21,6 +21,7 @@ class Topicctl < Formula
   def install
     ldflags = "-X main.Version=#{version}"
     system "go", "build", *std_go_args(ldflags:), "./cmd/topicctl"
+    generate_completions_from_executable(bin/"topicctl", shell_parameter_format: :cobra)
   end
 
   test do

@@ -1,13 +1,13 @@
 class Gotests < Formula
   desc "Automatically generate Go test boilerplate from your source code"
   homepage "https://github.com/cweill/gotests"
-  url "https://github.com/cweill/gotests/archive/refs/tags/v1.9.0.tar.gz"
-  sha256 "1a36874dd5beec211e9b9aaf7d72be8839e76b5ad0a002cb4e83b80ad948697b"
+  url "https://github.com/cweill/gotests/archive/refs/tags/v1.10.2.tar.gz"
+  sha256 "3ac0f77f8048c6c4bf7cd936cf0c8ebf637b12ac5a9259f02191568d5636d8e2"
   license "Apache-2.0"
   head "https://github.com/cweill/gotests.git", branch: "develop"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "3ddc21a031c02a3685eeae1567ab2fd1e7b1f89b06deae59df2a900a0119218d"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "71aaf58fb4ac850e8c3cdc2e9c3a37b0ebbb8dfc5597d5d17c5c36c273871d1b"
   end
 
   depends_on "go" => [:build, :test]

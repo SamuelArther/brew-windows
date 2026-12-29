@@ -6,13 +6,11 @@ class Ludusavi < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "31080c482073c6c78f554114a9e0c557bdc2829bda1378b5fb905121ecc51c12"
+    sha256 cellar: :any, x86_64_windows: "7125a1afbfd9f902a4c0a7fea7e8e8f93bd6690c72194c0718cf95a8e3583f81"
   end
 
   depends_on "pkgconf" => :build
   depends_on "rust" => :build
-
-  uses_from_macos "bzip2"
 
   on_linux do
     depends_on "glib"

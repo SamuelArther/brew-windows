@@ -2,12 +2,12 @@ class Openfast < Formula
   desc "NREL-supported OpenFAST whole-turbine simulation code"
   homepage "https://openfast.readthedocs.io"
   url "https://github.com/openfast/openfast.git",
-      tag:      "v5.0.0",
-      revision: "2895884d2be01862173c88d70f86b358d2f1a50a"
+      tag:      "v5.0.1",
+      revision: "190ed7ec464f341c7a66861480610b356e96aa9f"
   license "Apache-2.0"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "cfc2f98baef442d720de09a9070fd09d94baaddee927cbea39db35bd0889ae11"
+    sha256 cellar: :any, x86_64_windows: "ffc7bef9989e26d8ea5c38650adab2603e1fb31412b837cf2461b87dfb8f76b7"
   end
 
   depends_on "cmake" => :build

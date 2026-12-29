@@ -1,13 +1,13 @@
 class Kubecm < Formula
   desc "KubeConfig Manager"
   homepage "https://kubecm.cloud"
-  url "https://github.com/sunny0826/kubecm/archive/refs/tags/v0.36.1.tar.gz"
-  sha256 "49647814efd10e35f061e53a0d254c93c5aa32d67f893afa88e83ee9624304c4"
+  url "https://github.com/sunny0826/kubecm/archive/refs/tags/v0.36.2.tar.gz"
+  sha256 "c4d2dcf6b5f40a4dc2442f54d1b7613871edfcddca0de0a71bad044904277f76"
   license "Apache-2.0"
   head "https://github.com/sunny0826/kubecm.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "3e06698f14ee6ed0788cf9144cf006cfc3b61afbedfe1e0c05d6cba8dca64aaf"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "d53b505ea48d311b15a2c96cd6116fdc409694d65afad55718b589723c11c53f"
   end
 
   depends_on "go" => :build
