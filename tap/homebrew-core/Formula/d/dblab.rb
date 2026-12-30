@@ -1,13 +1,13 @@
 class Dblab < Formula
   desc "Database client every command-line junkie deserves"
   homepage "https://dblab.app/"
-  url "https://github.com/danvergara/dblab/archive/refs/tags/v0.55.3.tar.gz"
-  sha256 "525bbfa80bf3a19584bb3850ba1cbd6ab13c89a3e893b3f760e04b9e5ee385ba"
+  url "https://github.com/danvergara/dblab/archive/refs/tags/v0.57.0.tar.gz"
+  sha256 "a934ec859c2015a8a984d73c074c604fe170bf446a5ea3f252e556caa0f8bda3"
   license "MIT"
   head "https://github.com/danvergara/dblab.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "98f9e87ac26a0abab398664a08d771057283ac2b96ffaef815fca69f0cda70ae"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "f346ed6635e125cabb220e6c6ad288cfe5f0b80e16cc2450ae4e573ce1fa330f"
   end
 
   depends_on "go" => :build

@@ -1,0 +1,297 @@
+[
+  {
+    "name": "ada",
+    "status": "ok",
+    "seconds": 156
+  },
+  {
+    "name": "anycable-go",
+    "status": "test",
+    "seconds": 54
+  },
+  {
+    "name": "ast-bro",
+    "status": "ok",
+    "seconds": 496
+  },
+  {
+    "name": "beszel",
+    "status": "build",
+    "seconds": 12
+  },
+  {
+    "name": "cargo-c",
+    "status": "build",
+    "seconds": 32
+  },
+  {
+    "name": "cargo-nextest",
+    "status": "ok",
+    "seconds": 444
+  },
+  {
+    "name": "ccusage",
+    "status": "ok",
+    "seconds": 179
+  },
+  {
+    "name": "chainloop-cli",
+    "status": "build",
+    "seconds": 9
+  },
+  {
+    "name": "claude-carbon",
+    "status": "ok",
+    "seconds": 13
+  },
+  {
+    "name": "context7-mcp",
+    "status": "ok",
+    "seconds": 90
+  },
+  {
+    "name": "cx",
+    "status": "ok",
+    "seconds": 645
+  },
+  {
+    "name": "dblab",
+    "status": "ok",
+    "seconds": 53
+  },
+  {
+    "name": "doxygen",
+    "status": "build",
+    "seconds": 11
+  },
+  {
+    "name": "dstask",
+    "status": "ok",
+    "seconds": 12
+  },
+  {
+    "name": "emeraldian",
+    "status": "ok",
+    "seconds": 308
+  },
+  {
+    "name": "envv",
+    "status": "ok",
+    "seconds": 8
+  },
+  {
+    "name": "flowrs",
+    "status": "ok",
+    "seconds": 449
+  },
+  {
+    "name": "ghostunnel",
+    "status": "build",
+    "seconds": 42
+  },
+  {
+    "name": "glib",
+    "status": "build",
+    "seconds": 177
+  },
+  {
+    "name": "guichan",
+    "status": "ok",
+    "seconds": 95
+  },
+  {
+    "name": "hebcal",
+    "status": "ok",
+    "seconds": 17
+  },
+  {
+    "name": "html2text",
+    "status": "build",
+    "seconds": 26
+  },
+  {
+    "name": "httpx2",
+    "status": "ok",
+    "seconds": 115
+  },
+  {
+    "name": "jello",
+    "status": "ok",
+    "seconds": 65
+  },
+  {
+    "name": "kor",
+    "status": "ok",
+    "seconds": 84
+  },
+  {
+    "name": "kosli-cli",
+    "status": "build",
+    "seconds": 4
+  },
+  {
+    "name": "kubecm",
+    "status": "ok",
+    "seconds": 88
+  },
+  {
+    "name": "libblkid",
+    "status": "build",
+    "seconds": 100
+  },
+  {
+    "name": "libgit2@1.9",
+    "status": "bottle",
+    "seconds": 37
+  },
+  {
+    "name": "llamastash",
+    "status": "ok",
+    "seconds": 649
+  },
+  {
+    "name": "logdy",
+    "status": "ok",
+    "seconds": 38
+  },
+  {
+    "name": "marked",
+    "status": "ok",
+    "seconds": 15
+  },
+  {
+    "name": "mcp-publisher",
+    "status": "ok",
+    "seconds": 92
+  },
+  {
+    "name": "mockery",
+    "status": "ok",
+    "seconds": 107
+  },
+  {
+    "name": "numpy",
+    "status": "build",
+    "seconds": 43
+  },
+  {
+    "name": "nvimpager",
+    "status": "ok",
+    "seconds": 11
+  },
+  {
+    "name": "open-code-review",
+    "status": "ok",
+    "seconds": 60
+  },
+  {
+    "name": "openspec",
+    "status": "build",
+    "seconds": 38
+  },
+  {
+    "name": "overdrive",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "remarshal",
+    "status": "ok",
+    "seconds": 93
+  },
+  {
+    "name": "remind",
+    "status": "build",
+    "seconds": 40
+  },
+  {
+    "name": "rio-terminal",
+    "status": "build",
+    "seconds": 118
+  },
+  {
+    "name": "roadrunner",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "rulesync",
+    "status": "ok",
+    "seconds": 20
+  },
+  {
+    "name": "sanity",
+    "status": "ok",
+    "seconds": 360
+  },
+  {
+    "name": "sculta",
+    "status": "ok",
+    "seconds": 19
+  },
+  {
+    "name": "shiki",
+    "status": "ok",
+    "seconds": 25
+  },
+  {
+    "name": "skills",
+    "status": "ok",
+    "seconds": 14
+  },
+  {
+    "name": "tenv",
+    "status": "ok",
+    "seconds": 118
+  },
+  {
+    "name": "tfupdate",
+    "status": "ok",
+    "seconds": 22
+  },
+  {
+    "name": "tidemail",
+    "status": "ok",
+    "seconds": 58
+  },
+  {
+    "name": "tirith",
+    "status": "ok",
+    "seconds": 893
+  },
+  {
+    "name": "tock",
+    "status": "ok",
+    "seconds": 92
+  },
+  {
+    "name": "worktrunk",
+    "status": "build",
+    "seconds": 26
+  },
+  {
+    "name": "x-cmd",
+    "status": "ok",
+    "seconds": 55
+  },
+  {
+    "name": "yacas",
+    "status": "ok",
+    "seconds": 124
+  },
+  {
+    "name": "yeet",
+    "status": "ok",
+    "seconds": 64
+  },
+  {
+    "name": "youtubedr",
+    "status": "ok",
+    "seconds": 26
+  },
+  {
+    "name": "zero",
+    "status": "test",
+    "seconds": 33
+  }
+]

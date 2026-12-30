@@ -7,7 +7,7 @@ class ClaudeCarbon < Formula
   head "https://github.com/gwittebolle/claude-carbon.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "12ac3469bd076c40b52ebaed9ac805a7de497a7304350832db963e211071a84b"
+    sha256 cellar: :any, x86_64_windows: "1b9c859c3578b38a1f8ed805008775a46817dd845e3648a29bb56a2d1740844a"
   end
 
   uses_from_macos "jq", since: :sequoia
@@ -16,6 +16,9 @@ class ClaudeCarbon < Formula
   deny_network_access!
 
   def install
+    # Build an `:all` bottle
+    inreplace "scripts/generate-report.sh", "/opt/homebrew", HOMEBREW_PREFIX
+
     libexec.install ".claude-plugin", "data", "hooks", "scripts", "skills", "templates", "types"
     (libexec/"INSTALL_METHOD").write "homebrew\n"
     bin.write_exec_script libexec/"scripts/claude-carbon"

@@ -1,13 +1,13 @@
 class Nvimpager < Formula
   desc "Use NeoVim as a pager to view manpages, diffs, etc."
   homepage "https://github.com/lucc/nvimpager"
-  url "https://github.com/lucc/nvimpager/archive/refs/tags/v0.14.0.tar.gz"
-  sha256 "001c49098690e4baa6857557b9edc564433825a1947ec368a1e52d63aa1715a3"
+  url "https://github.com/lucc/nvimpager/archive/refs/tags/v0.15.0.tar.gz"
+  sha256 "8d5a4bcd8dc5d4ae5bf66cd22d60470fddb98b4136afb389fad5598bde670160"
   license "BSD-2-Clause"
   head "https://github.com/lucc/nvimpager.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "ef786025d4db9c5587a9000231748b976c8e22aef9408fac3e8a4b388abb7032"
+    sha256 cellar: :any, x86_64_windows: "3987c4b40b969e68597416bbab6c546d92ff0b1670f91a6b746f1e3182713151"
   end
 
   depends_on "scdoc" => :build

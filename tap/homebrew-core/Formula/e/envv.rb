@@ -1,22 +1,14 @@
 class Envv < Formula
   desc "Shell-independent handling of environment variables"
   homepage "https://github.com/jakewendt/envv"
-  url "https://github.com/jakewendt/envv/archive/refs/tags/v1.7.tar.gz"
-  sha256 "1db05b46904e0cc4d777edf3ea14665f6157ade0567359e28663b5b00f6fa59a"
+  url "https://github.com/jakewendt/envv/archive/refs/tags/v1.8.tar.gz"
+  sha256 "23968812eee318783eacec92f3f3ff07d788d0f72a1a282ddadd1bc5d57c8cd1"
   license "MIT"
-
-  # Fix missing header includes
-  patch do
-    url "https://github.com/jakewendt/envv/commit/0445a7e4ada9067b3817d1b03edfb91ba59a8962.patch?full_index=1"
-    sha256 "7c778b4ab19f53feefaef65003249e9dbd09ac80fb4a7c0828bb357422eb8683"
-    type :backport
-    resolves "https://github.com/jakewendt/envv/pull/4"
-  end
 
   deny_network_access!
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "6cdffe6f985d1ccae86a53a90ec615df0f13e48761febce9a9c56f75432065b2"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "ff93e99a77d158f599cc7216e784031144df88c2f1cf33088796b4d692fa8f06"
   end
 
   def install

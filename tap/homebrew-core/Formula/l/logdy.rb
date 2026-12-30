@@ -1,13 +1,13 @@
 class Logdy < Formula
   desc "Web based real-time log viewer"
   homepage "https://logdy.dev"
-  url "https://github.com/logdyhq/logdy-core/archive/refs/tags/v0.23.1.tar.gz"
-  sha256 "35553213175ca7088090d88ebeca7d487a570629dec6c5dfd542f5a7f5358647"
+  url "https://github.com/logdyhq/logdy-core/archive/refs/tags/v0.23.2.tar.gz"
+  sha256 "ad173370d1da9a0bd11da06a833f4b4b7f1fd5dfb86aa0cf5b6afdd905a7368b"
   license "Apache-2.0"
   head "https://github.com/logdyhq/logdy-core.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "8acda71d680e67f5860b21de872bc71491de3ea2924c8a614f592d7a43c57b63"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "6a4a278f3c680e54337845bfe862efba696f206c540eeb947a019027077b3223"
   end
 
   depends_on "go" => :build

@@ -6,14 +6,13 @@ class Guichan < Formula
   license "BSD-3-Clause"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "59369a564d8728827bc2fa12d302c2a2acdc6d3923e1385a1a5ae82cb90a9c38"
+    sha256 cellar: :any, x86_64_windows: "795a3827ff94c9f99fdf72256b54bb08b277841874a6ea27f1ec565fd7fecb6d"
   end
 
   depends_on "pkgconf" => :test
 
   on_linux do
-    depends_on "mesa"
-    depends_on "mesa-glu"
+    depends_on "libglvnd"
   end
 
   deny_network_access!

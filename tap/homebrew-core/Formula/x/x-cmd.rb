@@ -12,12 +12,15 @@ class XCmd < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "94cf56bfbe4d1c99571937f8d9b3f03c390eb5f77e92ea66b0a2fcfdd650f548"
+    sha256 cellar: :any, x86_64_windows: "935856305549c4f031300bfad6a598843686d6e23da3e1cbfd7943511356e83d"
   end
 
   deny_network_access!
 
   def install
+    # Build an `:all` bottle
+    inreplace %w[mod/brew/lib/snap mod/mac/lib/sb/lib.sb mod/x-cmd/lib/bin/x], "/opt/homebrew", HOMEBREW_PREFIX
+
     prefix.install Dir.glob("*")
     prefix.install Dir.glob(".x-cmd")
     inreplace prefix/"mod/x-cmd/lib/bin/x-cmd", "/opt/homebrew/Cellar/x-cmd/latest", prefix.to_s
