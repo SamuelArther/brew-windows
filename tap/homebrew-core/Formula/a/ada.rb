@@ -1,13 +1,13 @@
 class Ada < Formula
-  desc "Headless coding agent for editors, shells and CI"
+  desc "Headless agent for terminals, editors and CI"
   homepage "https://ada.agi.li/"
-  url "https://github.com/miantiao-me/ada/archive/refs/tags/v2.3.2.tar.gz"
-  sha256 "1bfd9caf7461005605653d5e419380d08d10d6e0f4011cc6de8f54e141868825"
+  url "https://github.com/miantiao-me/ada/archive/refs/tags/v2.3.4.tar.gz"
+  sha256 "4bac5318661e94dc6ea2eb0c92cf11001d26dd61e46c31828edca569101e8944"
   license "MIT"
   head "https://github.com/miantiao-me/ada.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "0da260d480be217a73e22650a99b55877427c197d6c001a7d988d415fb3056be"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "c7a6680627b81924dfc85f2deb884e31b831ca07566c32e912e626588569714f"
   end
 
   depends_on "go" => :build

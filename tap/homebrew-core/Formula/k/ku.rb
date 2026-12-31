@@ -1,13 +1,13 @@
 class Ku < Formula
   desc "Keyboard-driven Kubernetes terminal interface"
   homepage "https://github.com/bjarneo/ku"
-  url "https://github.com/bjarneo/ku/archive/refs/tags/v0.14.0.tar.gz"
-  sha256 "8ee6560203f5a2aebea6cd22b1349ac22745899cd37dbe76ddc611c4ecb1c075"
+  url "https://github.com/bjarneo/ku/archive/refs/tags/v0.15.0.tar.gz"
+  sha256 "fab9e53c186b7fb7c0623bcc37395113ec1226040b9a2282c6bf6d4ad578551b"
   license "MIT"
   head "https://github.com/bjarneo/ku.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "4d7eaa87ae732d47625c201904f895a1f3f1322484e8ca5d4bb394daf6273d56"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "d9c12c461680f40e7b871e22cf1cb8b05706a7b41d543e3378282926321b890d"
   end
 
   depends_on "go" => :build

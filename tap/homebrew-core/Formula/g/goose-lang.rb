@@ -1,26 +1,18 @@
 class GooseLang < Formula
   desc "Systems programming language with flat, pointer-free data structures"
   homepage "https://aardappel.github.io/goose/"
-  url "https://github.com/aardappel/goose/archive/refs/tags/v2026.7.tar.gz"
-  sha256 "9d10ec2aec8ca45dc22c774abe49b0e73104df47d94cd69178a13d4de09770bc"
+  url "https://github.com/aardappel/goose/archive/refs/tags/v2026.8.tar.gz"
+  sha256 "7d293a1f1e3953b7bc8c939678d974944a666f1566d4eb68e0906b156a2e334a"
   license all_of: ["Apache-2.0", "LGPL-2.0-or-later"]
   head "https://github.com/aardappel/goose.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "215aed8f91e469aedf01b91bc0b25d237b592d1b5c918d555a83b7da95655157"
+    sha256 cellar: :any, x86_64_windows: "b3a501ae9516f6590574593b8cc237bbbd6e94358b2a852004cb75d7c2c6d6a2"
   end
 
   depends_on "cmake" => :build
 
   conflicts_with "goose", "block-goose-cli", because: "both install `goose` binaries"
-
-  # Fix build with the macOS 15 SDK, which lacks `std::jthread`.
-  patch do
-    url "https://github.com/aardappel/goose/commit/e1143dfb8a69749866123b926d0c31ae4939627f.patch?full_index=1"
-    sha256 "4f28b17d8cf80ce41c584b7735871c481143d405d324156e4db05a2db88081a3"
-    type :unofficial
-    resolves "https://github.com/aardappel/goose/pull/653"
-  end
 
   deny_network_access!
 

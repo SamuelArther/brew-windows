@@ -6,7 +6,7 @@ class Codeburn < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "5da36322e9ca5869ac77a15e2de9e1b52093686ba5c2928a3831555223182695"
+    sha256 cellar: :any, x86_64_windows: "a1296ff427bb6b27ee4b3d20853a24470f8701b77105d5dc4816d19a163fcd34"
   end
 
   depends_on "node"
@@ -16,6 +16,9 @@ class Codeburn < Formula
   def install
     system "npm", "install", *std_npm_args
     bin.install_symlink Dir["#{libexec}/bin/*"]
+
+    # Build an `:all` bottle
+    inreplace libexec.glob("lib/node_modules/codeburn/dist/main.js{,.map}"), "/opt/homebrew", HOMEBREW_PREFIX
   end
 
   test do

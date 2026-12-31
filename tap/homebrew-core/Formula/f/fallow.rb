@@ -1,8 +1,8 @@
 class Fallow < Formula
   desc "Codebase intelligence for TypeScript and JavaScript"
   homepage "https://docs.fallow.tools"
-  url "https://github.com/fallow-rs/fallow/archive/refs/tags/v4.1.0.tar.gz"
-  sha256 "87e9fe7bb81b5f38a0678fd311ec5501a76534c7d1dc6842759fb184d847689d"
+  url "https://github.com/fallow-rs/fallow/archive/refs/tags/v4.2.0.tar.gz"
+  sha256 "ed99dd5dad42e758cdef7405abc33106449b960582a1614b400694ad3ded67b9"
   license "MIT"
   head "https://github.com/fallow-rs/fallow.git", branch: "main"
 
@@ -13,7 +13,7 @@ class Fallow < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "f8830430fdef17f05a84517e75ab1de594f20666530492d088be19c312008f66"
+    sha256 cellar: :any, x86_64_windows: "26626e9c93e64886a089c03f9c4b2178b677975fc3d4cd3a710eacd495c242f0"
   end
 
   depends_on "rust" => :build

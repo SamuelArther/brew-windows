@@ -6,7 +6,7 @@ class Shadcn < Formula
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "44f92b5afc8563225d6fc2251ed7e672d7e214639098779654533821b6813ab3"
+    sha256 cellar: :any, x86_64_windows: "e636b29f77baf8c599040a512d5648714b3d76f63463e2bde2f01a89e51883ae"
   end
 
   depends_on "node"
@@ -16,6 +16,10 @@ class Shadcn < Formula
   def install
     system "npm", "install", *std_npm_args
     bin.install_symlink libexec.glob("bin/*")
+
+    # Build an `:all` bottle
+    inreplace libexec/"lib/node_modules/shadcn/node_modules/systeminformation/lib/osinfo.js",
+              "/opt/homebrew", HOMEBREW_PREFIX
   end
 
   test do

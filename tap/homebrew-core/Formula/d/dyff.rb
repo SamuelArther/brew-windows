@@ -1,13 +1,13 @@
 class Dyff < Formula
   desc "Diff tool for YAML files, and sometimes JSON"
   homepage "https://github.com/homeport/dyff"
-  url "https://github.com/homeport/dyff/archive/refs/tags/v1.12.0.tar.gz"
-  sha256 "3edeb78b3166fc7ba4cdea1c9339eacbd57d768f27a77564adf58dc8819df75f"
+  url "https://github.com/homeport/dyff/archive/refs/tags/v1.13.1.tar.gz"
+  sha256 "3ed6ae6dc2ce446d4d639e48d21598bd9ac6caf8570fea264e68433506f5431c"
   license "MIT"
   head "https://github.com/homeport/dyff.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "10ce17952d718b1e103662edd8bc89aa1088b75a92f5be353f8c02ad88ef73f2"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "8fa9d5a74dcdedb21306906f3bdd306f897bff827f5b359438a4ea29c8287e59"
   end
 
   depends_on "go" => :build

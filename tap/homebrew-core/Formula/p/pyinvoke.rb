@@ -3,16 +3,18 @@ class Pyinvoke < Formula
 
   desc "Pythonic task management & command execution"
   homepage "https://www.pyinvoke.org/"
-  url "https://files.pythonhosted.org/packages/33/f6/227c48c5fe47fa178ccf1fda8f047d16c97ba926567b661e9ce2045c600c/invoke-3.0.3.tar.gz"
-  sha256 "437b6a622223824380bfb4e64f612711a6b648c795f565efc8625af66fb57f0c"
+  url "https://files.pythonhosted.org/packages/5d/e0/571b6b1a37cc59d0823f08611066d3aeb7a75683aa72626c26ca1f861f34/invoke-3.0.4.tar.gz"
+  sha256 "069f7a26d84a1a269979158ed8af142bb57b2ac506e4c07ca9ee6b63bac40206"
   license "BSD-2-Clause"
   head "https://github.com/pyinvoke/invoke.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "e5e722a72f21881fa8a4fc5a3d927b1021f57fd8017e268eca42ecae0ba9d8df"
+    sha256 cellar: :any, x86_64_windows: "dcc37a928d504e9fca6b8cc26c5239c51dcdfad8c35c53e9eef7fadcfb4990b1"
   end
 
   depends_on "python@3.15" # Do not remove runtime dependency https://github.com/Homebrew/homebrew-core/issues/151248
+
+  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources

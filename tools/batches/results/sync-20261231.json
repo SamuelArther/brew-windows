@@ -1,0 +1,312 @@
+[
+  {
+    "name": "acryl",
+    "status": "ok",
+    "seconds": 18
+  },
+  {
+    "name": "ada",
+    "status": "ok",
+    "seconds": 168
+  },
+  {
+    "name": "airtable-mcp-server",
+    "status": "ok",
+    "seconds": 44
+  },
+  {
+    "name": "any2fasta",
+    "status": "ok",
+    "seconds": 6
+  },
+  {
+    "name": "appwrite",
+    "status": "ok",
+    "seconds": 43
+  },
+  {
+    "name": "arcane-cli",
+    "status": "build",
+    "seconds": 10
+  },
+  {
+    "name": "asc",
+    "status": "ok",
+    "seconds": 159
+  },
+  {
+    "name": "aws-cdk",
+    "status": "ok",
+    "seconds": 147
+  },
+  {
+    "name": "basti",
+    "status": "build",
+    "seconds": 97
+  },
+  {
+    "name": "cloudquery",
+    "status": "build",
+    "seconds": 5
+  },
+  {
+    "name": "codeburn",
+    "status": "ok",
+    "seconds": 98
+  },
+  {
+    "name": "cve-lite-cli",
+    "status": "ok",
+    "seconds": 21
+  },
+  {
+    "name": "deepline",
+    "status": "ok",
+    "seconds": 80
+  },
+  {
+    "name": "docker-agent",
+    "status": "build",
+    "seconds": 11
+  },
+  {
+    "name": "dogwood",
+    "status": "ok",
+    "seconds": 478
+  },
+  {
+    "name": "drydock",
+    "status": "ok",
+    "seconds": 244
+  },
+  {
+    "name": "dyff",
+    "status": "ok",
+    "seconds": 51
+  },
+  {
+    "name": "envv",
+    "status": "ok",
+    "seconds": 8
+  },
+  {
+    "name": "fallow",
+    "status": "ok",
+    "seconds": 1677
+  },
+  {
+    "name": "fern-api",
+    "status": "ok",
+    "seconds": 18
+  },
+  {
+    "name": "flowrs",
+    "status": "ok",
+    "seconds": 238
+  },
+  {
+    "name": "geni",
+    "status": "ok",
+    "seconds": 394
+  },
+  {
+    "name": "go-feature-flag-relay-proxy",
+    "status": "build",
+    "seconds": 16
+  },
+  {
+    "name": "goose-lang",
+    "status": "ok",
+    "seconds": 188
+  },
+  {
+    "name": "hf-mcp-server",
+    "status": "test",
+    "seconds": 99
+  },
+  {
+    "name": "immudb",
+    "status": "test",
+    "seconds": 129
+  },
+  {
+    "name": "infisical",
+    "status": "ok",
+    "seconds": 148
+  },
+  {
+    "name": "jfrog-cli",
+    "status": "build",
+    "seconds": 5
+  },
+  {
+    "name": "jira-cli",
+    "status": "build",
+    "seconds": 5
+  },
+  {
+    "name": "json2ts",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "karmadactl",
+    "status": "ok",
+    "seconds": 145
+  },
+  {
+    "name": "kor",
+    "status": "ok",
+    "seconds": 51
+  },
+  {
+    "name": "kosli-cli",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "ku",
+    "status": "ok",
+    "seconds": 47
+  },
+  {
+    "name": "kube-ps1",
+    "status": "ok",
+    "seconds": 19
+  },
+  {
+    "name": "kubecm",
+    "status": "ok",
+    "seconds": 58
+  },
+  {
+    "name": "libjuice",
+    "status": "ok",
+    "seconds": 9
+  },
+  {
+    "name": "logdy",
+    "status": "ok",
+    "seconds": 38
+  },
+  {
+    "name": "mcp-publisher",
+    "status": "ok",
+    "seconds": 36
+  },
+  {
+    "name": "mcp-remote",
+    "status": "ok",
+    "seconds": 35
+  },
+  {
+    "name": "md-tui",
+    "status": "ok",
+    "seconds": 310
+  },
+  {
+    "name": "metabase",
+    "status": "ok",
+    "seconds": 54
+  },
+  {
+    "name": "ntfy",
+    "status": "ok",
+    "seconds": 18
+  },
+  {
+    "name": "osctrl-mcp",
+    "status": "build",
+    "seconds": 4
+  },
+  {
+    "name": "parallel",
+    "status": "ok",
+    "seconds": 11
+  },
+  {
+    "name": "podcast-dl",
+    "status": "ok",
+    "seconds": 33
+  },
+  {
+    "name": "purple",
+    "status": "build",
+    "seconds": 171
+  },
+  {
+    "name": "pyinvoke",
+    "status": "ok",
+    "seconds": 29
+  },
+  {
+    "name": "repomix",
+    "status": "ok",
+    "seconds": 115
+  },
+  {
+    "name": "riff",
+    "status": "ok",
+    "seconds": 238
+  },
+  {
+    "name": "rqlite",
+    "status": "ok",
+    "seconds": 168
+  },
+  {
+    "name": "ruby-build",
+    "status": "build",
+    "seconds": 28
+  },
+  {
+    "name": "rulesync",
+    "status": "ok",
+    "seconds": 21
+  },
+  {
+    "name": "ryelang",
+    "status": "build",
+    "seconds": 5
+  },
+  {
+    "name": "sdns",
+    "status": "ok",
+    "seconds": 70
+  },
+  {
+    "name": "shadcn",
+    "status": "ok",
+    "seconds": 405
+  },
+  {
+    "name": "snakefmt",
+    "status": "ok",
+    "seconds": 403
+  },
+  {
+    "name": "tidemail",
+    "status": "ok",
+    "seconds": 47
+  },
+  {
+    "name": "tuios",
+    "status": "build",
+    "seconds": 21
+  },
+  {
+    "name": "xray",
+    "status": "ok",
+    "seconds": 44
+  },
+  {
+    "name": "yutu",
+    "status": "build",
+    "seconds": 4
+  },
+  {
+    "name": "zot",
+    "status": "ok",
+    "seconds": 65
+  }
+]
