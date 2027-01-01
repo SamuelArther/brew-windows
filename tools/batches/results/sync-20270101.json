@@ -1,0 +1,247 @@
+[
+  {
+    "name": "ada",
+    "status": "ok",
+    "seconds": 165
+  },
+  {
+    "name": "airtable-mcp-server",
+    "status": "ok",
+    "seconds": 48
+  },
+  {
+    "name": "apktool",
+    "status": "ok",
+    "seconds": 14
+  },
+  {
+    "name": "asc",
+    "status": "ok",
+    "seconds": 184
+  },
+  {
+    "name": "ast-bro",
+    "status": "ok",
+    "seconds": 395
+  },
+  {
+    "name": "aws-nuke",
+    "status": "ok",
+    "seconds": 289
+  },
+  {
+    "name": "bqlog",
+    "status": "ok",
+    "seconds": 178
+  },
+  {
+    "name": "calm-cli",
+    "status": "ok",
+    "seconds": 118
+  },
+  {
+    "name": "cargo-c",
+    "status": "build",
+    "seconds": 29
+  },
+  {
+    "name": "ccusage",
+    "status": "build",
+    "seconds": 102
+  },
+  {
+    "name": "cve-lite-cli",
+    "status": "ok",
+    "seconds": 18
+  },
+  {
+    "name": "d2",
+    "status": "ok",
+    "seconds": 51
+  },
+  {
+    "name": "deepline",
+    "status": "ok",
+    "seconds": 70
+  },
+  {
+    "name": "dispenso",
+    "status": "test",
+    "seconds": 48
+  },
+  {
+    "name": "engram",
+    "status": "ok",
+    "seconds": 41
+  },
+  {
+    "name": "forcecli",
+    "status": "ok",
+    "seconds": 94
+  },
+  {
+    "name": "glab-tui",
+    "status": "ok",
+    "seconds": 300
+  },
+  {
+    "name": "glaze",
+    "status": "ok",
+    "seconds": 32
+  },
+  {
+    "name": "gopeed",
+    "status": "test",
+    "seconds": 141
+  },
+  {
+    "name": "hf-mcp-server",
+    "status": "test",
+    "seconds": 143
+  },
+  {
+    "name": "js-beautify",
+    "status": "ok",
+    "seconds": 13
+  },
+  {
+    "name": "jsbeautifier",
+    "status": "ok",
+    "seconds": 30
+  },
+  {
+    "name": "json2ts",
+    "status": "ok",
+    "seconds": 14
+  },
+  {
+    "name": "labctl",
+    "status": "ok",
+    "seconds": 18
+  },
+  {
+    "name": "liquidprompt",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "lizard-analyzer",
+    "status": "ok",
+    "seconds": 73
+  },
+  {
+    "name": "marp-cli",
+    "status": "ok",
+    "seconds": 132
+  },
+  {
+    "name": "mawk",
+    "status": "ok",
+    "seconds": 29
+  },
+  {
+    "name": "mcp-publisher",
+    "status": "ok",
+    "seconds": 38
+  },
+  {
+    "name": "mpremote",
+    "status": "ok",
+    "seconds": 82
+  },
+  {
+    "name": "open-code-review",
+    "status": "ok",
+    "seconds": 113
+  },
+  {
+    "name": "papilo",
+    "status": "ok",
+    "seconds": 297
+  },
+  {
+    "name": "php-code-sniffer",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "podcast-dl",
+    "status": "ok",
+    "seconds": 30
+  },
+  {
+    "name": "qo",
+    "status": "build",
+    "seconds": 3
+  },
+  {
+    "name": "rapidfuzz-cpp",
+    "status": "ok",
+    "seconds": 7
+  },
+  {
+    "name": "robot-framework-robocop",
+    "status": "ok",
+    "seconds": 135
+  },
+  {
+    "name": "rulesync",
+    "status": "ok",
+    "seconds": 21
+  },
+  {
+    "name": "rustfs-cli",
+    "status": "ok",
+    "seconds": 713
+  },
+  {
+    "name": "scw",
+    "status": "ok",
+    "seconds": 50
+  },
+  {
+    "name": "skillshare",
+    "status": "ok",
+    "seconds": 44
+  },
+  {
+    "name": "the_silver_searcher",
+    "status": "ok",
+    "seconds": 31
+  },
+  {
+    "name": "tidemail",
+    "status": "ok",
+    "seconds": 46
+  },
+  {
+    "name": "tmuxinator-completion",
+    "status": "ok",
+    "seconds": 5
+  },
+  {
+    "name": "unciv",
+    "status": "ok",
+    "seconds": 10
+  },
+  {
+    "name": "vulture",
+    "status": "ok",
+    "seconds": 37
+  },
+  {
+    "name": "wartremover",
+    "status": "ok",
+    "seconds": 93
+  },
+  {
+    "name": "webdav",
+    "status": "test",
+    "seconds": 72
+  },
+  {
+    "name": "yeet",
+    "status": "ok",
+    "seconds": 89
+  }
+]

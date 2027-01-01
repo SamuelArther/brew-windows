@@ -1,13 +1,13 @@
 class AwsNuke < Formula
   desc "Nuke a whole AWS account and delete all its resources"
   homepage "https://aws-nuke.ekristen.dev"
-  url "https://github.com/ekristen/aws-nuke/archive/refs/tags/v3.69.1.tar.gz"
-  sha256 "6b616a95c6e0fd9335e59b618c89501e900a42c1210f9f0b080b90ce1cbbfc1d"
+  url "https://github.com/ekristen/aws-nuke/archive/refs/tags/v3.70.0.tar.gz"
+  sha256 "2c6cd2d730a0d81a318aa10959fdc837e8c3d32f095d99f41f3b5351dbd9f400"
   license "MIT"
   head "https://github.com/ekristen/aws-nuke.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "bbe2efa39f0d5b74fcc990d6a5e13764439cbc6f69092043fd090a6411d983ad"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "953be2959890c722aa5143fca13005b91cdaa53b024bd95656d5aa9d1c1624ad"
   end
 
   depends_on "go" => :build

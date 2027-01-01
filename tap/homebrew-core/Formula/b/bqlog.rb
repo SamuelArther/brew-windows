@@ -1,8 +1,8 @@
 class Bqlog < Formula
   desc "Cross-language logging library"
   homepage "https://github.com/Tencent/BqLog"
-  url "https://github.com/Tencent/BqLog/archive/refs/tags/Release_2.8.4.tar.gz"
-  sha256 "2943bc9208756f717f886d69831f266b498b75c0f8be7b5203060243e16181ab"
+  url "https://github.com/Tencent/BqLog/archive/refs/tags/Release_2.8.6.tar.gz"
+  sha256 "dd4ea3f42bb191c83d89f50ab581da455b4c8b21ca52440a59079932f620dbfb"
   license "Apache-2.0"
   head "https://github.com/Tencent/BqLog.git", branch: "main"
 
@@ -12,7 +12,7 @@ class Bqlog < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "e9a41899570a76f7f566fd63174254f83dc2a97e5547ff1bed5ef367545e3674"
+    sha256 cellar: :any, x86_64_windows: "89e3190bec9aad7eec8b09697ed87020f04c2295248ed212f367cdcfea4277d7"
   end
 
   depends_on "cmake" => :build

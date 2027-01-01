@@ -1,13 +1,13 @@
 class Engram < Formula
   desc "Persistent memory system for AI coding agents"
   homepage "https://engram.gentlemanprogramming.com/"
-  url "https://github.com/Gentleman-Programming/engram/archive/refs/tags/v3.9.0.tar.gz"
-  sha256 "c51d5a1bfd2873d05c1f632914c9c382c0e62b583b738f1aa61060256693ee97"
+  url "https://github.com/Gentleman-Programming/engram/archive/refs/tags/v3.10.0.tar.gz"
+  sha256 "c647448d167c4fadd51b5b910c3840e21e0c507a7f34d11e947bda29e8930fa9"
   license "MIT"
   head "https://github.com/Gentleman-Programming/engram.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "bc649d70e9b60a8093236e419dc26661892f4e7e33875936c577a4eceda9e12c"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "9d3b86b88e71ffebad4e5f71084e0b0274cee6c40aa5628a93cb81b93d325593"
   end
 
   depends_on "go" => :build

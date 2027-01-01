@@ -1,12 +1,12 @@
 class Apktool < Formula
   desc "Tool for reverse engineering 3rd party, closed, binary Android apps"
   homepage "https://apktool.org"
-  url "https://github.com/iBotPeaches/Apktool/releases/download/v3.0.3/apktool_3.0.3.jar"
-  sha256 "dbf930b076c6b9be08d57c449cacefc3bdd6b71ebd59b3066fc0e1f5b14f9423"
+  url "https://github.com/iBotPeaches/Apktool/releases/download/v3.1.0/apktool_3.1.0.jar"
+  sha256 "3f842b204c9f4a6ace43bf6faa67edb7d2b2f816b62c64242332d87554864713"
   license "Apache-2.0"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "a821cc6cf9f4f1e94448d05e651df3fb8b88a0f74eb8ad2a265fa1ea00e2ff55"
+    sha256 cellar: :any, x86_64_windows: "13b9558e1a867be0e968d0cfcea9316dd255fe3f135d35ef3f4c81a65b84bfa0"
   end
 
   depends_on "openjdk"

@@ -1,13 +1,13 @@
 class PodcastDl < Formula
   desc "CLI for downloading and archiving podcasts"
   homepage "https://github.com/lightpohl/podcast-dl"
-  url "https://registry.npmjs.org/podcast-dl/-/podcast-dl-12.2.1.tgz"
-  sha256 "0cabfb6a0709f998e7c2d0b28b8b5aaecf80a5c68aa0fa03a5791e2b94755760"
+  url "https://registry.npmjs.org/podcast-dl/-/podcast-dl-12.2.4.tgz"
+  sha256 "872c71843adcc2db4c68bb25ba1f30a2d24f3510f2b6e8b9cf7b1ab65304003a"
   license "MIT"
   head "https://github.com/lightpohl/podcast-dl.git", branch: "main"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "a46cc71b3bd224caa3308a35792f600b82bcca48196462022a9a1c05744bde1b"
+    sha256 cellar: :any, x86_64_windows: "ca6619d735dc644a8915a2391c89895cd8e205311b1de6c3a4e783dfc84de667"
   end
 
   depends_on "node"

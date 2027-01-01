@@ -1,8 +1,8 @@
 class Wartremover < Formula
   desc "Flexible Scala code linting tool"
   homepage "https://www.wartremover.org/"
-  url "https://github.com/wartremover/wartremover/archive/refs/tags/v3.6.3.tar.gz"
-  sha256 "5e59bdf52b921ff0292d11ef41518046729a491f4b515510ff0d70562a75ab20"
+  url "https://github.com/wartremover/wartremover/archive/refs/tags/v3.7.0.tar.gz"
+  sha256 "645c9f091781bdcdec7dbfe0f3e08c4d4cc47ad4dae40c62a9794362c008940f"
   license "Apache-2.0"
   head "https://github.com/wartremover/wartremover.git", branch: "master"
 
@@ -12,7 +12,7 @@ class Wartremover < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "36927350debaa6f43f9ba99cde475702d4ac6720f3556e1e6fe1a490d6ce31c4"
+    sha256 cellar: :any, x86_64_windows: "09622110fa42db00c235cedd301ec2249266cdf2803b5ed87f81915cf236ce77"
   end
 
   depends_on "sbt" => :build

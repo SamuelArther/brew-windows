@@ -3,12 +3,12 @@ class Jsbeautifier < Formula
 
   desc "JavaScript unobfuscator and beautifier"
   homepage "https://beautifier.io"
-  url "https://files.pythonhosted.org/packages/2e/81/e0e11e305caa89831a0c8e555638d588c28b426d1105e734e113b00efd5d/jsbeautifier-2.0.3.tar.gz"
-  sha256 "9579d4e9dbaa00383f3efdff4c98c8140bb85ba319398e8b97cdaba27abd6ba3"
+  url "https://files.pythonhosted.org/packages/bd/77/324f444e23c672ac5fd3853cebebc81a4f3c279085c774b6d0ed37a4d835/jsbeautifier-2.1.0.tar.gz"
+  sha256 "4efabe5c228f4c97f5ee6ca0a9c5699cc8bbf46e0858954621621ac43ac472ff"
   license "MIT"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "8d926fd6a88576e2288e83f40f9e041701fba88f5cf6fece73efcfc160b79cf1"
+    sha256 cellar: :any, x86_64_windows: "d1ba9d7a42ba6e28e4a19ccfcef8808c8b948ed56367802405efa084e9a00342"
   end
 
   depends_on "python@3.15"

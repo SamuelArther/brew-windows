@@ -1,13 +1,13 @@
 class TheSilverSearcher < Formula
   desc "Code-search similar to ack"
   homepage "https://geoff.greer.fm/ag/"
-  url "https://github.com/ggreer/the_silver_searcher/archive/refs/tags/2.2.0.tar.gz"
-  sha256 "6a0a19ca5e73b2bef9481c29a508d2413ca1a0a9a5a6b1bd9bbd695a7626cbf9"
+  url "https://github.com/ggreer/the_silver_searcher/archive/refs/tags/3.0.0.tar.gz"
+  sha256 "50febb843ebba736713e040a928089223dca49999d6b7bbbc9fecb90babac6ec"
   license "Apache-2.0"
   head "https://github.com/ggreer/the_silver_searcher.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "ede9b81592e54a1a3f79e86978d8adf5384ad0ac14304d3a36b8176b6487ecd4"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "ac761c9178aa17bd3cb5d95cc04d57d68f63558fabc21293885c3cbdfb16da04"
   end
 
   depends_on "autoconf" => :build
@@ -18,13 +18,6 @@ class TheSilverSearcher < Formula
 
   on_linux do
     depends_on "zlib-ng-compat"
-  end
-
-  # Apply Debian patch to port from pcre to pcre2.
-  patch do
-    url "https://sources.debian.org/data/main/s/silversearcher-ag/2.2.0%2Bgit20200805-1.2/debian/patches/enable_pcre2_support.patch"
-    sha256 "86b4758595d96e6d049dca70b160ae4f60ea1198daa713a058628a749ab1be75"
-    type :unofficial
   end
 
   deny_network_access!
