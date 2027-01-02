@@ -1,12 +1,12 @@
 class Ovsx < Formula
   desc "Command-line interface for Eclipse Open VSX"
   homepage "https://www.npmjs.com/package/ovsx"
-  url "https://registry.npmjs.org/ovsx/-/ovsx-1.5.0.tgz"
-  sha256 "497bff2acc58b430660b95d7bd0d6c545fff76d0c71f488921f88c5d0e786860"
+  url "https://registry.npmjs.org/ovsx/-/ovsx-1.5.1.tgz"
+  sha256 "b561a633d6b936154f390257777adfd697aaf3585714ff0378630772c002ca76"
   license "EPL-2.0"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "cd035971b840301ee76dac33d3453560a60fe0a790374443d37af07c4ccc8535"
+    sha256 cellar: :any, x86_64_windows: "04320cc2db0a47fc3506138b48b1ee38bb4fdf8c2f3842644ca38456766cdab2"
   end
 
   depends_on "node"

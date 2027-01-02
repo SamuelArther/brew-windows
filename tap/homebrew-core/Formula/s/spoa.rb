@@ -7,7 +7,7 @@ class Spoa < Formula
   compatibility_version 1
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "b0a055e0282073de69687d71e480ba904081b5e7694278d5b378eca2d7b101f1"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "11c0c071259de0a3ec867534d9c66629e94b49495151718354edcd22bca4cee0"
   end
 
   depends_on "cmake" => :build
@@ -19,11 +19,21 @@ class Spoa < Formula
   resource "bioparser" do
     url "https://github.com/rvaser/bioparser/archive/refs/tags/3.1.0.tar.gz"
     sha256 "ddb48cb456c72cf2955adf056c9204caf65483ec0a5bbba47389bc30ed9fdd05"
+
+    livecheck do
+      url "https://raw.githubusercontent.com/rvaser/spoa/refs/tags/#{LATEST_VERSION}/CMakeLists.txt"
+      regex(%r{rvaser/bioparser\s+GIT_TAG\s+v?(\d+(?:\.\d+)+)}i)
+    end
   end
 
   resource "biosoup" do
     url "https://github.com/rvaser/biosoup/archive/refs/tags/0.11.0.tar.gz"
     sha256 "e4addc3965ca9291535a131c07ef958a98e779ef1375d38d354536df66e16cd4"
+
+    livecheck do
+      url "https://raw.githubusercontent.com/rvaser/spoa/refs/tags/#{LATEST_VERSION}/CMakeLists.txt"
+      regex(%r{rvaser/biosoup\s+GIT_TAG\s+v?(\d+(?:\.\d+)+)}i)
+    end
   end
 
   deny_network_access!

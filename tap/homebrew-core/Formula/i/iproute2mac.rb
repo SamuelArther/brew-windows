@@ -7,7 +7,7 @@ class Iproute2mac < Formula
   # Windows-native rewrite (brew-windows' wintools) of a macOS/Linux-only formula.
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "f89c15cb91aee91602e120b2e84dd3faccca69293d8d0052fb041257bdc99052"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "a43cda2619b184bdb293373deb5236a5fabb6d296a863646171f9dece218b1e0"
   end
 
   def install

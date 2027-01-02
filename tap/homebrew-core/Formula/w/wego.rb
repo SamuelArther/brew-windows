@@ -1,13 +1,13 @@
 class Wego < Formula
   desc "Weather app for the terminal"
   homepage "https://github.com/schachmat/wego"
-  url "https://github.com/schachmat/wego/archive/refs/tags/3.1.tar.gz"
-  sha256 "7924bcb03e330e02dbbd0275ff263e43582842e8d0bfd6a863235810e9fa19b6"
+  url "https://github.com/schachmat/wego/archive/refs/tags/3.1.1.tar.gz"
+  sha256 "5d536ac9a79e003e3fce58764c8a9c8d34262c7e03ad7268a8f7a6e9bd87028e"
   license "ISC"
   head "https://github.com/schachmat/wego.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "f59c605d164237b5ce6e882c2993f89ef42ffd038e860d750285e05f256ecdc8"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "375ff7752bdf7ccbdc9a5f068da29dd8e53fc2ccd7ee111c0cec5c6cc350c319"
   end
 
   depends_on "go" => :build

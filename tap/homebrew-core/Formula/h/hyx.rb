@@ -1,8 +1,8 @@
 class Hyx < Formula
   desc "Powerful hex editor for the console"
   homepage "https://yx7.cc/code/"
-  url "https://yx7.cc/code/hyx/hyx-2026.01.11.tar.xz"
-  sha256 "550863c9e6a2c0e2618c16a562c8ee995e88c1d30e62abfdf4ecb819b3c4df54"
+  url "https://yx7.cc/code/hyx/hyx-2027.01.01.tar.xz"
+  sha256 "b0cc9333e266568c8cfbc1f83e8c3435103b278cdeea747abe79f3ee883c5e9a"
   license "MIT"
 
   livecheck do
@@ -11,7 +11,7 @@ class Hyx < Formula
   end
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "071cc17273b6592dd835d55dbf72b7482e488cc503de6f84a82098f1a2749990"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "1180c7633d6363c11f5838ee9c2ab8f907d77d925291b621061644ed6541bec2"
   end
 
   deny_network_access!

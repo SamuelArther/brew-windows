@@ -1,13 +1,13 @@
 class RunKit < Formula
   desc "Universal multi-language runner and smart REPL"
   homepage "https://github.com/Esubaalew/run"
-  url "https://github.com/Esubaalew/run/archive/refs/tags/v0.10.0.tar.gz"
-  sha256 "fcb22f803107cc7a7a5a3bcafc37e12e150d50ea6b41837577a750779774c1a2"
+  url "https://github.com/Esubaalew/run/archive/refs/tags/v0.10.1.tar.gz"
+  sha256 "cc53776d57e2c479d565e5f7d2a580df4c914aac31575e926500d0f8dfc2a651"
   license "Apache-2.0"
   head "https://github.com/Esubaalew/run.git", branch: "master"
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "23d4b049a547df5b43d14ce02a0fcb2a04ca9e070f4231ab4b81b9a83c117e2d"
+    sha256 cellar: :any, x86_64_windows: "7da4445c44821810fa4db1b9efb388610a5fab466ff0292efeee1596e40cc287"
   end
 
   depends_on "rust" => :build

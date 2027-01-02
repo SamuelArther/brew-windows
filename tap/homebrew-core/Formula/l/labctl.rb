@@ -1,12 +1,12 @@
 class Labctl < Formula
   desc "CLI tool for interacting with iximiuz labs and playgrounds"
   homepage "https://labs.iximiuz.com/playgrounds"
-  url "https://github.com/iximiuz/labctl/archive/refs/tags/v0.1.128.tar.gz"
-  sha256 "ebc0d483e3c3337e031513a95473597acfda7e5614f7477e5f22320a816d95bc"
+  url "https://github.com/iximiuz/labctl/archive/refs/tags/v0.1.129.tar.gz"
+  sha256 "3bb57876e909efaff6f5a95c4b511f3c9befbebe5aeeb09aa5a34ed3506a4706"
   license "Apache-2.0"
 
   bottle do
-    sha256 cellar: :any_skip_relocation, x86_64_windows: "2b65ddb14379ccb8c38ad4222a54bd8b885ffbe4d04cc2edbcc03ad7aa964679"
+    sha256 cellar: :any_skip_relocation, x86_64_windows: "20563a650a5fa0ad47e63011e77eafc19c3b020816879b42abc90e0e5518a687"
   end
 
   depends_on "go" => :build

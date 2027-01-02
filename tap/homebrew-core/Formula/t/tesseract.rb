@@ -1,8 +1,8 @@
 class Tesseract < Formula
   desc "OCR (Optical Character Recognition) engine"
   homepage "https://tesseract-ocr.github.io/"
-  url "https://github.com/tesseract-ocr/tesseract/archive/refs/tags/5.5.6.tar.gz"
-  sha256 "0344a7f4dee60cb59aa3898537db71e704657e7ed5d1ab3d4abf21f15c8a6cdd"
+  url "https://github.com/tesseract-ocr/tesseract/archive/refs/tags/5.5.7.tar.gz"
+  sha256 "0894a9a2082a6053a765843bf99802536e3640c8cc859711ae5d4c51bc0b821e"
   license "Apache-2.0"
   compatibility_version 1
   head "https://github.com/tesseract-ocr/tesseract.git", branch: "main"
@@ -13,7 +13,7 @@ class Tesseract < Formula
   end
 
   bottle do
-    sha256 cellar: :any, x86_64_windows: "05af2ea2578bfc8470c7ea05e4bb99a96c4d6ec85ef7c468437b4530282aae08"
+    sha256 cellar: :any, x86_64_windows: "b7e7731d8651a53334244bb44f2c2a6a58651d9b36ce7da9d9c9081f9ab25de8"
   end
 
   depends_on "autoconf" => :build
